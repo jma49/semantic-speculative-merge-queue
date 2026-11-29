@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import platform
 import re
-from statistics import fmean, pstdev
+from math import fsum, sqrt
 import subprocess
 import sys
 
@@ -36,7 +36,10 @@ def quantile(xs, q):
 def describe(xs):
     if not xs:
         return {"n": 0}
-    mu, sd = fmean(xs), pstdev(xs)
+    # fsum is correctly rounded on every Python version; statistics.pstdev
+    # changed its rounding between 3.9 and 3.11 and broke byte-identical checks.
+    mu = fsum(xs) / len(xs)
+    sd = sqrt(fsum((x - mu) ** 2 for x in xs) / len(xs))
     return {"n": len(xs), "mean": mu, "std": sd,
             **{f"p{int(q * 100)}": quantile(xs, q) for q in (.5, .9, .95, .99)}, "max": max(xs),
             **{f"share_above_{t}": sum(x > t for x in xs) / len(xs) for t in (12, 16, 20)},
