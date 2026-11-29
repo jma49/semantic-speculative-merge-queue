@@ -1,0 +1,267 @@
+{
+  "protocol_id": "conflict_calibration_v1",
+  "status": "pre-registration; frozen at the commit that adds this file",
+  "registered_utc": "2026-11-29",
+  "human_readable": "docs/preregistration/conflict_calibration.md",
+  "screening": {
+    "ledger": "data/calibration/screening/screening.json",
+    "frame_query": "is:public fork:false archived:false stars:>=10000",
+    "merge_queue_check": "GraphQL Repository.mergeQueue on the default branch is non-null",
+    "activity_month": [
+      "2026-10-01T00:00:00Z",
+      "2026-11-01T00:00:00Z"
+    ],
+    "min_october_merge_groups": 60,
+    "max_october_merge_groups": 1500,
+    "log_probe": "first job of the earliest merge_group run created 2026-09-01 (or first later day up to 2026-09-07) returns HTTP 200 on the job-log endpoint",
+    "anchors": [
+      "microsoft/TypeScript",
+      "rust-lang/cargo"
+    ],
+    "selection": "anchors first; eligible = merge queue on default branch AND min_october_merge_groups <= October distinct merge-group head SHAs <= max_october_merge_groups AND median elapsed (updated_at - run_started_at) of October merge_group runs >= min_median_run_minutes AND log probe HTTP 200. Then eligible non-anchor repositories in descending stargazer count, accepting a repository only if neither its GitHub primary language nor its owner is already represented; stop at 6. If fewer than 6 result, fill in descending stars with the owner constraint only.",
+    "min_median_run_minutes": 3,
+    "outcome": {
+      "frame_size": 5501,
+      "merge_queue_default_branch": 168,
+      "with_october_merge_group_runs": 130,
+      "eligible": 38,
+      "screened_utc": [
+        "2026-11-29T03:26:59.202318+00:00",
+        "2026-11-29T03:27:47.211660+00:00"
+      ]
+    },
+    "disclosure": "Thresholds were fixed while the screen ran, before its results were tabulated; the screen reads no outcome data."
+  },
+  "repositories": [
+    {
+      "repo": "microsoft/TypeScript",
+      "language": "Go",
+      "stars_at_screening": 111942,
+      "default_branch": "main",
+      "october_merge_groups": 170,
+      "october_median_run_minutes": 11.32,
+      "selected_as": "anchor"
+    },
+    {
+      "repo": "rust-lang/cargo",
+      "language": "Rust",
+      "stars_at_screening": 15817,
+      "default_branch": "master",
+      "october_merge_groups": 75,
+      "october_median_run_minutes": 3.56,
+      "selected_as": "anchor"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "language": "Python",
+      "stars_at_screening": 169334,
+      "default_branch": "main",
+      "october_merge_groups": 447,
+      "october_median_run_minutes": 3.88,
+      "selected_as": "rule"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "language": "TypeScript",
+      "stars_at_screening": 110058,
+      "default_branch": "main",
+      "october_merge_groups": 141,
+      "october_median_run_minutes": 9.05,
+      "selected_as": "rule"
+    },
+    {
+      "repo": "Homebrew/brew",
+      "language": "Ruby",
+      "stars_at_screening": 50473,
+      "default_branch": "main",
+      "october_merge_groups": 223,
+      "october_median_run_minutes": 7.95,
+      "selected_as": "rule"
+    },
+    {
+      "repo": "duckdb/duckdb",
+      "language": "C++",
+      "stars_at_screening": 43467,
+      "default_branch": "main",
+      "october_merge_groups": 721,
+      "october_median_run_minutes": 17.32,
+      "selected_as": "rule"
+    }
+  ],
+  "window": {
+    "start_inclusive": "2026-09-01T00:00:00Z",
+    "end_exclusive": "2026-11-28T00:00:00Z",
+    "rationale": "Job logs for public repositories are retained for 90 days; a probe on 2026-11-28 returned HTTP 410 for rust-lang/cargo merge_group job logs from 2026-08-25 and 2026-08-30 and HTTP 200 for 2026-09-01. September and October 2026 are the only complete calendar months with retained logs; the window adds November 1-27 to reach three months; the end was fixed while drafting on 2026-11-28 (US Pacific) and 2026-11-28 UTC is not added.",
+    "exploratory_overlap": [
+      "2026-10-28T00:00:00Z",
+      "2026-11-27T00:00:00Z"
+    ],
+    "landing_lookback_days": 365
+  },
+  "population": {
+    "admission": "AddedToMergeQueueEvent with createdAt in the window on a PR whose base is the repository's default branch",
+    "admission_outcome": "the first RemovedFromMergeQueueEvent after the admission (reason recorded verbatim); a merged PR without removal event is outcome merged at mergedAt",
+    "queued_pr": "a PR with at least one admission in the window",
+    "removal": "RemovedFromMergeQueueEvent with createdAt in the window",
+    "annotation_unit": "every removal with reason FAILED_CHECKS in the window",
+    "merge_group_run": "every merge_group-event GitHub Actions workflow run created in the window, all attempts",
+    "merge_group": "distinct head SHA of merge_group runs created in the window",
+    "untested_pair": "for admission i of PR a: t_ci(i) = latest head update (commit committedDate or force-push createdAt) at or before the admission; fallback to PR createdAt when no head update is visible (flagged). Every PR b != a that landed on the default branch in (t_ci(i), end_i], where end_i is the admission's outcome time (window end if none), forms the untested pair (a,b). Union over a's admissions. Landing time = committer date of the default-branch commit attributed to b.",
+    "in_flight_pair": "(a, b) where b's merge-group run was still running when a's merge-group run was created and b's group head is an ancestor in a's queue chain"
+  },
+  "regex": {
+    "infra": "ECONNRESET|ETIMEDOUT|ECONNREFUSED|EAI_AGAIN|ENOTFOUND|socket hang up|Temporary failure (in name )?resol|Could not resolve host|getaddrinfo|Name or service not known|network is unreachable|Connection reset by peer|Connection timed out|TLS handshake timeout|i/o timeout|rate limit|Too Many Requests|\\b429\\b|\\b50[234]\\b (Bad Gateway|Service Unavailable|Gateway Time-?out)|Failed to fetch|failed to download|Failed to download|error downloading|Download failed|The runner has received a shutdown signal|lost communication with the server|The operation was canceled|No space left on device|exit code 137|Killed|out of memory|Unable to (connect|reach)|could not connect to|Service Unavailable|Internal Server Error|The hosted runner .* lost",
+    "setup_step": "^(Set up job|Set up runner|Initialize containers|Checkout|Run actions/checkout.*|Checkout .*|Set ?up .*|Setup .*|Install .*|Download .*|Restore .*|Cache .*|Run actions/cache.*|Run actions/setup-.*|Prepare .*|Post .*|Complete job|Fetch .*|Login .*|Configure .*)$",
+    "aggregator_job": "^(required|required[-_ ]checks?|all[-_ ]?(checks|jobs|tests|green)?[-_ ]?(pass(ed)?|success|ok)?|ci[-_ ]?(success|pass(ed)?|ok|result|status|complete)|conclusion|success|status[-_ ]?check|merge[-_ ]?(check|gate|ready)|done|finished|check[-_ ]?status|results?|alls-green|ready[-_ ]?to[-_ ]?merge|.*\\bconclusion\\b.*|.* / (required|conclusion|success))$",
+    "docs_file": "(\\.(md|mdx|markdown|rst|adoc|txt)$|^docs?/|^documentation/|^site/|(^|/)(README|CHANGELOG|CHANGES|LICENSE|NOTICE|AUTHORS|CONTRIBUTING)[^/]*$|^\\.github/(ISSUE_TEMPLATE|PULL_REQUEST_TEMPLATE)|^\\.github/[^/]*\\.md$)",
+    "docs_job": "(doc|link|spell|typo|markdown|mdbook|book|site)",
+    "test_or_expectation_file": "((^|/)(tests?|__tests__|testdata|test-data|testsuite|spec|specs|snapshots?|__snapshots__|baselines?|fixtures?|expected|golden)(/|$)|\\.snap$|\\.stderr$|\\.stdout$|\\.baseline|\\.golden$|_test\\.(go|py|rs|rb|exs?)$|\\.test\\.[cm]?[jt]sx?$|\\.spec\\.[cm]?[jt]sx?$|(^|/)test_[^/]*\\.py$|Test[^/]*\\.(java|kt|cs)$)",
+    "ci_or_toolchain_file": "(^\\.github/|^\\.ci/|^ci/|(^|/)rust-toolchain(\\.toml)?$|(^|/)\\.?nvmrc$|(^|/)\\.node-version$|(^|/)\\.python-version$|(^|/)\\.tool-versions$|(^|/)Dockerfile[^/]*$|(^|/)go\\.(mod|sum)$|(^|/)(package-lock\\.json|yarn\\.lock|pnpm-lock\\.yaml|Cargo\\.lock|poetry\\.lock|uv\\.lock)$)",
+    "stale_comment": "((merge|merging|merged|sync|syncing|synced)\\s+(with\\s+|from\\s+|in\\s+)?(the\\s+)?(latest\\s+)?(main|master|upstream|trunk|default branch)|rebase|out of date|outdated|bless|re-?accept|accept (the )?baselines?|update (the )?(snapshots?|baselines?|expectations?)|needs? (a )?merge|stale base|conflict(s|ed)? with)",
+    "flake_comment": "(flak(y|e|iness)|spurious|retry|re-?queue|requeu|re-?run|infra|transient|intermittent|network (issue|error|blip)|unrelated (failure|to this))",
+    "error_line": "##\\[error\\]|^error(\\[E\\d+\\])?[:\\[]|\\bFAILED\\b|panicked at|^failures:|Error: |AssertionError|assert(ion)? failed|test result: FAILED|\\d+ failing|--- FAIL|^FAIL\\b|\\bfailed\\b|Traceback \\(most recent call last\\)|Expected|Received|differ|mismatch|timed out|ERR!|exit code [1-9]",
+    "artefact_path": "(?:[A-Za-z0-9_.@+-]+/)*[A-Za-z0-9_.@+-]+\\.(?:rs|ts|tsx|mts|cts|js|jsx|mjs|cjs|go|py|pyi|java|kt|scala|c|cc|cpp|cxx|h|hh|hpp|cs|fs|rb|php|swift|m|mm|dart|ex|exs|zig|lua|json|jsonc|json5|toml|ya?ml|snap|stderr|stdout|baseline|types|symbols|errors\\.txt|txt|md|lock|proto|graphql|sql|sh|ps1|cmake|gradle|xml|html|css|scss|vue|svelte)\\b"
+  },
+  "decision_tree": {
+    "classes": [
+      "infra_flake",
+      "own_defect",
+      "interaction_landed",
+      "base_env",
+      "unknown"
+    ],
+    "order": [
+      "N0_no_failing_run",
+      "N1_infra_signature",
+      "N2_docs_only_pr",
+      "N3_concurrent_unrelated_failure",
+      "N4_non_reproduction",
+      "N5_interaction",
+      "N6_own_defect",
+      "N7_unknown"
+    ],
+    "N0_no_failing_run": "No merge_group run for the removal's merge-group head SHA is visible, or no job of any attempt of those runs has conclusion failure, timed_out or cancelled, and no run has conclusion failure/timed_out/cancelled -> unknown",
+    "N1_infra_signature": "Every non-aggregator failing job is infra: conclusion cancelled; or its first failed step name matches regex.setup_step; or its log excerpt or annotations match regex.infra; additionally a run whose only failing jobs are aggregator jobs (regex.aggregator_job) while every other job succeeded or was skipped -> infra_flake",
+    "N2_docs_only_pr": "Every file in the PR's final changed-file list matches regex.docs_file and no failing job name matches regex.docs_job -> base_env",
+    "N3_concurrent_unrelated_failure": "A failing job signature (workflow name, job name, first failed step) of this removal also fails within +/-24 h of this run's creation in a merge_group run whose head PR is a different PR that shares no changed file and no parent directory with this PR and is not in this removal's group chain, AND the PR head was not changed before its next admission (or the PR merged/closed with the attempted head) -> base_env",
+    "N4_non_reproduction": "Either (a) the same PR head SHA later merged or passed a merge_group run, no intermediate attempt with that head failed with an identical signature, and no default-branch commit between the failing group's base and the passing group's base touched an error-named artefact; or (b) two or more attempts with the same head failed with disjoint signature sets and none of the failing signatures reproduced -> infra_flake",
+    "N5_interaction": "All of: (i) own CI on the attempted head did not fail any failing non-aggregator job name (no check run with the same name concluded failure/timed_out without a same-named success); (ii) deterministic evidence: an identical signature reproduced on a later attempt with the same head, or the PR head changed before its next admission or merge, or the PR was never re-admitted; (iii) a partner exists: a candidate PR (landed on the default branch in (t_ci, group-run creation], or in flight ahead in the group chain) whose changed files match an error-named artefact or intersect the files changed by the PR's non-merge follow-up commits; else partner 'unidentified' if a file changed on the base since the merge base (compare range) matches an error-named artefact, or if a follow-up commit merges another branch (two parents) or the head was force-pushed AND a comment between removal and next admission matches regex.stale_comment. Partner = matching candidate with the most matched files, ties broken by earliest landing, then lowest PR number -> interaction_landed with partner_kind landed, in_flight or unidentified",
+    "N6_own_defect": "Own CI on the attempted head failed a job with the same name as a failing job (and no same-named success); or the PR head changed before re-admission or merge, the non-merge follow-up commits touch at least one file not matching regex.test_or_expectation_file, and no partner exists under N5 (iii) -> own_defect",
+    "N7_unknown": "Everything else -> unknown"
+  },
+  "annotation": {
+    "annotators": 2,
+    "phase1": "independent, blind to each other, to the automated pre-labels and to any simulator output; record class, partner PR number (or 'unidentified'/'none'), deciding node and notes",
+    "phase2": "adjudication: both annotators jointly review disagreements, with the automated pre-label visible as an aid; unresolved disagreements become unknown",
+    "agreement": "Cohen's kappa on the five-class phase-1 labels with a 95% percentile bootstrap interval (2000 resamples of records, seed 20261128); also kappa on the binary interaction_landed vs other, and raw agreement",
+    "kappa_flag": 0.6
+  },
+  "estimators": {
+    "q": "per repository: q_r = (distinct queued PRs with >= 1 failed_checks removal adjudicated interaction_landed) / (distinct queued PRs); 95% Clopper-Pearson and Wilson intervals",
+    "q_pooled": "sum of numerators / sum of denominators with Clopper-Pearson and Wilson; heterogeneity: Pearson chi-square on the 2 x R table (df R-1), its p-value, I^2 = max(0,(Q-df)/Q); random effects: DerSimonian-Laird on the logit scale with 0.5 added to every cell of every repository if any repository has k=0 or k=n",
+    "q_bounds": "lower: interaction_landed with an identified partner only; upper: interaction_landed + base_env + unknown (distinct PRs)",
+    "per_admission": "interaction_landed failed_checks removals / admissions",
+    "r": "per untested pair: r = k / U, U = number of distinct untested pairs (a,b); 95% Clopper-Pearson and exact Poisson (Garwood) intervals; per repository and pooled",
+    "in_flight": "interactions with partner_kind in_flight / distinct in-flight pairs",
+    "mapping": "p = 2 q / (f_elig (N - 1)) for each placement in {nominal_cone_overlap, directory_proxy, uniform}; N = stream length; f_elig recomputed from the frozen streams (data/traces 150-PR evaluation streams for kubernetes, typescript, nextjs; and for each selected repository the last 250 PRs of its 1000-PR trace with the preceding 750 as warm-up). q source: the repository's own q when it is a selected repository, else the pooled q (transported, labelled).",
+    "sensitivity": [
+      "exclude the exploratory sub-window 2026-10-28..2026-11-26 for microsoft/TypeScript and rust-lang/cargo",
+      "exclude admissions whose t_ci fell back to PR creation",
+      "count partner_kind in_flight separately",
+      "per-admission instead of per-PR"
+    ],
+    "confidence": 0.95
+  },
+  "simulator_sweep": {
+    "semantic_conflict_prob": [
+      1e-05,
+      3e-05,
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "stress_rows": {
+      "0.005": "previous primary rate, labelled stress",
+      "0.18": "dense stress"
+    },
+    "placements": [
+      "nominal_cone_overlap",
+      "directory_proxy",
+      "uniform"
+    ],
+    "persistent_conflict_share": 1.0,
+    "status": "planned; a separate sealed run opened only after runs/calibration_v1 is sealed"
+  },
+  "trace": {
+    "method": "eval/warmup_expansion/fetch.py: latest 1000 merged PRs (any base), GraphQL file pagination, merge-commit path recovery above the 3000-file API cap, path count == changedFiles or fail closed",
+    "cutoff_utc_inclusive": "2026-11-27T23:59:59Z",
+    "output": "data/calibration/traces/<owner>_<name>.json"
+  },
+  "sealing": {
+    "run_dir": "runs/calibration_v1",
+    "refuse_if_human_columns_empty": [
+      "annotator_A_class",
+      "annotator_B_class",
+      "adjudicated_class"
+    ],
+    "provisional_mode": "pre-labels may be used only with --provisional, which writes outside runs/"
+  },
+  "matching": {
+    "artefacts": "file paths matched by regex.artefact_path in the trimmed log excerpts plus annotation paths, after normalization (backslashes to slashes, strip_prefixes removed, leading ./ and / removed)",
+    "rule": "an artefact matches a repository file when equal, or when either is a suffix of the other at a '/' boundary; an artefact without '/' matches a file with the same base name unless the base name is in generic_basenames",
+    "strip_prefixes": [
+      "^.*?/work/{name}/{name}/",
+      "^[A-Za-z]:/a/{name}/{name}/",
+      "^a/{name}/{name}/",
+      "^/__w/{name}/{name}/",
+      "^/home/runner/work/[^/]+/[^/]+/",
+      "^/Users/runner/work/[^/]+/[^/]+/",
+      "^[A-Za-z]:/a/[^/]+/[^/]+/",
+      "^/github/workspace/",
+      "^/checkout/",
+      "^/workspace/"
+    ],
+    "generic_basenames": [
+      "mod.rs",
+      "lib.rs",
+      "main.rs",
+      "build.rs",
+      "index.ts",
+      "index.js",
+      "index.tsx",
+      "index.mjs",
+      "package.json",
+      "tsconfig.json",
+      "Cargo.toml",
+      "Cargo.lock",
+      "README.md",
+      "CHANGELOG.md",
+      "__init__.py",
+      "setup.py",
+      "conftest.py",
+      "go.mod",
+      "go.sum",
+      "main.go",
+      "Makefile",
+      "CMakeLists.txt",
+      "pyproject.toml",
+      "package-lock.json",
+      "yarn.lock",
+      "pnpm-lock.yaml",
+      "action.yml",
+      "ci.yml",
+      "main.py",
+      "test.py",
+      "utils.py",
+      "util.rs",
+      "utils.ts",
+      "types.ts",
+      "config.json",
+      "settings.json"
+    ],
+    "fix_files": "union of files changed by follow-up commits between the removal and the next admission or merge (at most 10 commits), excluding commits with two parents (merges of another branch)",
+    "signature": "(workflow name, job name, first failed step name or job conclusion)",
+    "concurrent": "another merge_group run created within +/-24 h whose head PR differs, is not in this removal's group chain (neither ahead nor behind), and has a failing job with an identical signature; 'unrelated' when that PR's final file list shares no file and no parent directory with this PR's"
+  }
+}
