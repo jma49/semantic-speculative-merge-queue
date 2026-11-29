@@ -87,7 +87,7 @@ def _open(req, opener=None, timeout=120):
 
 
 def rest(path: str, query: Optional[Dict[str, Any]] = None, *, cache: bool = True, resource: str = "core",
-         allow_status=()) -> Any:
+         allow_status=(), retries: int = 8) -> Any:
     """GET a REST path; returns parsed JSON (or {"_status": code} for an allowed error status)."""
     url = path if path.startswith("http") else f"{API}/{path.lstrip('/')}"
     if query:
@@ -98,7 +98,7 @@ def rest(path: str, query: Optional[Dict[str, Any]] = None, *, cache: bool = Tru
         if hit is not None:
             return hit
     delay = 2
-    for attempt in range(8):
+    for attempt in range(retries):
         _throttle(resource)
         req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": UA,
                                                    "X-GitHub-Api-Version": "2022-11-28",
@@ -134,16 +134,17 @@ def rest(path: str, query: Optional[Dict[str, Any]] = None, *, cache: bool = Tru
     raise RuntimeError(f"REST failed after retries: {url}")
 
 
-def rest_pages(path: str, query: Dict[str, Any], item_key: Optional[str] = None, max_pages: int = 400):
+def rest_pages(path: str, query: Dict[str, Any], item_key: Optional[str] = None, max_pages: int = 400,
+               per_page: int = 100, retries: int = 8):
     """Page through a REST list with page/per_page; returns (items, total_count or None, pages)."""
     items, total, page = [], None, 1
     while page <= max_pages:
-        body = rest(path, {**query, "per_page": 100, "page": page})
+        body = rest(path, {**query, "per_page": per_page, "page": page}, retries=retries)
         chunk = body.get(item_key, []) if item_key else body
         if item_key:
             total = body.get("total_count", total)
         items.extend(chunk)
-        if len(chunk) < 100 or (total is not None and len(items) >= total):
+        if len(chunk) < per_page or (total is not None and len(items) >= total):
             return items, total, page
         page += 1
     raise RuntimeError(f"pagination cap reached: {path}")

@@ -27,6 +27,8 @@ PREFIXES = PROTOCOL["matching"]["strip_prefixes"]
 # ------------------------------------------------------------------ text features
 def normalize_path(p: str, repo_name: str = "") -> str:
     p = p.replace("\\", "/").strip().strip("'\"`()[]{}<>,;:")
+    if not p.startswith("/") and re.match(r"(home|Users|__w|github|checkout|workspace)/", p):
+        p = "/" + p  # the path regex drops the leading slash of absolute runner paths
     for rx in PREFIXES:
         p = re.sub(rx.replace("{name}", re.escape(repo_name)), "", p, flags=re.I)
     while p.startswith("./"):

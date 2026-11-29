@@ -166,7 +166,12 @@ def slim_run(r):
 
 
 def jobs_of(repo, run_id, attempt):
-    jobs, _, _ = gh.rest_pages(f"repos/{repo}/actions/runs/{run_id}/attempts/{attempt}/jobs", {}, "jobs")
+    try:
+        jobs, _, _ = gh.rest_pages(f"repos/{repo}/actions/runs/{run_id}/attempts/{attempt}/jobs", {}, "jobs",
+                                   retries=2)
+    except RuntimeError:  # very large matrices time out server-side (502) at 100 per page
+        jobs, _, _ = gh.rest_pages(f"repos/{repo}/actions/runs/{run_id}/attempts/{attempt}/jobs", {}, "jobs",
+                                   per_page=30)
     out = []
     for j in jobs:
         row = {k: j.get(k) for k in JOB_FIELDS}
