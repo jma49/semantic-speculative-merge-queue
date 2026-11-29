@@ -16,7 +16,7 @@ def main():
     parser.add_argument("--verify-only", action="store_true", required=True)
     parser.add_argument("--full-resimulation", action="store_true",
                         help="also re-run every cell of the v11 simulation runs and compare byte for byte "
-                             "(about 25 CPU-minutes; see README)")
+                             "(about 6 CPU-hours; see README)")
     args = parser.parse_args()
     # Evidence the manuscript no longer cites (the eight-day queue audit, and simulations under the
     # superseded batch-membership fault model) stays verifiable in the repository. The anonymous
@@ -38,9 +38,15 @@ def main():
         ("eval/export_v10_displays.py", "--check"),
         ("-m", "unittest", "tests.test_tree_faults", "tests.test_fast_graph", "tests.test_v10_displays"),
     ]
-    # Generalization and robustness runs (reports/generalization_v11.md).
+    # Generalization and robustness runs (reports/generalization_v11.md). A review package that is not yet
+    # updated to cite them omits all five; a partial set is an error.
+    v11_runs = ("v11_matched_arms", "v11_capacity_bound", "v11_latency_export", "v11_predictor_sweep",
+                "v11_bugsjs_express")
+    present = [r for r in v11_runs if (ROOT / "runs" / r).exists()]
+    if present and len(present) != len(v11_runs):
+        raise SystemExit(f"Incomplete v11 evidence: missing {sorted(set(v11_runs) - set(present))}")
     resim = ("--resimulate",) if args.full_resimulation else ()
-    checks += [
+    checks += [] if not present else [
         *(("eval/v11/" + name, "--verify-only", *resim) for name in (
             "matched_arms.py", "capacity.py", "latency_export.py", "predictor_sweep.py")),
         ("eval/bugsjs_v11/harness.py", "--verify-only"),
