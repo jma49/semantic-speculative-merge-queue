@@ -73,9 +73,13 @@ def admissions(D) -> List[Dict]:
     return sorted(out, key=lambda a: (a["added"], a["pr"]))
 
 
-def removal_reasons(D) -> Counter:
+def removal_reasons(D, default_branch=True) -> Counter:
+    """Removal reasons in the window for PRs based on the default branch (default_branch=True) or on other bases."""
     c = Counter()
+    default = D["prs"]["meta"]["defaultBranchRef"]["name"]
     for pr in D["prs"]["prs"]:
+        if (pr["baseRefName"] == default) != default_branch:
+            continue
         for e in pr["events"]:
             if e["__typename"] == "RemovedFromMergeQueueEvent" and START <= e["createdAt"] < END:
                 c[(e.get("reason") or "").lower() or "none"] += 1
@@ -145,9 +149,13 @@ def denominators(D) -> Dict:
     runs = window_runs(D)
     pairs, fb = untested_pairs(D)
     reasons = removal_reasons(D)
+    other = removal_reasons(D, default_branch=False)
     return {"admissions": len(adm), "queued_prs": len({a["pr"] for a in adm}),
+            "default_branch": D["prs"]["meta"]["defaultBranchRef"]["name"],
             "removals": dict(sorted(reasons.items())), "removals_total": sum(reasons.values()),
             "failed_checks_removals": reasons.get("failed_checks", 0),
+            "removals_other_bases": dict(sorted(other.items())),
+            "failed_checks_removals_other_bases": other.get("failed_checks", 0),
             "merge_group_runs": len(runs), "merge_group_run_attempts": sum(r["run_attempt"] or 1 for r in runs),
             "merge_groups": len({r["head_sha"] for r in runs}),
             "untested_pairs": sum(len(v) for v in pairs.values()), "t_ci_fallback_admissions": fb,
@@ -281,8 +289,10 @@ def record_features(D, rec, ctx, variant=None) -> Dict:
     if rec["final"]["state"] == "MERGED" and rec["final"].get("merge_commit_parents") and rec["group_base"] and \
             rec["final"]["merge_commit_parents"][0] == rec["group_base"]:
         bd = {"files": []}
+    base = ctx["bases"].get(rec["pr"])
     return {
         "repo": rec["repo"], "pr": rec["pr"], "removed_at": rec["removed_at"], "group_head": rec["group_head"],
+        "base_branch": base, "in_q_population": base == ctx["default"],
         "runs_found": bool(runs), "any_run_bad": bool(bad_runs), "bad_run_conclusions": bad_runs,
         "failing_jobs": jobs, "artefacts": arts, "pr_files": pr_files,
         "head_source": "merge-group commit parent" if len(rec["group_commit"]["parents"]) == 2 else
@@ -308,7 +318,8 @@ def context(D):
     return {"by_head": by_head, "sigs": signatures_by_head(D), "sigs_a1": signatures_by_head(D, "amendment1"),
             "files": {int(k): v for k, v in D["admitted"]["files"].items()},
             "partner_files": {int(k): v for k, v in D["evidence"]["partner_files"].items()},
-            "logs": D["logs"]["jobs"]}
+            "logs": D["logs"]["jobs"], "default": D["prs"]["meta"]["defaultBranchRef"]["name"],
+            "bases": {p["number"]: p["baseRefName"] for p in D["prs"]["prs"]}}
 
 
 def record_id(rec) -> str:

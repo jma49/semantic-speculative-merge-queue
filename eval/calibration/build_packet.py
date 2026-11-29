@@ -4,7 +4,7 @@ Outputs (annotation/calibration/):
   packet.html             self-contained evidence packet for all records (no pre-labels shown)
   packet_md/<stem>.md     the same evidence as Markdown, one file per repository
   label_sheet.csv/.json   one row per failed_checks removal, human columns empty
-  records.json            the judgement-free feature records behind the packet (input of estimate.py)
+  records.json.gz         the judgement-free feature records behind the packet (reference; estimate.py recomputes)
   denominators.json       per-repository denominators (queued PRs, removals by reason, runs, pairs)
   prelabels_auto.json     PROVISIONAL decision-tree output; an aid for Phase-2 adjudication only, never sealed
 
@@ -22,12 +22,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from eval.calibration import features as F, rules  # noqa: E402
+from eval.calibration.gh import det_gzip  # noqa: E402
 from eval.calibration.common import ANNOT, CLASSES, PROTOCOL, PROTOCOL_PATH, repos, sha256_file, stem  # noqa: E402
 
 HUMAN = ["annotator_A_class", "annotator_A_partner", "annotator_A_node", "annotator_A_notes",
          "annotator_B_class", "annotator_B_partner", "annotator_B_node", "annotator_B_notes",
          "adjudicated_class", "adjudicated_partner", "adjudicated_partner_kind", "adjudication_notes"]
-FIXED = ["record_id", "repo", "pr", "removed_at", "group_head", "pr_url", "run_urls"]
+FIXED = ["record_id", "repo", "pr", "removed_at", "base_branch", "in_q_population", "group_head", "pr_url", "run_urls"]
 SHOW_LINES = 120
 SHOW_JOBS = 6
 SHOW_CANDS = 60
@@ -69,6 +70,9 @@ def md_record(i, f):
     r, L = f["raw"], []
     repo = f["repo"]
     L.append(f"### {i}. `{f['record_id']}`")
+    if not f["in_q_population"]:
+        L.append(f"- **base `{f['base_branch']}` is not the default branch: outside the q population (Sec. 3); candidate "
+                 f"partners below are default-branch landings only, so the partner evidence is partial**")
     L.append(f"- PR: https://github.com/{repo}/pull/{f['pr']} · removed {f['removed_at']} by {r['removal_actor']} · "
              f"admitted {r['added_at']} · group head `{(f['group_head'] or '')[:12]}` · base `{(r['group_base'] or '')[:12]}`")
     L.append(f"- PR files ({len(f['pr_files'])}): " + ", ".join(f"`{x}`" for x in f["pr_files"][:25]) +
@@ -145,6 +149,11 @@ def guide_md():
          "Derived from the pre-registered decision tree (`docs/preregistration/conflict_calibration.md` §5; frozen JSON "
          "`docs/preregistration/conflict_calibration_protocol.json`). Label every row of `label_sheet.csv`.",
          "",
+         "**Before Phase 1:** the authors record a decision on the proposed Amendment 1 "
+         "(`docs/preregistration/conflict_calibration_amendment1_proposal.md`: fail-fast cancelled siblings, bare HTTP "
+         "status numbers, log context lines, aggregator signatures) in its decision table. Apply the frozen "
+         "definitions unless an item was adopted there, and state which version you applied in the notes.",
+         "",
          "**Phase 1 (independent):** do not open `prelabels_auto.json` and do not discuss records with the other "
          "annotator. Fill `annotator_X_class` (one of: " + ", ".join(f"`{c}`" for c in CLASSES) + "), "
          "`annotator_X_partner` (PR number, `unidentified`, or `none`), `annotator_X_node` (N0–N7: the first node "
@@ -198,10 +207,11 @@ def html_packet(recs, dens):
              f"<code>{sha256_file(PROTOCOL_PATH)[:16]}</code>). Evidence only: automated pre-labels are not shown here. "
              f"Log excerpts are untrusted text from public CI logs.</p>",
              "<table><tr><th>repository</th><th>records</th><th>queued PRs</th><th>failed_checks removals</th>"
-             "<th>merge-group runs</th></tr>"]
+             "<th>merge-group runs</th><th>failed_checks, other bases</th></tr>"]
     for repo, d in dens.items():
         parts.append(f"<tr><td><a href='#{esc(stem(repo))}'>{esc(repo)}</a></td><td>{len(by_repo.get(repo, []))}</td>"
-                     f"<td>{d['queued_prs']}</td><td>{d['failed_checks_removals']}</td><td>{d['merge_group_runs']}</td></tr>")
+                     f"<td>{d['queued_prs']}</td><td>{d['failed_checks_removals']}</td><td>{d['merge_group_runs']}</td>"
+                     f"<td>{d['failed_checks_removals_other_bases']}</td></tr>")
     parts.append("</table>")
     i = 0
     for repo, rs in by_repo.items():
@@ -262,6 +272,7 @@ def main():
     rows = []
     for f in recs:
         rows.append({"record_id": f["record_id"], "repo": f["repo"], "pr": f["pr"], "removed_at": f["removed_at"],
+                     "base_branch": f["base_branch"], "in_q_population": "yes" if f["in_q_population"] else "no",
                      "group_head": f["group_head"] or "", "pr_url": f"https://github.com/{f['repo']}/pull/{f['pr']}",
                      "run_urls": " ".join(f"https://github.com/{f['repo']}/actions/runs/{x}" for x in f["raw"]["run_ids"]),
                      **{h: "" for h in HUMAN}})
@@ -274,7 +285,9 @@ def main():
                                                         "rows": rows}, indent=1) + "\n")
     (ANNOT / "guide.md").write_text(guide_md())
     slim = [{k: v for k, v in f.items() if k not in ("seq", "_prelabel_amendment1")} for f in recs]
-    (ANNOT / "records.json").write_text(json.dumps(slim, sort_keys=True, separators=(",", ":")) + "\n")
+    (ANNOT / "records.json.gz").write_bytes(det_gzip(json.dumps(slim, sort_keys=True, separators=(",", ":")).encode()))
+    if (ANNOT / "records.json").exists():
+        (ANNOT / "records.json").unlink()
     (ANNOT / "denominators.json").write_text(json.dumps(dens, indent=1, sort_keys=True) + "\n")
     pre = {"PROVISIONAL": "Automated mechanical application of the pre-registered decision tree. NOT FINAL. An aid for "
                           "Phase-2 adjudication only; must not be shown during Phase 1 and must never enter a sealed "

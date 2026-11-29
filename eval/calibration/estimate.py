@@ -104,6 +104,8 @@ def repo_block(repo, D, rows, window=None, exclude_fallback=False):
         rows = [r for r in rows if int(r["pr"]) not in fb_prs]
     queued = {a["pr"] for a in adm}
     N = len(queued)
+    outside = [r for r in rows if r.get("in_q_population") == "no"]
+    rows = [r for r in rows if r.get("in_q_population") != "no"]
     inter = [r for r in rows if r["adjudicated_class"] == "interaction_landed"]
     k = len({int(r["pr"]) for r in inter if int(r["pr"]) in queued})
     k_id = len({int(r["pr"]) for r in inter if partner_identified(r) and int(r["pr"]) in queued})
@@ -117,6 +119,8 @@ def repo_block(repo, D, rows, window=None, exclude_fallback=False):
     ip = len(F.inflight_pairs(D))
     return {
         "queued_prs": N, "admissions": len(adm), "failed_checks_records": len(rows),
+        "records_outside_q_population": len(outside),
+        "records_outside_by_class": dict(sorted(Counter(r["adjudicated_class"] for r in outside).items())),
         "records_by_class": dict(sorted(Counter(r["adjudicated_class"] for r in rows).items())),
         "prs_by_class": dict(sorted(Counter(c for _, c in {(int(r["pr"]), r["adjudicated_class"])
                                                           for r in rows}).items())),
@@ -199,6 +203,10 @@ def compute(rows, provisional, targets=None):
         have = {r["record_id"] for r in by_repo.get(repo, [])}
         if want != have:
             raise SystemExit(f"{repo}: label sheet records differ from data ({len(want ^ have)} mismatches)")
+        default = D["prs"]["meta"]["defaultBranchRef"]["name"]
+        bases = {p["number"]: p["baseRefName"] for p in D["prs"]["prs"]}
+        for r in by_repo[repo]:  # population membership comes from the data, not from the sheet
+            r["in_q_population"] = "yes" if bases.get(int(r["pr"])) == default else "no"
         dens[repo] = F.denominators(D)
         blocks[repo] = repo_block(repo, D, by_repo[repo])
         sens_fb[repo] = repo_block(repo, D, by_repo[repo], exclude_fallback=True)["q"]
