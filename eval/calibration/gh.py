@@ -12,6 +12,7 @@ until X-RateLimit-Reset when fewer than RESERVE calls remain. Secondary limits (
 from __future__ import annotations
 
 import gzip
+import http.client
 import hashlib
 import json
 import os
@@ -127,7 +128,7 @@ def rest(path: str, query: Optional[Dict[str, Any]] = None, *, cache: bool = Tru
                 delay = min(delay * 2, 120)
                 continue
             raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
             time.sleep(delay)
             delay = min(delay * 2, 120)
     raise RuntimeError(f"REST failed after retries: {url}")
@@ -176,7 +177,7 @@ def graphql(query: str, variables: Optional[Dict[str, Any]] = None, *, cache: bo
                 delay = min(delay * 2, 120)
                 continue
             raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
             time.sleep(delay)
             delay = min(delay * 2, 120)
             continue
@@ -232,7 +233,7 @@ def job_log(repo: str, job_id: int) -> Tuple[Optional[bytes], int, str]:
                         continue
                     status = 1000 + blob_exc.code  # 1xxx = storage status after a valid redirect
                     break
-                except (urllib.error.URLError, TimeoutError, ConnectionError):
+                except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
                     time.sleep(delay)
                     delay *= 2
                     continue
@@ -245,7 +246,7 @@ def job_log(repo: str, job_id: int) -> Tuple[Optional[bytes], int, str]:
                 continue
             status = exc.code
             break
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
             time.sleep(delay)
             delay *= 2
     ck.parent.mkdir(parents=True, exist_ok=True)
