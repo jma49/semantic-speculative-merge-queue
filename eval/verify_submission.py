@@ -5,15 +5,19 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
-from export_v8_displays import export_v8
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "eval"), str(ROOT)]  # also under python -I, which omits the script directory
+from export_v8_displays import export_v8  # noqa: E402
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-only", action="store_true", required=True)
-    parser.parse_args()
+    parser.add_argument("--full-resimulation", action="store_true",
+                        help="also re-run every cell of the v11 simulation runs and compare byte for byte "
+                             "(about 25 CPU-minutes; see README)")
+    args = parser.parse_args()
     # Evidence the manuscript no longer cites (the eight-day queue audit, and simulations under the
     # superseded batch-membership fault model) stays verifiable in the repository. The anonymous
     # review package omits it, and its checks then do not apply.
@@ -33,6 +37,14 @@ def main():
         ("eval/load_sweep/harness.py", "--verify-only"),
         ("eval/export_v10_displays.py", "--check"),
         ("-m", "unittest", "tests.test_tree_faults", "tests.test_fast_graph", "tests.test_v10_displays"),
+    ]
+    # Generalization and robustness runs (reports/generalization_v11.md).
+    resim = ("--resimulate",) if args.full_resimulation else ()
+    checks += [
+        *(("eval/v11/" + name, "--verify-only", *resim) for name in (
+            "matched_arms.py", "capacity.py", "latency_export.py", "predictor_sweep.py")),
+        ("eval/bugsjs_v11/harness.py", "--verify-only"),
+        ("-m", "unittest", "tests.test_v11_common", "tests.test_v11_predictors", "tests.test_v11_bugsjs"),
     ]
     if (ROOT / "AI_USAGE.md").exists():  # the anonymous package omits the provenance log
         checks.append(("scripts/gen_ai_disclosure.py", "--check"))
