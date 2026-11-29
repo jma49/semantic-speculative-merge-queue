@@ -1,0 +1,166 @@
+{
+  "microsoft/TypeScript": {
+    "admissions": 216,
+    "admitted_with_older_admission": 0,
+    "admitted_without_workflow_branch": 0,
+    "branch_prs": 202,
+    "branch_prs_missing_admission": [],
+    "by_workflow": {
+      "CI": {
+        "conclusions": {
+          "failure": 18,
+          "success": 207
+        },
+        "elapsed_min_all_completed": {
+          "max": 70.65,
+          "mean": 19.908222222222225,
+          "n": 225,
+          "p50": 17.35,
+          "p90": 28.02,
+          "p95": 29.226666666666663,
+          "p99": 37.18266666666666,
+          "share_above_12": 0.9466666666666667,
+          "share_above_16": 0.7022222222222222,
+          "share_above_20": 0.37333333333333335,
+          "share_outside_frozen_12pm4": 0.7022222222222222,
+          "std": 6.783604985005582
+        },
+        "elapsed_min_success": {
+          "max": 70.65,
+          "mean": 19.78180354267311,
+          "n": 207,
+          "p50": 17.3,
+          "p90": 27.98,
+          "p95": 29.273333333333333,
+          "p99": 37.245666666666665,
+          "share_above_12": 0.9565217391304348,
+          "share_above_16": 0.7053140096618358,
+          "share_above_20": 0.3526570048309179,
+          "share_outside_frozen_12pm4": 0.7053140096618358,
+          "std": 6.773434426037556
+        },
+        "missing_duration": 0,
+        "retried_attempts": 0,
+        "runs": 225
+      }
+    },
+    "distinct_admitted_prs": 202,
+    "eligible_prs": 640,
+    "max_timeline_pages": 1,
+    "readmission_events": 14,
+    "readmitted_prs": 13,
+    "removal_reasons": {
+      "failed_checks": 10,
+      "manual": 3,
+      "merge_conflict": 1,
+      "merged": 203
+    },
+    "removals": 217,
+    "repo": "microsoft/TypeScript",
+    "unparsed_branches": 0,
+    "workflow_day_ledger_days": 30,
+    "workflow_day_total_matches": true,
+    "workflow_runs": 225
+  },
+  "rust-lang/cargo": {
+    "admissions": 120,
+    "admitted_with_older_admission": 0,
+    "admitted_without_workflow_branch": 0,
+    "branch_prs": 95,
+    "branch_prs_missing_admission": [],
+    "by_workflow": {
+      "CI": {
+        "conclusions": {
+          "cancelled": 3,
+          "failure": 19,
+          "success": 99
+        },
+        "elapsed_min_all_completed": {
+          "max": 360.43333333333334,
+          "mean": 33.78677685950413,
+          "n": 121,
+          "p50": 33.416666666666664,
+          "p90": 36.96666666666667,
+          "p95": 37.36666666666667,
+          "p99": 51.44999999999995,
+          "share_above_12": 0.9173553719008265,
+          "share_above_16": 0.9090909090909091,
+          "share_above_20": 0.8677685950413223,
+          "share_outside_frozen_12pm4": 0.9421487603305785,
+          "std": 31.02253549482702
+        },
+        "elapsed_min_success": {
+          "max": 54.71666666666667,
+          "mean": 33.964646464646464,
+          "n": 99,
+          "p50": 33.833333333333336,
+          "p90": 37.04666666666667,
+          "p95": 37.39833333333333,
+          "p99": 38.70999999999994,
+          "share_above_12": 0.98989898989899,
+          "share_above_16": 0.98989898989899,
+          "share_above_20": 0.98989898989899,
+          "share_outside_frozen_12pm4": 1.0,
+          "std": 4.3031324382055285
+        },
+        "missing_duration": 0,
+        "retried_attempts": 3,
+        "runs": 121
+      },
+      "Crabwatch": {
+        "conclusions": {
+          "success": 121
+        },
+        "elapsed_min_all_completed": {
+          "max": 4.25,
+          "mean": 0.2665289256198347,
+          "n": 121,
+          "p50": 0.23333333333333334,
+          "p90": 0.2833333333333333,
+          "p95": 0.3,
+          "p99": 0.5199999999999996,
+          "share_above_12": 0.0,
+          "share_above_16": 0.0,
+          "share_above_20": 0.0,
+          "share_outside_frozen_12pm4": 1.0,
+          "std": 0.36702021439794746
+        },
+        "elapsed_min_success": {
+          "max": 4.25,
+          "mean": 0.2665289256198347,
+          "n": 121,
+          "p50": 0.23333333333333334,
+          "p90": 0.2833333333333333,
+          "p95": 0.3,
+          "p99": 0.5199999999999996,
+          "share_above_12": 0.0,
+          "share_above_16": 0.0,
+          "share_above_20": 0.0,
+          "share_outside_frozen_12pm4": 1.0,
+          "std": 0.36702021439794746
+        },
+        "missing_duration": 0,
+        "retried_attempts": 0,
+        "runs": 121
+      }
+    },
+    "distinct_admitted_prs": 95,
+    "eligible_prs": 216,
+    "max_timeline_pages": 1,
+    "readmission_events": 25,
+    "readmitted_prs": 17,
+    "removal_reasons": {
+      "checks_timed_out": 1,
+      "failed_checks": 21,
+      "manual": 1,
+      "merge_conflict": 2,
+      "merged": 94
+    },
+    "removals": 119,
+    "repo": "rust-lang/cargo",
+    "unparsed_branches": 0,
+    "workflow_day_ledger_days": 30,
+    "workflow_day_total_matches": true,
+    "workflow_runs": 242
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "artifact_sha256": "14f6d2459e7565c1a62310272d9c06309eaf66891ddf0ca7e0a292906473fbaa",
+  "command": "python3 eval/warmup_expansion/harness.py",
+  "dataset_sha256": "e67ee3839f5d0bd19d9415a12ea16cf875b92196dabf7394dd3e5c647b7e3a79",
+  "experiment": "v10_warmup_expansion",
+  "git_commit": "9a5e88ee8d80e0d0e2f349158d772ae1dd61fc68",
+  "harness_sha256": "44fddb1a3c1369f1562240ede4e964f7920d124f2dbd2ee7ba116ebeefe0fab7",
+  "horizons": [
+    50,
+    200,
+    500,
+    750
+  ],
+  "inputs": {
+    "data/warmup_expansion/kubernetes_kubernetes.json": "7794dde20b92dbd6810dafdaf03ba13c420afcfc682034d349c3251e78e894cb",
+    "data/warmup_expansion/kubernetes_kubernetes.selection.json": "67fbad1981d5b7d2a2c63f2ebdb6c4efff012ccffa3f51b7581d4f0080decb9d",
+    "data/warmup_expansion/microsoft_TypeScript.json": "5226338f3abc0d8f0a548d0bf3bc7130d9488bcc9f305a0e474f33a7b2bc2def",
+    "data/warmup_expansion/microsoft_TypeScript.selection.json": "ceee2b7d9cca52f997388100b50306ff815f353a85836b2bab94a9d6e4f16680",
+    "data/warmup_expansion/vercel_next.js.json": "b2eb7bdbaf4259d9efae1a859db17a8d4f87258e6ce121d188a4c2b553857563",
+    "data/warmup_expansion/vercel_next.js.selection.json": "fee8a0bf837cc81ea4d98aa45e7e0747b88f56deed01c7f2b83445445a4ac8c6",
+    "eval/baselines_v8/engine.py": "a9e85118e7912e845131eb66cc4d8b493f00a00be26fda66d97ccc119719cc81",
+    "eval/baselines_v8/export_v8_baselines.py": "5dc4e56fc1a085f3023281ae03cd9967ef6fcd64237cf0ac03c5de43f048739a",
+    "eval/baselines_v8/harness_v8_baselines.py": "0c2c727449ad9d27a184ec4d02d63925589e787f78661feedd281d959763b2fe",
+    "eval/baselines_v8/specs.py": "0b3fb5e8254662442510241ab2f2441541edc6c90c72db256c02d57e6a12e6d4",
+    "eval/tree_faults/engine.py": "4c5c125540d1bd8a3315a494ea59759d32867c4316583fdace928039f244f35f",
+    "eval/tree_faults/harness.py": "7d7e50db5155859ba59bda9004918ae6877d3cee1d49a6c775546fa0f1ae23d1",
+    "eval/tree_faults/partition_audit.py": "e2e95d43cb20240c243651dcf8814e4b8c4095f314ac1c9fd6c915b8f6ed8c4d",
+    "eval/tree_faults/report.py": "d5df0a861ed4120afc83462ee30b215e799cb142f7c4b03e12c996a68ed5857b",
+    "eval/warmup_expansion/fetch.py": "d8922ec877ff8dbb287cddb788c4d0d5d10ab5dfed2ebfacdb789c466ac5b741",
+    "eval/warmup_expansion/harness.py": "92696f27c6464d9209ad51601a23b9a6857c43144e7e1122942c351b9053c670",
+    "eval/warmup_expansion/protocol.json": "534230aef76f751f214bcb5738bf8ae7d28ca60c97476f2357d0d10c159775d8",
+    "src/ssmq/__init__.py": "827f2703ecf7c9fcbd5f838884dd66bb77cc1052630bc7848e5419436ba71d6d",
+    "src/ssmq/blame_bench.py": "98e29bc9172b3bfee8219cc5955250037b0c2b23ccdec561f82330ce1f1ea8ea",
+    "src/ssmq/git_replay.py": "41f7510d0dfe529f7674dd995bcd7d481b3bca65317b29dce19f112974d53037",
+    "src/ssmq/graph.py": "aacff8c5e8a5109edbd6aabb1dc7d7c18ff435b0d59d885052c5dae2e58cada4",
+    "src/ssmq/loader.py": "67411b430fc1d04b1c9858538b2a7a4815613f20a083372bfd056170b16f1a46",
+    "src/ssmq/models.py": "72a1be9191e1b4f2ff99a932f3d55261b5ecf0b18074d7a997e77852b9379cd9",
+    "src/ssmq/simulator.py": "2d865f76802c08f7cad2ba3c54957eae5ddeaad6f597764f2953fc17739fd219"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "policies": [
+    "StackedBatch-FIFO",
+    "StackedBatch-FilteredCone"
+  ],
+  "protocol": {
+    "cutoff_utc_inclusive": "2026-11-17T23:59:59Z",
+    "evaluation_suffix": 250,
+    "faults": "Independent evaluation-directory proxy, uniform unary defect risk 0.08, persistent tree conflict probability 0.005 per eligible pair, flake rate 0.05; identical ground truth, arrival stream and CI RNG protocol across horizons and paired policies.",
+    "files": "Fetch file paths and metadata for all selected PRs with GraphQL pagination. Cross-check path count against changedFiles; report any discrepancy and recover missing paths or fail closed. Freeze raw data for offline replay.",
+    "inference": "Per repository and horizon report means and paired bootstrap percentile intervals (10000 draws of 20 seeds, seed 11629) for filtered minus FIFO and filtered horizon minus 50. Report overlaps among all suffix PR pairs and recall versus injected directory-proxy conflicts. Report acceptance count, clean FRR, survivor P95 minutes, CI-minutes per accepted merge; density deterministic conditional on history, no seed CI.",
+    "limitations": "Repository selection and fixed merged-only suffix do not identify global queue arrival or failures. PRs on multiple branches flattened into a modeled queue. Report completeness relative to public API index.",
+    "load": "nominal 5x, 30 PR/hour after scaling merge-time gaps. Paired arms use W=8, K<=8 and the same D=4.",
+    "policies": [
+      "StackedBatch-FIFO",
+      "StackedBatch-FilteredCone"
+    ],
+    "repositories": [
+      "kubernetes/kubernetes",
+      "microsoft/TypeScript",
+      "vercel/next.js"
+    ],
+    "run_id": "warmup_expansion",
+    "seeds": [
+      1001,
+      1020
+    ],
+    "selection": "Per repository enumerate all GitHub search-indexed merged PRs, any base branch, in backward adjacent calendar intervals ending at cutoff. Split intervals to avoid the 1000-item cap, exhaust pages, compare count to enumerated unique IDs. Sort by (mergedAt, number), take latest 1000. No exclusions for size, author, bot or outcome.",
+    "warmup_preceding_suffix": [
+      50,
+      200,
+      500,
+      750
+    ]
+  },
+  "python_version": "3.9.6",
+  "record_count": 480,
+  "run_id": "v10_warmup_expansion",
+  "schema_version": "10.0",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020
+  ],
+  "timestamp_utc": "2026-11-29T00:32:07.156669+00:00"
+}

@@ -23,7 +23,10 @@ def main():
         ("eval/tree_faults/harness.py", "--verify-only"),
         ("eval/tree_faults/partition_audit.py",),
         ("eval/tree_faults/report.py", "--check"),
-        ("-m", "unittest", "tests.test_tree_faults"),
+        ("eval/queue30/analyze.py", "--verify-only"),
+        ("eval/warmup_expansion/harness.py", "--verify-only"),
+        ("eval/warmup_expansion/report.py", "--check"),
+        ("-m", "unittest", "tests.test_tree_faults", "tests.test_fast_graph"),
     ]
     env = dict(os.environ, PYTHONPATH=str(ROOT), PYTHONDONTWRITEBYTECODE="1")
     for check in checks:

@@ -1,0 +1,2870 @@
+{
+  "kubernetes": {
+    "cone": {
+      "50": {
+        "mean_injected_pairs": 10.65,
+        "mean_recall": 0.8358340842164372,
+        "overlap_share": 0.12404819277108434
+      },
+      "200": {
+        "mean_injected_pairs": 10.65,
+        "mean_recall": 0.9228879943585826,
+        "overlap_share": 0.21889156626506026
+      },
+      "500": {
+        "mean_injected_pairs": 10.65,
+        "mean_recall": 0.9492341482047365,
+        "overlap_share": 0.2754698795180723
+      },
+      "750": {
+        "mean_injected_pairs": 10.65,
+        "mean_recall": 0.9587796027501909,
+        "overlap_share": 0.30987951807228914
+      }
+    },
+    "filtered_minus_fifo": {
+      "50": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -279.7791346409513
+          },
+          "ci95": [
+            -354.1824728094914,
+            -207.53797293009066
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -279.7791346409513,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -2.94014944011363
+          },
+          "ci95": [
+            -3.8277888457813374,
+            -1.991227482523349
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -2.94014944011363,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": 0.0052716533456071794
+          },
+          "ci95": [
+            0.002002162541587466,
+            0.008360051663647098
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0052716533456071794,
+          "sign_test_p": 0.004425048828125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -1.05
+          },
+          "ci95": [
+            -1.7,
+            -0.35
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -1.05,
+          "sign_test_p": 0.004425048828125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -96.19041441249863
+          },
+          "ci95": [
+            -152.32035081679152,
+            -35.51746543930683
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -96.19041441249863,
+          "sign_test_p": 0.01181793212890625
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -318.93261267989243
+          },
+          "ci95": [
+            -391.02562259334064,
+            -248.25207074111327
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -318.93261267989243,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -3.2994884125629738
+          },
+          "ci95": [
+            -4.146464666952206,
+            -2.451927474362113
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -3.2994884125629738,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.009637260580463913
+          },
+          "ci95": [
+            0.005100936222601502,
+            0.014129169336239611
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.009637260580463913,
+          "sign_test_p": 0.001312255859375
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -2.15
+          },
+          "ci95": [
+            -3.15,
+            -1.2
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -2.15,
+          "sign_test_p": 0.001312255859375
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -177.3770930452951
+          },
+          "ci95": [
+            -226.5461126386168,
+            -127.60769653096231
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -177.3770930452951,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -350.5171084742077
+          },
+          "ci95": [
+            -426.68482924512807,
+            -273.77586886863503
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -350.5171084742077,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -3.026334343544703
+          },
+          "ci95": [
+            -3.9286475370843634,
+            -2.111734954225324
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -3.026334343544703,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.010973643720073836
+          },
+          "ci95": [
+            0.0067687827530585635,
+            0.015170705875188189
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.010973643720073836,
+          "sign_test_p": 0.000274658203125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -2.45
+          },
+          "ci95": [
+            -3.35,
+            -1.6
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -2.45,
+          "sign_test_p": 0.000274658203125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -169.10521712115172
+          },
+          "ci95": [
+            -221.8670310369172,
+            -114.23005224518599
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -169.10521712115172,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -332.29337522813006
+          },
+          "ci95": [
+            -410.8533380918834,
+            -248.18682133871047
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -332.29337522813006,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -3.4030604805797275
+          },
+          "ci95": [
+            -4.401514412053517,
+            -2.4043216012266635
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -3.4030604805797275,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.011871140333426341
+          },
+          "ci95": [
+            0.007568065275382126,
+            0.016800979306033588
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.011871140333426341,
+          "sign_test_p": 7.62939453125e-05
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -2.7
+          },
+          "ci95": [
+            -3.75,
+            -1.8
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -2.7,
+          "sign_test_p": 7.62939453125e-05
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -193.25682157345935
+          },
+          "ci95": [
+            -247.9307382966039,
+            -138.21262595020792
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -193.25682157345935,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "filtered_minus_filtered_at_50": {
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -39.15347803894111
+          },
+          "ci95": [
+            -82.20641074456148,
+            0.44607271666883436
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -39.15347803894111,
+          "sign_test_p": 0.26317596435546875
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -0.35933897244934465
+          },
+          "ci95": [
+            -0.9499175788222232,
+            0.26191300682992963
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -0.35933897244934465,
+          "sign_test_p": 0.26317596435546875
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0043656072348567335
+          },
+          "ci95": [
+            0.00025319304249421054,
+            0.008388139058783778
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0043656072348567335,
+          "sign_test_p": 0.454498291015625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -1.1
+          },
+          "ci95": [
+            -2.0,
+            -0.2
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -1.1,
+          "sign_test_p": 0.210113525390625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -81.1866786327965
+          },
+          "ci95": [
+            -124.50546771327808,
+            -34.90643440490685
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -81.1866786327965,
+          "sign_test_p": 0.01181793212890625
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -70.73797383325639
+          },
+          "ci95": [
+            -120.51446175428127,
+            -21.90199478005576
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -70.73797383325639,
+          "sign_test_p": 0.04138946533203125
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -0.08618490343107368
+          },
+          "ci95": [
+            -0.6832154662085698,
+            0.5284518457499832
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -0.08618490343107368,
+          "sign_test_p": 1.0
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.005701990374466658
+          },
+          "ci95": [
+            0.0020405145500146183,
+            0.009246730029310438
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.005701990374466658,
+          "sign_test_p": 0.09625244140625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -1.4
+          },
+          "ci95": [
+            -2.2,
+            -0.55
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -1.4,
+          "sign_test_p": 0.09625244140625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -72.91480270865311
+          },
+          "ci95": [
+            -115.91876553331494,
+            -29.027699364080114
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -72.91480270865311,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -52.514240587178755
+          },
+          "ci95": [
+            -99.23272598020057,
+            -5.418150475785884
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -52.514240587178755,
+          "sign_test_p": 0.11531829833984375
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -0.46291104046609793
+          },
+          "ci95": [
+            -1.053212514825443,
+            0.13360624096120793
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -0.46291104046609793,
+          "sign_test_p": 0.5034446716308594
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.006599486987819161
+          },
+          "ci95": [
+            0.0030886672783042653,
+            0.010571836664183064
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.006599486987819161,
+          "sign_test_p": 0.012725830078125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -1.65
+          },
+          "ci95": [
+            -2.55,
+            -0.85
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -1.65,
+          "sign_test_p": 0.012725830078125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -97.06640716096072
+          },
+          "ci95": [
+            -139.99665539805406,
+            -52.119325925624665
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -97.06640716096072,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "means": {
+      "StackedBatch-FIFO@200": {
+        "canceled_ci_minutes": 1197.7914640376578,
+        "ci_minutes_per_merged_pr": 21.69305040552082,
+        "false_rejection_rate": 0.007456899816945859,
+        "merged_prs": 219.65,
+        "p95_latency_min": 789.3473177990943,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@50": {
+        "canceled_ci_minutes": 1197.7914640376578,
+        "ci_minutes_per_merged_pr": 21.69305040552082,
+        "false_rejection_rate": 0.007456899816945859,
+        "merged_prs": 219.65,
+        "p95_latency_min": 789.3473177990943,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@500": {
+        "canceled_ci_minutes": 1197.7914640376578,
+        "ci_minutes_per_merged_pr": 21.69305040552082,
+        "false_rejection_rate": 0.007456899816945859,
+        "merged_prs": 219.65,
+        "p95_latency_min": 789.3473177990943,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@750": {
+        "canceled_ci_minutes": 1197.7914640376578,
+        "ci_minutes_per_merged_pr": 21.69305040552082,
+        "false_rejection_rate": 0.007456899816945859,
+        "merged_prs": 219.65,
+        "p95_latency_min": 789.3473177990943,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@200": {
+        "canceled_ci_minutes": 878.8588513577654,
+        "ci_minutes_per_merged_pr": 18.39356199295785,
+        "false_rejection_rate": 0.017094160397409776,
+        "merged_prs": 217.5,
+        "p95_latency_min": 611.9702247537991,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@50": {
+        "canceled_ci_minutes": 918.0123293967065,
+        "ci_minutes_per_merged_pr": 18.752900965407193,
+        "false_rejection_rate": 0.012728553162553039,
+        "merged_prs": 218.6,
+        "p95_latency_min": 693.1569033865956,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@500": {
+        "canceled_ci_minutes": 847.2743555634501,
+        "ci_minutes_per_merged_pr": 18.66671606197612,
+        "false_rejection_rate": 0.018430543537019697,
+        "merged_prs": 217.2,
+        "p95_latency_min": 620.2421006779425,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@750": {
+        "canceled_ci_minutes": 865.4980888095276,
+        "ci_minutes_per_merged_pr": 18.289989924941093,
+        "false_rejection_rate": 0.0193280401503722,
+        "merged_prs": 216.95,
+        "p95_latency_min": 596.0904962256349,
+        "stale_rechecks": 0.0
+      }
+    }
+  },
+  "nextjs": {
+    "cone": {
+      "50": {
+        "mean_injected_pairs": 9.25,
+        "mean_recall": 0.3983576146076146,
+        "overlap_share": 0.026666666666666665
+      },
+      "200": {
+        "mean_injected_pairs": 9.25,
+        "mean_recall": 0.47897727272727275,
+        "overlap_share": 0.09015261044176706
+      },
+      "500": {
+        "mean_injected_pairs": 9.25,
+        "mean_recall": 0.5176845376845377,
+        "overlap_share": 0.1370281124497992
+      },
+      "750": {
+        "mean_injected_pairs": 9.25,
+        "mean_recall": 0.6399192474192474,
+        "overlap_share": 0.1821686746987952
+      }
+    },
+    "filtered_minus_fifo": {
+      "50": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": 2.6528062851077947
+          },
+          "ci95": [
+            -57.45040413238989,
+            68.0045270560365
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 2.6528062851077947,
+          "sign_test_p": 0.8238029479980469
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": 0.5266277615396143
+          },
+          "ci95": [
+            0.2482173908040787,
+            0.792313057547269
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.5266277615396143,
+          "sign_test_p": 0.04138946533203125
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": 0.0030666770277349847
+          },
+          "ci95": [
+            0.0006791283039230226,
+            0.005490627257493033
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0030666770277349847,
+          "sign_test_p": 0.03515625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": -0.75
+          },
+          "ci95": [
+            -1.35,
+            -0.2
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -0.75,
+          "sign_test_p": 0.03515625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": 14.076845111400734
+          },
+          "ci95": [
+            -6.340982214465313,
+            33.921025872802694
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 14.076845111400734,
+          "sign_test_p": 0.26317596435546875
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -74.74790206721735
+          },
+          "ci95": [
+            -127.42682980792465,
+            -18.045311181052522
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -74.74790206721735,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -1.211145563197771
+          },
+          "ci95": [
+            -1.7616256220542645,
+            -0.6427237858331998
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -1.211145563197771,
+          "sign_test_p": 0.01181793212890625
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": 0.004509772379687481
+          },
+          "ci95": [
+            0.0018513770972875636,
+            0.007091573070670582
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.004509772379687481,
+          "sign_test_p": 0.021270751953125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -1.1
+          },
+          "ci95": [
+            -1.65,
+            -0.5
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -1.1,
+          "sign_test_p": 0.00738525390625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": 10.905291484531284
+          },
+          "ci95": [
+            -22.219249854978678,
+            44.090487191445334
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 10.905291484531284,
+          "sign_test_p": 0.8238029479980469
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -171.80272418357364
+          },
+          "ci95": [
+            -236.2096786203872,
+            -102.43640708101252
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -171.80272418357364,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -1.3801505505635145
+          },
+          "ci95": [
+            -2.0017506269160257,
+            -0.743914962019687
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -1.3801505505635145,
+          "sign_test_p": 0.01181793212890625
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": 0.005386682215556425
+          },
+          "ci95": [
+            0.0027582966745181,
+            0.008044637254689315
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.005386682215556425,
+          "sign_test_p": 0.00738525390625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -1.3
+          },
+          "ci95": [
+            -1.85,
+            -0.75
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -1.3,
+          "sign_test_p": 0.0009765625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -5.834200846874518
+          },
+          "ci95": [
+            -48.37297331439121,
+            35.18947147805669
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -5.834200846874518,
+          "sign_test_p": 0.8238029479980469
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -155.79473038786855
+          },
+          "ci95": [
+            -229.798838442467,
+            -75.99915578305198
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -155.79473038786855,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -1.5574695822417426
+          },
+          "ci95": [
+            -2.3247825858950244,
+            -0.7542551525719732
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -1.5574695822417426,
+          "sign_test_p": 0.04138946533203125
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": 0.0036460583700901007
+          },
+          "ci95": [
+            0.0012370048419915955,
+            0.006435077354608727
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.0036460583700901007,
+          "sign_test_p": 0.049041748046875
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -0.95
+          },
+          "ci95": [
+            -1.55,
+            -0.4
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -0.95,
+          "sign_test_p": 0.012725830078125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -27.74871033869398
+          },
+          "ci95": [
+            -74.81943778685226,
+            21.222490755148236
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -27.74871033869398,
+          "sign_test_p": 0.26317596435546875
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "filtered_minus_filtered_at_50": {
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -77.40070835232515
+          },
+          "ci95": [
+            -156.1806129715947,
+            -5.91064606483356
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -77.40070835232515,
+          "sign_test_p": 0.11531829833984375
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -1.7377733247373854
+          },
+          "ci95": [
+            -2.351531019245381,
+            -1.139425635651398
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -1.7377733247373854,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": 0.0014430953519524964
+          },
+          "ci95": [
+            -0.002255874886546412,
+            0.0048464320546175825
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0014430953519524964,
+          "sign_test_p": 0.3017578125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -0.35
+          },
+          "ci95": [
+            -1.05,
+            0.4
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -0.35,
+          "sign_test_p": 0.3017578125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": -3.171553626869451
+          },
+          "ci95": [
+            -42.167910997867125,
+            34.62676259506469
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -3.171553626869451,
+          "sign_test_p": 0.5034446716308594
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -174.45553046868145
+          },
+          "ci95": [
+            -267.5626407996974,
+            -83.34926599384582
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -174.45553046868145,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -1.906778312103129
+          },
+          "ci95": [
+            -2.6347687878625714,
+            -1.1863960699937297
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -1.906778312103129,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": 0.0023200051878214402
+          },
+          "ci95": [
+            -0.0014422169963933219,
+            0.006232148394460761
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0023200051878214402,
+          "sign_test_p": 0.454498291015625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -0.55
+          },
+          "ci95": [
+            -1.4,
+            0.25
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -0.55,
+          "sign_test_p": 0.454498291015625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": -19.911045958275253
+          },
+          "ci95": [
+            -70.71039128855172,
+            27.18629686626764
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -19.911045958275253,
+          "sign_test_p": 0.5034446716308594
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -158.44753667297636
+          },
+          "ci95": [
+            -248.12678841735533,
+            -68.92999161924529
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -158.44753667297636,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -2.084097343781357
+          },
+          "ci95": [
+            -2.9086847065877763,
+            -1.2259066687328506
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -2.084097343781357,
+          "sign_test_p": 0.01181793212890625
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": 0.000579381342355116
+          },
+          "ci95": [
+            -0.0027259153490272092,
+            0.0040466035928311776
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.000579381342355116,
+          "sign_test_p": 1.0
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -0.2
+          },
+          "ci95": [
+            -0.95,
+            0.5
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -0.2,
+          "sign_test_p": 1.0
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": -41.82555545009471
+          },
+          "ci95": [
+            -91.87565202986085,
+            8.016158699988045
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -41.82555545009471,
+          "sign_test_p": 0.26317596435546875
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "nextjs": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "means": {
+      "StackedBatch-FIFO@200": {
+        "canceled_ci_minutes": 1099.5233809304425,
+        "ci_minutes_per_merged_pr": 20.159804208051987,
+        "false_rejection_rate": 0.00627804344176454,
+        "merged_prs": 222.6,
+        "p95_latency_min": 689.0739457112224,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@50": {
+        "canceled_ci_minutes": 1099.5233809304425,
+        "ci_minutes_per_merged_pr": 20.159804208051987,
+        "false_rejection_rate": 0.00627804344176454,
+        "merged_prs": 222.6,
+        "p95_latency_min": 689.0739457112224,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@500": {
+        "canceled_ci_minutes": 1099.5233809304425,
+        "ci_minutes_per_merged_pr": 20.159804208051987,
+        "false_rejection_rate": 0.00627804344176454,
+        "merged_prs": 222.6,
+        "p95_latency_min": 689.0739457112224,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@750": {
+        "canceled_ci_minutes": 1099.5233809304425,
+        "ci_minutes_per_merged_pr": 20.159804208051987,
+        "false_rejection_rate": 0.00627804344176454,
+        "merged_prs": 222.6,
+        "p95_latency_min": 689.0739457112224,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@200": {
+        "canceled_ci_minutes": 1024.775478863225,
+        "ci_minutes_per_merged_pr": 18.948658644854216,
+        "false_rejection_rate": 0.01078781582145202,
+        "merged_prs": 221.5,
+        "p95_latency_min": 699.9792371957539,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@50": {
+        "canceled_ci_minutes": 1102.1761872155503,
+        "ci_minutes_per_merged_pr": 20.686431969591602,
+        "false_rejection_rate": 0.009344720469499525,
+        "merged_prs": 221.85,
+        "p95_latency_min": 703.1507908226233,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@500": {
+        "canceled_ci_minutes": 927.7206567468689,
+        "ci_minutes_per_merged_pr": 18.779653657488474,
+        "false_rejection_rate": 0.011664725657320966,
+        "merged_prs": 221.3,
+        "p95_latency_min": 683.239744864348,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@750": {
+        "canceled_ci_minutes": 943.728650542574,
+        "ci_minutes_per_merged_pr": 18.602334625810247,
+        "false_rejection_rate": 0.00992410181185464,
+        "merged_prs": 221.65,
+        "p95_latency_min": 661.3252353725286,
+        "stale_rechecks": 0.0
+      }
+    }
+  },
+  "pooled": {
+    "cone": {
+      "50": {
+        "mean_injected_pairs": 17.8,
+        "mean_recall": 0.6000565560056388,
+        "overlap_share": 0.11219277108433735
+      },
+      "200": {
+        "mean_injected_pairs": 17.8,
+        "mean_recall": 0.7070475190074887,
+        "overlap_share": 0.22938688085676037
+      },
+      "500": {
+        "mean_injected_pairs": 17.8,
+        "mean_recall": 0.7328851337576734,
+        "overlap_share": 0.2702115127175368
+      },
+      "750": {
+        "mean_injected_pairs": 17.8,
+        "mean_recall": 0.7768118551843948,
+        "overlap_share": 0.2967710843373494
+      }
+    },
+    "filtered_minus_fifo": {
+      "50": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -279.7791346409513,
+            "nextjs": 2.6528062851077947,
+            "typescript": -476.3098795331772
+          },
+          "ci95": [
+            -276.74599606336676,
+            -224.56183749335273
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -251.14540262967358,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -2.94014944011363,
+            "nextjs": 0.5266277615396143,
+            "typescript": -6.653585493012275
+          },
+          "ci95": [
+            -3.4371103495369013,
+            -2.594027189852653
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -3.02236905719543,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": 0.0052716533456071794,
+            "nextjs": 0.0030666770277349847,
+            "typescript": 0.006502703885686999
+          },
+          "ci95": [
+            0.0030658831504049434,
+            0.006912337037719839
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.004947011419676387,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -1.05,
+            "nextjs": -0.75,
+            "typescript": -1.2
+          },
+          "ci95": [
+            -1.4833333333333332,
+            -0.5166666666666667
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -1.0,
+          "sign_test_p": 0.007537841796875
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": -96.19041441249863,
+            "nextjs": 14.076845111400734,
+            "typescript": -302.792980940322
+          },
+          "ci95": [
+            -158.26573065685457,
+            -96.97527813253474
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -128.30218341380663,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -318.93261267989243,
+            "nextjs": -74.74790206721735,
+            "typescript": -607.7557197307287
+          },
+          "ci95": [
+            -370.61694275784726,
+            -297.61286462923533
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -333.8120781592795,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -3.2994884125629738,
+            "nextjs": -1.211145563197771,
+            "typescript": -8.502204813550057
+          },
+          "ci95": [
+            -4.676672288946016,
+            -3.9752466384859346
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -4.337612929770268,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.009637260580463913,
+            "nextjs": 0.004509772379687481,
+            "typescript": 0.007587138033088322
+          },
+          "ci95": [
+            0.004993052723381102,
+            0.009493796773535549
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.007244723664413239,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -2.15,
+            "nextjs": -1.1,
+            "typescript": -1.3
+          },
+          "ci95": [
+            -2.066666666666667,
+            -0.95
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -1.5166666666666666,
+          "sign_test_p": 0.007537841796875
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -177.3770930452951,
+            "nextjs": 10.905291484531284,
+            "typescript": -438.0113496277894
+          },
+          "ci95": [
+            -222.2170752821832,
+            -180.57128411008745
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -201.49438372951775,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -350.5171084742077,
+            "nextjs": -171.80272418357364,
+            "typescript": -604.6187474995088
+          },
+          "ci95": [
+            -413.0479750557617,
+            -338.5992113922306
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -375.6461933857634,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -3.026334343544703,
+            "nextjs": -1.3801505505635145,
+            "typescript": -8.659588125267799
+          },
+          "ci95": [
+            -4.7813387554993,
+            -3.9206916218893832
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -4.355357673125339,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.010973643720073836,
+            "nextjs": 0.005386682215556425,
+            "typescript": 0.008655209773006298
+          },
+          "ci95": [
+            0.005563763603571814,
+            0.010940866342854254
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.008338511902878853,
+          "sign_test_p": 0.01181793212890625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -2.45,
+            "nextjs": -1.3,
+            "typescript": -1.5
+          },
+          "ci95": [
+            -2.4,
+            -1.0666666666666667
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -1.75,
+          "sign_test_p": 0.01181793212890625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -169.10521712115172,
+            "nextjs": -5.834200846874518,
+            "typescript": -447.65489716831564
+          },
+          "ci95": [
+            -234.26514846951778,
+            -180.51488358494015
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -207.5314383787806,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -332.29337522813006,
+            "nextjs": -155.79473038786855,
+            "typescript": -604.6187474995088
+          },
+          "ci95": [
+            -401.2577228147697,
+            -321.90846854612334
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -364.23561770516915,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -3.4030604805797275,
+            "nextjs": -1.5574695822417426,
+            "typescript": -8.659588125267799
+          },
+          "ci95": [
+            -5.01944740182803,
+            -4.07419975946946
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -4.540039396029757,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.011871140333426341,
+            "nextjs": 0.0036460583700901007,
+            "typescript": 0.008655209773006298
+          },
+          "ci95": [
+            0.005355401153654339,
+            0.010816427937890435
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.008057469492174247,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -2.7,
+            "nextjs": -0.95,
+            "typescript": -1.5
+          },
+          "ci95": [
+            -2.3833333333333333,
+            -1.05
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -1.7166666666666668,
+          "sign_test_p": 0.01181793212890625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -193.25682157345935,
+            "nextjs": -27.74871033869398,
+            "typescript": -447.65489716831564
+          },
+          "ci95": [
+            -252.73292908284094,
+            -193.58896835645982
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -222.88680969348965,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "filtered_minus_filtered_at_50": {
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -39.15347803894111,
+            "nextjs": -77.40070835232515,
+            "typescript": -131.44584019755152
+          },
+          "ci95": [
+            -113.66476515831178,
+            -51.37093851143565
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -82.66667552960593,
+          "sign_test_p": 0.01181793212890625
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -0.35933897244934465,
+            "nextjs": -1.7377733247373854,
+            "typescript": -1.8486193205377828
+          },
+          "ci95": [
+            -1.6441362842167344,
+            -0.9925596732930387
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -1.3152438725748374,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0043656072348567335,
+            "nextjs": 0.0014430953519524964,
+            "typescript": 0.0010844341474013247
+          },
+          "ci95": [
+            -4.8529066313706434e-05,
+            0.004601093238057035
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.002297712244736852,
+          "sign_test_p": 0.359283447265625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -1.1,
+            "nextjs": -0.35,
+            "typescript": -0.1
+          },
+          "ci95": [
+            -1.05,
+            0.016666666666666698
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -0.5166666666666667,
+          "sign_test_p": 0.11846923828125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": -81.1866786327965,
+            "nextjs": -3.171553626869451,
+            "typescript": -135.2183686874674
+          },
+          "ci95": [
+            -96.91565446671507,
+            -50.518169748862434
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -73.19220031571112,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -70.73797383325639,
+            "nextjs": -174.45553046868145,
+            "typescript": -128.30886796633166
+          },
+          "ci95": [
+            -157.71948456296454,
+            -92.19555185204963
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -124.50079075608983,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -0.08618490343107368,
+            "nextjs": -1.906778312103129,
+            "typescript": -2.0060026322555258
+          },
+          "ci95": [
+            -1.6958449600262147,
+            -0.9656985524697553
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -1.3329886159299094,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.005701990374466658,
+            "nextjs": 0.0023200051878214402,
+            "typescript": 0.0021525058873192995
+          },
+          "ci95": [
+            0.0009564527845788883,
+            0.005860770960216271
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0033915004832024654,
+          "sign_test_p": 0.8238029479980469
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -1.4,
+            "nextjs": -0.55,
+            "typescript": -0.3
+          },
+          "ci95": [
+            -1.3166666666666667,
+            -0.18333333333333332
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -0.75,
+          "sign_test_p": 0.09625244140625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": -72.91480270865311,
+            "nextjs": -19.911045958275253,
+            "typescript": -144.86191622799362
+          },
+          "ci95": [
+            -104.68957752106618,
+            -54.202731223886985
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -79.22925496497399,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -52.514240587178755,
+            "nextjs": -158.44753667297636,
+            "typescript": -128.30886796633166
+          },
+          "ci95": [
+            -145.54798352103475,
+            -78.27029662373914
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -113.09021507549559,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -0.46291104046609793,
+            "nextjs": -2.084097343781357,
+            "typescript": -2.0060026322555258
+          },
+          "ci95": [
+            -1.9179986896998187,
+            -1.1166503508041943
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -1.517670338834327,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.006599486987819161,
+            "nextjs": 0.000579381342355116,
+            "typescript": 0.0021525058873192995
+          },
+          "ci95": [
+            0.000748343908088587,
+            0.005654592323057585
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0031104580724978593,
+          "sign_test_p": 0.11531829833984375
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -1.65,
+            "nextjs": -0.2,
+            "typescript": -0.3
+          },
+          "ci95": [
+            -1.3166666666666667,
+            -0.16666666666666666
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -0.7166666666666666,
+          "sign_test_p": 0.021270751953125
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": -97.06640716096072,
+            "nextjs": -41.82555545009471,
+            "typescript": -144.86191622799362
+          },
+          "ci95": [
+            -119.7872463335431,
+            -69.21018202561899
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -94.58462627968302,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "kubernetes": 0.0,
+            "nextjs": 0.0,
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "means": {
+      "StackedBatch-FIFO@200": {
+        "canceled_ci_minutes": 1305.3005485208823,
+        "ci_minutes_per_merged_pr": 24.31007682459973,
+        "false_rejection_rate": 0.008258303510211439,
+        "merged_prs": 216.08333333333334,
+        "p95_latency_min": 896.1604556940548,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@50": {
+        "canceled_ci_minutes": 1305.3005485208823,
+        "ci_minutes_per_merged_pr": 24.31007682459973,
+        "false_rejection_rate": 0.008258303510211439,
+        "merged_prs": 216.08333333333334,
+        "p95_latency_min": 896.1604556940548,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@500": {
+        "canceled_ci_minutes": 1305.3005485208823,
+        "ci_minutes_per_merged_pr": 24.31007682459973,
+        "false_rejection_rate": 0.008258303510211439,
+        "merged_prs": 216.08333333333334,
+        "p95_latency_min": 896.1604556940548,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@750": {
+        "canceled_ci_minutes": 1305.3005485208823,
+        "ci_minutes_per_merged_pr": 24.31007682459973,
+        "false_rejection_rate": 0.008258303510211439,
+        "merged_prs": 216.08333333333334,
+        "p95_latency_min": 896.1604556940548,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@200": {
+        "canceled_ci_minutes": 971.4884703616029,
+        "ci_minutes_per_merged_pr": 19.97246389482946,
+        "false_rejection_rate": 0.015503027174624678,
+        "merged_prs": 214.56666666666666,
+        "p95_latency_min": 694.6660719645371,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@50": {
+        "canceled_ci_minutes": 1054.1551458912088,
+        "ci_minutes_per_merged_pr": 21.2877077674043,
+        "false_rejection_rate": 0.013205314929887826,
+        "merged_prs": 215.08333333333334,
+        "p95_latency_min": 767.8582722802481,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@500": {
+        "canceled_ci_minutes": 929.6543551351191,
+        "ci_minutes_per_merged_pr": 19.95471915147439,
+        "false_rejection_rate": 0.016596815413090292,
+        "merged_prs": 214.33333333333334,
+        "p95_latency_min": 688.6290173152742,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@750": {
+        "canceled_ci_minutes": 941.0649308157133,
+        "ci_minutes_per_merged_pr": 19.770037428569974,
+        "false_rejection_rate": 0.016315773002385688,
+        "merged_prs": 214.36666666666667,
+        "p95_latency_min": 673.2736460005651,
+        "stale_rechecks": 0.0
+      }
+    }
+  },
+  "typescript": {
+    "cone": {
+      "50": {
+        "mean_injected_pairs": 33.5,
+        "mean_recall": 0.5659779691928646,
+        "overlap_share": 0.18586345381526104
+      },
+      "200": {
+        "mean_injected_pairs": 33.5,
+        "mean_recall": 0.7192772899366109,
+        "overlap_share": 0.3791164658634538
+      },
+      "500": {
+        "mean_injected_pairs": 33.5,
+        "mean_recall": 0.731736715383746,
+        "overlap_share": 0.398136546184739
+      },
+      "750": {
+        "mean_injected_pairs": 33.5,
+        "mean_recall": 0.731736715383746,
+        "overlap_share": 0.39826506024096386
+      }
+    },
+    "filtered_minus_fifo": {
+      "50": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": -476.3098795331772
+          },
+          "ci95": [
+            -547.1524723450532,
+            -399.7631550717509
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -476.3098795331772,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": -6.653585493012275
+          },
+          "ci95": [
+            -7.369464058194079,
+            -5.926167285005819
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -6.653585493012275,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": 0.006502703885686999
+          },
+          "ci95": [
+            0.002632976764260632,
+            0.010364502414397516
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.006502703885686999,
+          "sign_test_p": 0.007537841796875
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": -1.2
+          },
+          "ci95": [
+            -2.2,
+            -0.25
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -1.2,
+          "sign_test_p": 0.210113525390625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": -302.792980940322
+          },
+          "ci95": [
+            -347.4596298621103,
+            -257.03993436366653
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": -302.792980940322,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@50",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@50",
+          "definition": "StackedBatch-FilteredCone@50 minus StackedBatch-FIFO@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -607.7557197307287
+          },
+          "ci95": [
+            -705.3815420521275,
+            -507.8599290934314
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -607.7557197307287,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -8.502204813550057
+          },
+          "ci95": [
+            -9.393951448874063,
+            -7.570774176720649
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -8.502204813550057,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": 0.007587138033088322
+          },
+          "ci95": [
+            0.004495449133971888,
+            0.010885010259137035
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.007587138033088322,
+          "sign_test_p": 0.000728607177734375
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -1.3
+          },
+          "ci95": [
+            -2.1,
+            -0.5
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -1.3,
+          "sign_test_p": 0.0308837890625
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -438.0113496277894
+          },
+          "ci95": [
+            -481.9044131833901,
+            -392.2295152761129
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": -438.0113496277894,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@200",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FIFO@200",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -604.6187474995088
+          },
+          "ci95": [
+            -685.4111005232016,
+            -525.9429463809269
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -604.6187474995088,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -8.659588125267799
+          },
+          "ci95": [
+            -9.643927975488046,
+            -7.680711966359789
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -8.659588125267799,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": 0.008655209773006298
+          },
+          "ci95": [
+            0.004733951135218734,
+            0.012567782167409752
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.008655209773006298,
+          "sign_test_p": 0.004425048828125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -1.5
+          },
+          "ci95": [
+            -2.65,
+            -0.3
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -1.5,
+          "sign_test_p": 0.049041748046875
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -447.65489716831564
+          },
+          "ci95": [
+            -496.7863988481894,
+            -398.5517889696322
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": -447.65489716831564,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@500",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FIFO@500",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -604.6187474995088
+          },
+          "ci95": [
+            -685.4111005232016,
+            -525.9429463809269
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -604.6187474995088,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -8.659588125267799
+          },
+          "ci95": [
+            -9.643927975488046,
+            -7.680711966359789
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -8.659588125267799,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": 0.008655209773006298
+          },
+          "ci95": [
+            0.004733951135218734,
+            0.012567782167409752
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.008655209773006298,
+          "sign_test_p": 0.004425048828125
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -1.5
+          },
+          "ci95": [
+            -2.65,
+            -0.3
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -1.5,
+          "sign_test_p": 0.049041748046875
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -447.65489716831564
+          },
+          "ci95": [
+            -496.7863988481894,
+            -398.5517889696322
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": -447.65489716831564,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FIFO@750",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FIFO@750",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "filtered_minus_filtered_at_50": {
+      "200": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -131.44584019755152
+          },
+          "ci95": [
+            -210.66265448187482,
+            -52.43043333519536
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -131.44584019755152,
+          "sign_test_p": 0.26317596435546875
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -1.8486193205377828
+          },
+          "ci95": [
+            -2.3936979083535634,
+            -1.261127856439414
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -1.8486193205377828,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": 0.0010844341474013247
+          },
+          "ci95": [
+            -0.002589518479462544,
+            0.004739008447308754
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0010844341474013247,
+          "sign_test_p": 0.803619384765625
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -0.1
+          },
+          "ci95": [
+            -1.0,
+            0.8
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -0.1,
+          "sign_test_p": 1.0
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": -135.2183686874674
+          },
+          "ci95": [
+            -164.1105051048857,
+            -105.18050269798228
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": -135.2183686874674,
+          "sign_test_p": 4.00543212890625e-05
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@200",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@200 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "500": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -128.30886796633166
+          },
+          "ci95": [
+            -189.18841166953058,
+            -68.82924785964174
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -128.30886796633166,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -2.0060026322555258
+          },
+          "ci95": [
+            -2.63454903416377,
+            -1.4130480637431875
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -2.0060026322555258,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": 0.0021525058873192995
+          },
+          "ci95": [
+            -0.0028495230814275865,
+            0.007384447527764222
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0021525058873192995,
+          "sign_test_p": 1.0
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -0.3
+          },
+          "ci95": [
+            -1.55,
+            0.9
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -0.3,
+          "sign_test_p": 1.0
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": -144.86191622799362
+          },
+          "ci95": [
+            -177.0647666682095,
+            -114.21502690511662
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": -144.86191622799362,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@500",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@500 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "750": {
+        "canceled_ci_minutes": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -128.30886796633166
+          },
+          "ci95": [
+            -189.18841166953058,
+            -68.82924785964174
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -128.30886796633166,
+          "sign_test_p": 0.0025768280029296875
+        },
+        "ci_minutes_per_merged_pr": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -2.0060026322555258
+          },
+          "ci95": [
+            -2.63454903416377,
+            -1.4130480637431875
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -2.0060026322555258,
+          "sign_test_p": 0.0004024505615234375
+        },
+        "false_rejection_rate": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": 0.0021525058873192995
+          },
+          "ci95": [
+            -0.0028495230814275865,
+            0.007384447527764222
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0021525058873192995,
+          "sign_test_p": 1.0
+        },
+        "merged_prs": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -0.3
+          },
+          "ci95": [
+            -1.55,
+            0.9
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -0.3,
+          "sign_test_p": 1.0
+        },
+        "p95_latency_min": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": -144.86191622799362
+          },
+          "ci95": [
+            -177.0647666682095,
+            -114.21502690511662
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": -144.86191622799362,
+          "sign_test_p": 1.9073486328125e-06
+        },
+        "stale_rechecks": {
+          "anchor": "StackedBatch-FilteredCone@750",
+          "by_repo": {
+            "typescript": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "comparator": "StackedBatch-FilteredCone@50",
+          "definition": "StackedBatch-FilteredCone@750 minus StackedBatch-FilteredCone@50",
+          "difference": 0.0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "means": {
+      "StackedBatch-FIFO@200": {
+        "canceled_ci_minutes": 1618.5868005945472,
+        "ci_minutes_per_merged_pr": 31.077375860226375,
+        "false_rejection_rate": 0.011039967271923917,
+        "merged_prs": 206.0,
+        "p95_latency_min": 1210.0601035718475,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@50": {
+        "canceled_ci_minutes": 1618.5868005945472,
+        "ci_minutes_per_merged_pr": 31.077375860226375,
+        "false_rejection_rate": 0.011039967271923917,
+        "merged_prs": 206.0,
+        "p95_latency_min": 1210.0601035718475,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@500": {
+        "canceled_ci_minutes": 1618.5868005945472,
+        "ci_minutes_per_merged_pr": 31.077375860226375,
+        "false_rejection_rate": 0.011039967271923917,
+        "merged_prs": 206.0,
+        "p95_latency_min": 1210.0601035718475,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FIFO@750": {
+        "canceled_ci_minutes": 1618.5868005945472,
+        "ci_minutes_per_merged_pr": 31.077375860226375,
+        "false_rejection_rate": 0.011039967271923917,
+        "merged_prs": 206.0,
+        "p95_latency_min": 1210.0601035718475,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@200": {
+        "canceled_ci_minutes": 1010.8310808638183,
+        "ci_minutes_per_merged_pr": 22.575171046676317,
+        "false_rejection_rate": 0.01862710530501224,
+        "merged_prs": 204.7,
+        "p95_latency_min": 772.0487539440581,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@50": {
+        "canceled_ci_minutes": 1142.27692106137,
+        "ci_minutes_per_merged_pr": 24.423790367214103,
+        "false_rejection_rate": 0.017542671157610913,
+        "merged_prs": 204.8,
+        "p95_latency_min": 907.2671226315255,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@500": {
+        "canceled_ci_minutes": 1013.9680530950384,
+        "ci_minutes_per_merged_pr": 22.417787734958573,
+        "false_rejection_rate": 0.019695177044930214,
+        "merged_prs": 204.5,
+        "p95_latency_min": 762.405206403532,
+        "stale_rechecks": 0.0
+      },
+      "StackedBatch-FilteredCone@750": {
+        "canceled_ci_minutes": 1013.9680530950384,
+        "ci_minutes_per_merged_pr": 22.417787734958573,
+        "false_rejection_rate": 0.019695177044930214,
+        "merged_prs": 204.5,
+        "p95_latency_min": 762.405206403532,
+        "stale_rechecks": 0.0
+      }
+    }
+  }
+}
