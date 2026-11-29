@@ -1,0 +1,15 @@
+{
+  "run_id": "warmup_expansion",
+  "repositories": ["kubernetes/kubernetes", "microsoft/TypeScript", "vercel/next.js"],
+  "cutoff_utc_inclusive": "2026-11-17T23:59:59Z",
+  "selection": "Per repository enumerate all GitHub search-indexed merged PRs, any base branch, in backward adjacent calendar intervals ending at cutoff. Split intervals to avoid the 1000-item cap, exhaust pages, compare count to enumerated unique IDs. Sort by (mergedAt, number), take latest 1000. No exclusions for size, author, bot or outcome.",
+  "files": "Fetch file paths and metadata for all selected PRs with GraphQL pagination. Cross-check path count against changedFiles; report any discrepancy and recover missing paths or fail closed. Freeze raw data for offline replay.",
+  "evaluation_suffix": 250,
+  "warmup_preceding_suffix": [50, 200, 500, 750],
+  "seeds": [1001, 1020],
+  "faults": "Independent evaluation-directory proxy, uniform unary defect risk 0.08, persistent tree conflict probability 0.005 per eligible pair, flake rate 0.05; identical ground truth, arrival stream and CI RNG protocol across horizons and paired policies.",
+  "policies": ["StackedBatch-FIFO", "StackedBatch-FilteredCone"],
+  "load": "nominal 5x, 30 PR/hour after scaling merge-time gaps. Paired arms use W=8, K<=8 and the same D=4.",
+  "inference": "Per repository and horizon report means and paired bootstrap percentile intervals (10000 draws of 20 seeds, seed 11629) for filtered minus FIFO and filtered horizon minus 50. Report overlaps among all suffix PR pairs and recall versus injected directory-proxy conflicts. Report acceptance count, clean FRR, survivor P95 minutes, CI-minutes per accepted merge; density deterministic conditional on history, no seed CI.",
+  "limitations": "Repository selection and fixed merged-only suffix do not identify global queue arrival or failures. PRs on multiple branches flattened into a modeled queue. Report completeness relative to public API index."
+}

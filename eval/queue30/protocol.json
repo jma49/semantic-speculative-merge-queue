@@ -1,0 +1,10 @@
+{
+  "design": "Thirty complete UTC days ending before the day on which the original artifact was assembled. Fixed before fetching this extension.",
+  "start_inclusive": "2026-10-28T00:00:00Z",
+  "end_exclusive": "2026-11-27T00:00:00Z",
+  "repositories": ["microsoft/TypeScript", "rust-lang/cargo"],
+  "population": "All visible PRs created before the end and open at enumeration or finally closed on/after the start, including drafts, all bases. Enumerate two independently paginated API populations: all current open PRs, and all PRs with a final close on/after the start. Include every in-window native queue add/remove event on those PRs, regardless of success. A PR closed before the start and still closed without reopening cannot be newly queued in the window. Cross-check against PR numbers observable in all native merge_group workflow branch names.",
+  "ci_population": "All available merge_group Actions workflow runs created in the window (UTC) irrespective of outcome or workflow. Use latest available attempt only, stratify by repository and workflow, distinguish run_started_at to updated_at elapsed time from runner CPU minutes, job durations and queue sojourn. Separate successful/failed/canceled and report missing durations and retry attempts. Include every workflow with no branch parse requirement.",
+  "statistics": "Per-repository UTC-window add and remove counts and raw reason distribution. Re-admission defined from repeated admissions within window for a given PR; also count first-window admission with older observed admission. P50/P90/P95/P99 and max of completed workflow elapsed minutes use linear interpolation. Report observed share above 12, 16, 20 and outside mean +/- 2 standard deviations for frozen Gaussian simulation settings with std 2.",
+  "gaps": "Public API visibility and retention limit observation. Deleted PRs and removed workflow runs cannot be independently recovered. Re-enqueue history is not a comparable-hash flake label."
+}
