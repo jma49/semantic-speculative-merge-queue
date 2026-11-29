@@ -24,14 +24,14 @@
     "workers": 8
   },
   "command": "python3 eval/load_sweep/harness.py",
-  "dataset_sha256": "c8793322246741db74abbd7be5007fc7cbdf9c4b3918ba4fcec648d909179b37",
+  "dataset_sha256": "7c4b39e8496282dc31e9bbd9a38f3db5ecfb4feb34c5bf01f53814181cc732bf",
   "duration_profiles": [
     "synthetic",
     "typescript_observed",
     "cargo_observed"
   ],
   "experiment": "v10_load_sweep",
-  "git_commit": "62f1df9b5d96f1af6d21611ded71092457aab09f",
+  "git_commit": "8fa355f119b9273fbbcf19e9b2f70f591b23a9a5",
   "harness_sha256": "db97b25a1a611a95d9244207f75e8bc7929019ec363219566fc6257a4eb7e8fb",
   "inputs": {
     "data/traces/kubernetes_kubernetes.json": "bec3d8def27eea02a44a5789edd4b0aac2c1053f1bc1cf98916d5f21745afa27",
@@ -49,7 +49,7 @@
     "eval/tree_faults/harness.py": "7d7e50db5155859ba59bda9004918ae6877d3cee1d49a6c775546fa0f1ae23d1",
     "eval/tree_faults/partition_audit.py": "e2e95d43cb20240c243651dcf8814e4b8c4095f314ac1c9fd6c915b8f6ed8c4d",
     "eval/tree_faults/report.py": "d5df0a861ed4120afc83462ee30b215e799cb142f7c4b03e12c996a68ed5857b",
-    "runs/queue30/summary.json": "d5e1cfb3770c20cbb375efff60c744c8e7593b2a1352ce84f6bc2c3f4d84451e",
+    "runs/queue30/summary.json": "9f34ee53c6b85ef248704e139624721d36f0419075ab9cbe6226501fc7457b38",
     "src/ssmq/__init__.py": "827f2703ecf7c9fcbd5f838884dd66bb77cc1052630bc7848e5419436ba71d6d",
     "src/ssmq/blame_bench.py": "98e29bc9172b3bfee8219cc5955250037b0c2b23ccdec561f82330ce1f1ea8ea",
     "src/ssmq/git_replay.py": "41f7510d0dfe529f7674dd995bcd7d481b3bca65317b29dce19f112974d53037",
@@ -146,5 +146,5 @@
     "StackedSingle-FilteredCone",
     "FilteredCone-NoOverlapPromotion"
   ],
-  "timestamp_utc": "2026-11-29T01:22:32.964006+00:00"
+  "timestamp_utc": "2026-11-29T01:57:57.134821+00:00"
 }
