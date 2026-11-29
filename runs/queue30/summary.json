@@ -123,7 +123,7 @@
           "share_above_16": 0.0,
           "share_above_20": 0.0,
           "share_outside_frozen_12pm4": 1.0,
-          "std": 0.36702021439794746
+          "std": 0.3670202143979474
         },
         "elapsed_min_success": {
           "max": 4.25,
@@ -137,7 +137,7 @@
           "share_above_16": 0.0,
           "share_above_20": 0.0,
           "share_outside_frozen_12pm4": 1.0,
-          "std": 0.36702021439794746
+          "std": 0.3670202143979474
         },
         "missing_duration": 0,
         "retried_attempts": 0,

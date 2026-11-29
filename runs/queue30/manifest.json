@@ -1,14 +1,14 @@
 {
-  "artifact_sha256": "d5e1cfb3770c20cbb375efff60c744c8e7593b2a1352ce84f6bc2c3f4d84451e",
+  "artifact_sha256": "9f34ee53c6b85ef248704e139624721d36f0419075ab9cbe6226501fc7457b38",
   "command": "python3 eval/queue30/fetch.py && python3 eval/queue30/analyze.py",
   "dataset_sha256": "cc2c228e37d8a8594ce8220eb6f87d62c666de30c9d3f1213df6a3bd6a023799",
   "experiment": "queue30",
-  "git_commit": "816cf8445f05ff35477402f09fefab203997433c",
-  "harness_sha256": "0560d11d4595f0495f84bbd1b0929eae3c8de170b83517915e63bd9d3c60aa67",
+  "git_commit": "19bbe0827e0a7f4cd7fb5b9eae9112069db9d813",
+  "harness_sha256": "1a68e6264f3f216fdc58dad681ba13a7959a0ad298ef3eeb143d187ff150b160",
   "inputs": {
     "data/queue30/TypeScript.json.gz": "9055c2f46eb68db16322979c1d0db361a6d95f9a96579df61286b6a1ff9b56a4",
     "data/queue30/cargo.json.gz": "f638f7a39edb6c7ddf1f6d3d45ae98df1da99b1f96f87b753e4222075d1f9116",
-    "eval/queue30/analyze.py": "0a065c76b4e8ac358a7b58ec0e62cadc54e73e0fdeb0cc85c5e6a20bbbbecd72",
+    "eval/queue30/analyze.py": "d61b12d6691732b9f0703bd6cd8cf412f37638d6e5422d5b3f141941dfcb7df2",
     "eval/queue30/fetch.py": "c62a9d1e57fdfb3c31ede00691ad4276e0b454cd474de04eba0f714cf3027887",
     "eval/queue30/protocol.json": "025b0fc189c52498d87fb982c41879990155695cc1527033de9d8f2d456e6ca8"
   },
@@ -18,5 +18,5 @@
   "run_id": "queue30",
   "schema_version": "10.0",
   "seeds": [],
-  "timestamp_utc": "2026-11-29T00:18:30.511638+00:00"
+  "timestamp_utc": "2026-11-29T01:53:50.162793+00:00"
 }
