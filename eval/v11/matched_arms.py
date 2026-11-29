@@ -57,6 +57,7 @@ class MatchedArms(common.Experiment):
     default_run = "v11_matched_arms"
     command = "python3 eval/v11/matched_arms.py"
     description = __doc__.splitlines()[0]
+    compress_rows = True
     parameter_defaults = {"rates": list(common.DEFAULT_RATES), "repos": list(common.DEFAULT_REPOS)}
 
     def grid(self, params):

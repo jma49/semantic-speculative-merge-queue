@@ -53,6 +53,7 @@ class LatencyExport(common.Experiment):
     default_run = "v11_latency_export"
     command = "python3 eval/v11/latency_export.py"
     description = __doc__.splitlines()[0]
+    compress_rows = True
     parameter_defaults = {"rates": list(common.DEFAULT_RATES), "repos": list(common.DEFAULT_REPOS)}
 
     def grid(self, params):
