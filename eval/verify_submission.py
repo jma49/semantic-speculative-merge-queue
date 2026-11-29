@@ -50,6 +50,7 @@ def main():
         *(("eval/v11/" + name, "--verify-only", *resim) for name in (
             "matched_arms.py", "capacity.py", "latency_export.py", "predictor_sweep.py")),
         ("eval/bugsjs_v11/harness.py", "--verify-only"),
+        ("eval/v11/report.py", "--check"),
         ("-m", "unittest", "tests.test_v11_common", "tests.test_v11_predictors", "tests.test_v11_bugsjs"),
     ]
     if (ROOT / "AI_USAGE.md").exists():  # the anonymous package omits the provenance log
