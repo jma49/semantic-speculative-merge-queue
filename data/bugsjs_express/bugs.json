@@ -1,0 +1,382 @@
+[
+  {
+    "base_commit_date": "2015-01-04T19:07:21-05:00",
+    "base_sha": "8e0080e1ffd47af2120fded33d36b055b244996b",
+    "base_tag": "Bug-1-full",
+    "bug": "Bug-1",
+    "buggy_sha": "8bd36202bef586889d20bd5fa0732d3495da54eb",
+    "buggy_tag": "Bug-1-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex 48871391..b3a42e29 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -207,7 +207,7 @@ proto.handle = function(req, res, done) {\n \n         // build up automatic options response\n         if (!has_method && method === 'OPTIONS') {\n-          appendMethods(options, route._options());\n+          options.push.apply(options, route._options());\n         }\n \n         // don't even bother\n@@ -492,16 +492,6 @@ methods.concat('all').forEach(function(method){\n   };\n });\n \n-// append methods to a list of methods\n-function appendMethods(list, addition) {\n-  for (var i = 0; i < addition.length; i++) {\n-    var method = addition[i];\n-    if (list.indexOf(method) === -1) {\n-      list.push(method);\n-    }\n-  }\n-}\n-\n // get type for error message\n function gettype(obj) {\n   var type = typeof obj;\n",
+    "lockfile_sha256": "001ab26d08663d1ab1ce509ec37b5624e2fc8e9499c0ab4647d224083cc3395b",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-02-28T21:29:43-05:00",
+    "base_sha": "56c6a46852a8a08c71409b616a48f2d21e694574",
+    "base_tag": "Bug-2-full",
+    "bug": "Bug-2",
+    "buggy_sha": "3260309b422cd964ce834e3925823c80b3399f3c",
+    "buggy_tag": "Bug-2-test",
+    "fault_files": [
+      "lib/request.js"
+    ],
+    "fault_patch": "diff --git a/lib/request.js b/lib/request.js\nindex 3bae7ad9..c1392396 100644\n--- a/lib/request.js\n+++ b/lib/request.js\n@@ -358,7 +358,7 @@ req.__defineGetter__('protocol', function(){\n     : 'http';\n   var trust = this.app.get('trust proxy fn');\n \n-  if (!trust(this.connection.remoteAddress, 0)) {\n+  if (!trust(this.connection.remoteAddress)) {\n     return proto;\n   }\n \n",
+    "lockfile_sha256": "441df1f479d2cab96f96c5be773d4ba4580aa9b18aa585c87d8fddd351798676",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-06-18T23:08:34-04:00",
+    "base_sha": "d13dc9ea3948db998e1736b011c7b31af81ff1e5",
+    "base_tag": "Bug-3-full",
+    "bug": "Bug-3",
+    "buggy_sha": "4a59ea5dd0a7cb5b8cce80be39a5579876993cf1",
+    "buggy_tag": "Bug-3-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex 5334515e..50b0579b 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -606,9 +606,7 @@ res.format = function(obj){\n   if (fn) delete obj.default;\n   var keys = Object.keys(obj);\n \n-  var key = keys.length > 0\n-    ? req.accepts(keys)\n-    : false;\n+  var key = req.accepts(keys);\n \n   this.vary(\"Accept\");\n \n",
+    "lockfile_sha256": "ad8b66173de0938e1c7cee44f88f23f2cb67b3c4ce42087cbf5dd933b55fa51f",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-09-08T23:04:06-04:00",
+    "base_sha": "fc35c874ee43c5016334c49a3cb07faf0a7b6ec9",
+    "base_tag": "Bug-4-full",
+    "bug": "Bug-4",
+    "buggy_sha": "337662df8c02d379e5a14b4f0155ecb29b4aa81e",
+    "buggy_tag": "Bug-4-test",
+    "fault_files": [
+      "lib/request.js"
+    ],
+    "fault_patch": "diff --git a/lib/request.js b/lib/request.js\nindex 24e8748d..485c2962 100644\n--- a/lib/request.js\n+++ b/lib/request.js\n@@ -13,7 +13,6 @@ var http = require('http')\n   , parse = require('parseurl')\n   , proxyaddr = require('proxy-addr')\n   , mime = connect.mime;\n-var isIP = require('net').isIP;\n \n /**\n  * Request prototype.\n@@ -455,9 +454,7 @@ req.__defineGetter__('auth', function(){\n req.__defineGetter__('subdomains', function(){\n   var host = this.host;\n   var offset = this.app.get('subdomain offset');\n-  var subdomains = !isIP(host)\n-    ? host.split('.').reverse()\n-    : [host];\n+  var subdomains = host.split('.').reverse();\n \n   return subdomains.slice(offset);\n });\n",
+    "lockfile_sha256": "a3d8f8cd3d635b5dee9b3ea038140aec810d4ead19881904f42e0edb06573699",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2016-06-01T16:47:03-04:00",
+    "base_sha": "23b858835036e728006a69b5895775d5f1f8b459",
+    "base_tag": "Bug-5-full",
+    "bug": "Bug-5",
+    "buggy_sha": "796657f6f67bd8f8dfae8d25a2d353c8d657da50",
+    "buggy_tag": "Bug-5-test",
+    "fault_files": [
+      "lib/utils.js"
+    ],
+    "fault_patch": "diff --git a/lib/utils.js b/lib/utils.js\nindex f418c580..c2d3af1d 100644\n--- a/lib/utils.js\n+++ b/lib/utils.js\n@@ -67,7 +67,7 @@ exports.wetag = function wetag(body, encoding){\n \n exports.isAbsolute = function(path){\n   if ('/' === path[0]) return true;\n-  if (':' === path[1] && ('\\\\' === path[2] || '/' === path[2])) return true; // Windows device path\n+  if (':' === path[1] && '\\\\' === path[2]) return true;\n   if ('\\\\\\\\' === path.substring(0, 2)) return true; // Microsoft Azure absolute path\n };\n \n",
+    "lockfile_sha256": "a52d4429a3b398a0ef44e79ee432c67753335c96d9536824e8243a577f5f687d",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-05-16T15:09:42-04:00",
+    "base_sha": "0c60e56aaef4e63dfe3de4c8ae4e4883df159836",
+    "base_tag": "Bug-6-full",
+    "bug": "Bug-6",
+    "buggy_sha": "f07f197a3cc7805bce37b3a4908e844b8d7f7455",
+    "buggy_tag": "Bug-6-test",
+    "fault_files": [
+      "lib/application.js"
+    ],
+    "fault_patch": "diff --git a/lib/application.js b/lib/application.js\nindex 40a28b18..000eeaf0 100644\n--- a/lib/application.js\n+++ b/lib/application.js\n@@ -30,7 +30,6 @@ var app = exports = module.exports = {};\n  */\n \n app.init = function(){\n-  this._baseRoutes = {};\n   this.cache = {};\n   this.settings = {};\n   this.engines = {};\n@@ -400,11 +399,11 @@ app.disable = function(setting){\n \n methods.forEach(function(method){\n   app[method] = function(path){\n-    if (method === 'get' && arguments.length === 1) {\n-      return this.set(path);\n-    }\n+    if ('get' == method && 1 == arguments.length) return this.set(path);\n+\n+    this.lazyrouter();\n \n-    var route = this._baseRoute(path);\n+    var route = this._router.route(path);\n     route[method].apply(route, [].slice.call(arguments, 1));\n     return this;\n   };\n@@ -421,7 +420,9 @@ methods.forEach(function(method){\n  */\n \n app.all = function(path){\n-  var route = this._baseRoute(path);\n+  this.lazyrouter();\n+\n+  var route = this._router.route(path);\n   var args = [].slice.call(arguments, 1);\n   methods.forEach(function(method){\n     route[method].apply(route, args);\n@@ -530,32 +531,3 @@ app.listen = function(){\n   var server = http.createServer(this);\n   return server.listen.apply(server, arguments);\n };\n-\n-/**\n- * Get or create a new base route for path.\n- *\n- * @param {String} path\n- * @return {Route}\n- * @api private\n- */\n-\n-app._baseRoute = function(path){\n-  this.lazyrouter();\n-\n-  var key = typeof path !== 'string'\n-    ? 'o:' + String(path)\n-    : 's:' + path;\n-\n-  if (path.ignoreCase || !this._router.caseSensitive) {\n-    key = 'i' + key.toLowerCase();\n-  }\n-\n-  var route = this._baseRoutes[key];\n-\n-  if (!route) {\n-    route = this._router.route(path);\n-    this._baseRoutes[key] = route;\n-  }\n-\n-  return route;\n-};\n",
+    "lockfile_sha256": "49ec9821b38c0ae2cba3e22068c3e6d6b5fbed442bbd0f7c8911d7efbe23ea94",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-01-04T18:26:15-05:00",
+    "base_sha": "4c9c7207ab19c55a179f83bd11a439dd9fc2f7e4",
+    "base_tag": "Bug-7-full",
+    "bug": "Bug-7",
+    "buggy_sha": "8c027ff7b8f8be81f5e1fc0d48c0c0dbb9cc1134",
+    "buggy_tag": "Bug-7-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex 87d1dc5d..f21cbe27 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -907,7 +907,6 @@ res.render = function(view, options, fn){\n // pipe the send file stream\n function sendfile(res, file, options, callback) {\n   var done = false;\n-  var streaming = false;\n \n   // directory\n   function ondirectory() {\n@@ -921,7 +920,6 @@ function sendfile(res, file, options, callback) {\n \n   // errors\n   function onerror(err) {\n-    if (!err) return;\n     if (done) return;\n     done = true;\n     callback(err);\n@@ -934,11 +932,6 @@ function sendfile(res, file, options, callback) {\n     callback();\n   }\n \n-  // file\n-  function onfile() {\n-    onFinished(res, onfinish);\n-  }\n-\n   // finished\n   function onfinish(err) {\n     if (err) return onerror(err);\n@@ -948,11 +941,6 @@ function sendfile(res, file, options, callback) {\n       if (done) return;\n       done = true;\n \n-      if (!streaming) {\n-        callback();\n-        return;\n-      }\n-\n       // response finished before end of file\n       var err = new Error('Request aborted');\n       err.code = 'ECONNABORT';\n@@ -960,17 +948,10 @@ function sendfile(res, file, options, callback) {\n     });\n   }\n \n-  // streaming\n-  function onstream() {\n-    streaming = true;\n-  }\n-\n-  file.on('directory', ondirectory);\n   file.on('end', onend);\n   file.on('error', onerror);\n-  file.on('file', onfile);\n-  file.on('stream', onstream);\n-  onFinished(res, onerror);\n+  file.on('directory', ondirectory);\n+  onFinished(res, onfinish);\n \n   if (options.headers) {\n     // set headers on successful transfer\n",
+    "lockfile_sha256": "001ab26d08663d1ab1ce509ec37b5624e2fc8e9499c0ab4647d224083cc3395b",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-09-17T19:18:01-07:00",
+    "base_sha": "6accdcd818a868aa122c914ea5844780bbba0e8c",
+    "base_tag": "Bug-8-full",
+    "bug": "Bug-8",
+    "buggy_sha": "f9b5b0ecc33f311d0db4078e2352c52bb7e99f40",
+    "buggy_tag": "Bug-8-test",
+    "fault_files": [
+      "lib/application.js"
+    ],
+    "fault_patch": "diff --git a/lib/application.js b/lib/application.js\nindex 2c7cc2de..b5cb883d 100644\n--- a/lib/application.js\n+++ b/lib/application.js\n@@ -165,8 +165,7 @@ app.use = function use(fn) {\n       arg = arg[0];\n     }\n \n-    // first arg is the path\n-    if (typeof arg !== 'function') {\n+    if (typeof arg !== 'function' && (arg == null || arg.length !== 0)) {\n       offset = 1;\n       path = fn;\n     }\n",
+    "lockfile_sha256": "ce2179798ab652ec9fc535eb89fd4aacd4bb4d30626b8d108849bd14ba9a12a5",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-07-12T22:07:43-04:00",
+    "base_sha": "cdee8753e813096b871de62368359fc150768257",
+    "base_tag": "Bug-9-full",
+    "bug": "Bug-9",
+    "buggy_sha": "af824af13e1594e33ca76b9df5983cc4c8ad1b70",
+    "buggy_tag": "Bug-9-test",
+    "fault_files": [
+      "lib/application.js"
+    ],
+    "fault_patch": "diff --git a/lib/application.js b/lib/application.js\nindex 2ab00b09..352d57e3 100644\n--- a/lib/application.js\n+++ b/lib/application.js\n@@ -168,7 +168,7 @@ app.use = function use(path, fn) {\n   // express app\n   if (mount_app && mount_app.handle && mount_app.set) {\n     debug('.use app under %s', mount_path);\n-    mount_app.mountpath = mount_path;\n+    mount_app.mountpath = path;\n     mount_app.parent = this;\n \n     // restore .app property on req and res\n",
+    "lockfile_sha256": "a0e0db1e2d3248005afb29914116ffeb823dcd1d088739792d7f30b361bcb919",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2017-02-26T13:59:47-05:00",
+    "base_sha": "5b1bcf12005d62d2f8f39bb109fde9435b70d2e0",
+    "base_tag": "Bug-10-full",
+    "bug": "Bug-10",
+    "buggy_sha": "690be5b929559ab4590f45cc031c5c2609dd0a0f",
+    "buggy_tag": "Bug-10-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex 917c6002..d2ed86e0 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -280,13 +280,12 @@ proto.handle = function handle(req, res, out) {\n   }\n \n   function trim_prefix(layer, layerError, layerPath, path) {\n-    if (layerPath.length !== 0) {\n-      // Validate path breaks on a path separator\n-      var c = path[layerPath.length]\n-      if (c && c !== '/' && c !== '.') return next(layerError)\n+    var c = path[layerPath.length];\n+    if (c && '/' !== c && '.' !== c) return next(layerError);\n \n-      // Trim off the part of the url that matches the route\n-      // middleware (.use stuff) needs to have the path stripped\n+     // Trim off the part of the url that matches the route\n+     // middleware (.use stuff) needs to have the path stripped\n+    if (layerPath.length !== 0) {\n       debug('trim prefix (%s) from url %s', layerPath, req.url);\n       removed = layerPath;\n       req.url = protohost + req.url.substr(protohost.length + removed.length);\n",
+    "lockfile_sha256": "d347f078af271ad27b6722115f50c9214ae4b2b4fa468f563ff0ee115bff8f39",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-07-10T23:19:57-04:00",
+    "base_sha": "ded41892c0f02ece1fe05ff4a0f3483e158fe7ff",
+    "base_tag": "Bug-11-full",
+    "bug": "Bug-11",
+    "buggy_sha": "c140765022fde802c08794c4ddf101ac4d72bc8e",
+    "buggy_tag": "Bug-11-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex ebdb1a8f..339bf0c4 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -103,15 +103,13 @@ res.send = function(body){\n     }\n   }\n \n-  // disambiguate res.send(status) and res.send(status, num)\n-  if (typeof body === 'number' && arguments.length === 1) {\n-    // res.send(status) will set status message as text string\n-    this.get('Content-Type') || this.type('txt');\n-    this.statusCode = body;\n-    body = http.STATUS_CODES[body];\n-  }\n-\n   switch (typeof body) {\n+    // response status\n+    case 'number':\n+      this.get('Content-Type') || this.type('txt');\n+      this.statusCode = body;\n+      body = http.STATUS_CODES[body];\n+      break;\n     // string defaulting to html\n     case 'string':\n       if (!this.get('Content-Type')) {\n@@ -120,7 +118,6 @@ res.send = function(body){\n       }\n       break;\n     case 'boolean':\n-    case 'number':\n     case 'object':\n       if (null == body) {\n         body = '';\n",
+    "lockfile_sha256": "17107b64199aaeaac275c92b8cee5672326aac9fd7ff46edbebd0e76b6fe0491",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-06-19T09:59:33-04:00",
+    "base_sha": "bf63fb5f78c3076dad32c8021e7531739574e172",
+    "base_tag": "Bug-12-full",
+    "bug": "Bug-12",
+    "buggy_sha": "4cb8ee13c4ae34d3ee593018daddea1cbf8f43e0",
+    "buggy_tag": "Bug-12-test",
+    "fault_files": [
+      "lib/router/layer.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/layer.js b/lib/router/layer.js\nindex b5c1f589..4747f70b 100644\n--- a/lib/router/layer.js\n+++ b/lib/router/layer.js\n@@ -133,11 +133,17 @@ Layer.prototype.match = function match(path) {\n \n   var keys = this.keys;\n   var params = this.params;\n-\n-  for (var i = 1; i < m.length; i++) {\n-    var key = keys[i - 1];\n-    var prop = key.name;\n-    var val = decode_param(m[i]);\n+  var prop;\n+  var n = 0;\n+  var key;\n+  var val;\n+\n+  for (var i = 1, len = m.length; i < len; ++i) {\n+    key = keys[i - 1];\n+    prop = key\n+      ? key.name\n+      : n++;\n+    val = decode_param(m[i]);\n \n     if (val !== undefined || !(hasOwnProperty.call(params, prop))) {\n       params[prop] = val;\n",
+    "lockfile_sha256": "89416a9728d1b47450dceffc64d1da077ee433dbf20662c8544fa303fa0df8e9",
+    "other_changed_files": [
+      "package.json"
+    ]
+  },
+  {
+    "base_commit_date": "2014-06-11T18:15:09-04:00",
+    "base_sha": "a7ea1de3f23b8c836527d484202dcb08610f6360",
+    "base_tag": "Bug-13-full",
+    "bug": "Bug-13",
+    "buggy_sha": "f279fa77fe204c519573be010f4085fb4504bcd1",
+    "buggy_tag": "Bug-13-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex a3a4c1bf..6b826602 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -320,19 +320,11 @@ proto.process_params = function(layer, called, req, res, done) {\n     }\n \n     // param previously called with same value or error occurred\n-    if (paramCalled && (paramCalled.error || paramCalled.match === paramVal)) {\n-      // restore value\n-      req.params[name] = paramCalled.value;\n-\n-      // next param\n-      return param(paramCalled.error);\n+    if (paramCalled && (paramCalled.err || paramCalled.val === paramVal)) {\n+      return param(paramCalled.err);\n     }\n \n-    called[name] = paramCalled = {\n-      error: null,\n-      match: paramVal,\n-      value: paramVal\n-    };\n+    called[name] = paramCalled = { val: paramVal };\n \n     try {\n       return paramCallback();\n@@ -343,20 +335,13 @@ proto.process_params = function(layer, called, req, res, done) {\n \n   // single param callbacks\n   function paramCallback(err) {\n-    var fn = paramCallbacks[paramIndex++];\n-\n-    // store updated value\n-    paramCalled.value = req.params[key.name];\n-\n-    if (err) {\n+    if (err && paramCalled) {\n       // store error\n-      paramCalled.error = err;\n-      param(err);\n-      return;\n+      paramCalled.err = err;\n     }\n \n-    if (!fn) return param();\n-\n+    var fn = paramCallbacks[paramIndex++];\n+    if (err || !fn) return param(err);\n     fn(req, res, paramCallback, paramVal, key.name);\n   }\n \n",
+    "lockfile_sha256": "9192a9fac9547360eefc94c701411200cbad1793f8067f279a3b7594440e2d99",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-10-23T21:33:38-04:00",
+    "base_sha": "d056c78a9a90a05f115ccd149e815bc2a8b26513",
+    "base_tag": "Bug-14-full",
+    "bug": "Bug-14",
+    "buggy_sha": "dac79788b2572e666180132679bdb526745ac6b0",
+    "buggy_tag": "Bug-14-test",
+    "fault_files": [
+      "lib/router/layer.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/layer.js b/lib/router/layer.js\nindex 88ebd396..3f150023 100644\n--- a/lib/router/layer.js\n+++ b/lib/router/layer.js\n@@ -95,13 +95,6 @@ Layer.prototype.handle_request = function handle(req, res, next) {\n  */\n \n Layer.prototype.match = function match(path) {\n-  if (path == null) {\n-    // no path, nothing matches\n-    this.params = undefined;\n-    this.path = undefined;\n-    return false;\n-  }\n-\n   if (this.regexp.fast_slash) {\n     // fast path non-ending match for / (everything matches)\n     this.params = {};\n",
+    "lockfile_sha256": "c827c3db5d9cf3a7de4d2d790153c231a848fd325f9a2df99f2ccdf7979f6a8d",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2013-09-08T02:10:46-04:00",
+    "base_sha": "734654453405c9bfaf1a5a7f4ebfa643ca771864",
+    "base_tag": "Bug-15-full",
+    "bug": "Bug-15",
+    "buggy_sha": "ab71ce81592f22aedc4bf3c322612de8f5ac0a1e",
+    "buggy_tag": "Bug-15-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex 2402aac2..67e1006c 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -468,12 +468,7 @@ res.format = function(obj){\n   this.vary(\"Accept\");\n \n   if (key) {\n-    var type = normalizeType(key).value;\n-    var charset;\n-    if (charset = mime.charsets.lookup(type)) {\n-      type += '; charset=' + charset;\n-    }\n-    this.set('Content-Type', type);\n+    this.set('Content-Type', normalizeType(key).value);\n     obj[key](req, this, next);\n   } else if (fn) {\n     fn();\n",
+    "lockfile_sha256": "9beb6db58c37d95cb1e37f7a3005b3778e30a0356d5870c3a4f29585c13b3782",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-10-17T22:00:59-04:00",
+    "base_sha": "4ee817e93a9f1bd36f60b24abdfbc25cb6e06f00",
+    "base_tag": "Bug-16-full",
+    "bug": "Bug-16",
+    "buggy_sha": "ffd4f8df4511ff821e2acc2313bde39b7a2db0df",
+    "buggy_tag": "Bug-16-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex c26f68ac..32c098af 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -818,11 +818,11 @@ res.redirect = function redirect(url) {\n   // Support text/{plain,html} by default\n   this.format({\n     text: function(){\n-      body = statusCodes[status] + '. Redirecting to ' + encodeURI(address);\n+      body = statusCodes[status] + '. Redirecting to ' + encodeURI(url);\n     },\n \n     html: function(){\n-      var u = escapeHtml(address);\n+      var u = escapeHtml(url);\n       body = '<p>' + statusCodes[status] + '. Redirecting to <a href=\"' + u + '\">' + u + '</a></p>';\n     },\n \n",
+    "lockfile_sha256": "2523edabb7ffc4c6c3758ced4df3669772731c88430a4d59fb368d66cc9b1b60",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2017-09-25T21:11:33-04:00",
+    "base_sha": "4d5fb589e6925d56db45d56db8fad3a823e82db9",
+    "base_tag": "Bug-17-full",
+    "bug": "Bug-17",
+    "buggy_sha": "781a9a166c096556d030d4964fdc8533d640a6ce",
+    "buggy_tag": "Bug-17-test",
+    "fault_files": [
+      "lib/view.js"
+    ],
+    "fault_patch": "diff --git a/lib/view.js b/lib/view.js\nindex cf101cae..99d5aed7 100644\n--- a/lib/view.js\n+++ b/lib/view.js\n@@ -76,15 +76,7 @@ function View(name, options) {\n     // load engine\n     var mod = this.ext.substr(1)\n     debug('require \"%s\"', mod)\n-\n-    // default engine export\n-    var fn = require(mod).__express\n-\n-    if (typeof fn !== 'function') {\n-      throw new Error('Module \"' + mod + '\" does not provide a view engine.')\n-    }\n-\n-    opts.engines[this.ext] = fn\n+    opts.engines[this.ext] = require(mod).__express\n   }\n \n   // store loaded engine\n",
+    "lockfile_sha256": "2d7cd29e43289dae3f448894aceca004e21a7e1f1760d2fa79973ea97ca28b6e",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-06-18T22:14:37-04:00",
+    "base_sha": "173896a6ae45ff2490ec66612943f17836e50a67",
+    "base_tag": "Bug-18-full",
+    "bug": "Bug-18",
+    "buggy_sha": "7353c9be01de580008037358b6447409ae042701",
+    "buggy_tag": "Bug-18-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex a20c592f..209f881b 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -357,8 +357,7 @@ proto.process_params = function(layer, called, req, res, done) {\n     }\n \n     // param previously called with same value or error occurred\n-    if (paramCalled && (paramCalled.match === paramVal\n-      || (paramCalled.error && paramCalled.error !== 'route'))) {\n+    if (paramCalled && (paramCalled.error || paramCalled.match === paramVal)) {\n       // restore value\n       req.params[name] = paramCalled.value;\n \n",
+    "lockfile_sha256": "bb0016b828b1f5038379e6e5709860f9dd3501e60e01087ec2d7eddae26e81be",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-10-10T16:31:09-04:00",
+    "base_sha": "184e19d459b3d83d16e6fc989b39fc49f229e497",
+    "base_tag": "Bug-19-full",
+    "bug": "Bug-19",
+    "buggy_sha": "984c947b02abc7a1ecdd2b62464d01901f19593c",
+    "buggy_tag": "Bug-19-test",
+    "fault_files": [
+      "lib/router/layer.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/layer.js b/lib/router/layer.js\nindex 3f150023..e292a13a 100644\n--- a/lib/router/layer.js\n+++ b/lib/router/layer.js\n@@ -5,12 +5,6 @@\n var pathRegexp = require('path-to-regexp');\n var debug = require('debug')('express:router:layer');\n \n-/**\n- * Module variables.\n- */\n-\n-var hasOwnProperty = Object.prototype.hasOwnProperty;\n-\n /**\n  * Expose `Layer`.\n  */\n@@ -116,20 +110,18 @@ Layer.prototype.match = function match(path) {\n \n   var keys = this.keys;\n   var params = this.params;\n-  var prop;\n   var n = 0;\n   var key;\n   var val;\n \n   for (var i = 1, len = m.length; i < len; ++i) {\n     key = keys[i - 1];\n-    prop = key\n-      ? key.name\n-      : n++;\n     val = decode_param(m[i]);\n \n-    if (val !== undefined || !(hasOwnProperty.call(params, prop))) {\n-      params[prop] = val;\n+    if (key) {\n+      params[key.name] = val;\n+    } else {\n+      params[n++] = val;\n     }\n   }\n \n",
+    "lockfile_sha256": "95a27b0dc0082d95ee0d01a54567b4593edb730a0b9cd4c0bc5e60e97da36939",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2017-05-14T23:58:25-04:00",
+    "base_sha": "bf4ae18389008372286f49e2a9f33d01b98d769f",
+    "base_tag": "Bug-20-full",
+    "bug": "Bug-20",
+    "buggy_sha": "de168c9253b0d396299f2b57cab743767e655ed0",
+    "buggy_tag": "Bug-20-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex b852a60e..f3f043f5 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -717,14 +717,9 @@ res.header = function header(field, val) {\n       : String(val);\n \n     // add charset to content-type\n-    if (field.toLowerCase() === 'content-type') {\n-      if (Array.isArray(value)) {\n-        throw new TypeError('Content-Type cannot be set to an Array');\n-      }\n-      if (!charsetRegExp.test(value)) {\n-        var charset = mime.charsets.lookup(value.split(';')[0]);\n-        if (charset) value += '; charset=' + charset.toLowerCase();\n-      }\n+    if (field.toLowerCase() === 'content-type' && !charsetRegExp.test(value)) {\n+      var charset = mime.charsets.lookup(value.split(';')[0]);\n+      if (charset) value += '; charset=' + charset.toLowerCase();\n     }\n \n     this.setHeader(field, value);\n",
+    "lockfile_sha256": "72e5c839a1df4c2446d968175e07aa75065662efd74fbb53ec0908beef171e95",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-06-22T12:02:36-04:00",
+    "base_sha": "7e43ee83aa5ced15465755bfe403909763ccf24f",
+    "base_tag": "Bug-21-full",
+    "bug": "Bug-21",
+    "buggy_sha": "20e7edc64cb821dc2682122ebac1f8a1c26ed9d6",
+    "buggy_tag": "Bug-21-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex 189f3cc7..08462c1b 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -132,10 +132,13 @@ proto.handle = function(req, res, done) {\n   var stack = self.stack;\n \n   // manage inter-router variables\n+  var parent = req.next;\n   var parentUrl = req.baseUrl || '';\n-  done = restore(done, req, 'baseUrl', 'next', 'params');\n-\n-  // setup next layer\n+  done = wrap(done, function(old, err) {\n+    req.baseUrl = parentUrl;\n+    req.next = parent;\n+    old(err);\n+  });\n   req.next = next;\n \n   // for options requests, respond with a default if nothing else responds\n@@ -257,6 +260,13 @@ proto.handle = function(req, res, done) {\n       }\n     }\n   }\n+\n+  function wrap(old, fn) {\n+    return function () {\n+      var args = [old].concat(slice.call(arguments));\n+      fn.apply(this, args);\n+    };\n+  }\n };\n \n /**\n@@ -440,31 +450,3 @@ methods.concat('all').forEach(function(method){\n     return this;\n   };\n });\n-\n-// restore obj props after function\n-function restore(fn, obj) {\n-  var props = new Array(arguments.length - 2);\n-  var vals = new Array(arguments.length - 2);\n-\n-  for (var i = 0; i < props.length; i++) {\n-    props[i] = arguments[i + 2];\n-    vals[i] = obj[props[i]];\n-  }\n-\n-  return function(err){\n-    // restore vals\n-    for (var i = 0; i < props.length; i++) {\n-      obj[props[i]] = vals[i];\n-    }\n-\n-    return fn.apply(this, arguments);\n-  };\n-}\n-\n-// wrap a function\n-function wrap(old, fn) {\n-  return function () {\n-    var args = [old].concat(slice.call(arguments));\n-    fn.apply(this, args);\n-  };\n-}\n",
+    "lockfile_sha256": "b4ae6bd6ddd5fbc922ae56a2704d24011675a12eca172dd0251a7df7aeea7bee",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-05-07T14:08:08-04:00",
+    "base_sha": "96df24bed97ecd5761ed5d2eef39d8aa2f245171",
+    "base_tag": "Bug-22-full",
+    "bug": "Bug-22",
+    "buggy_sha": "c7a612276155580da81a2e8cb21d9016a6bcb5e6",
+    "buggy_tag": "Bug-22-test",
+    "fault_files": [
+      "lib/request.js"
+    ],
+    "fault_patch": "diff --git a/lib/request.js b/lib/request.js\nindex 10c1421a..3d41617e 100644\n--- a/lib/request.js\n+++ b/lib/request.js\n@@ -476,13 +476,7 @@ req.__defineGetter__('host', function(){\n   var host = trustProxy && this.get('X-Forwarded-Host');\n   host = host || this.get('Host');\n   if (!host) return;\n-  var offset = host[0] === '['\n-    ? host.indexOf(']') + 1\n-    : 0;\n-  var index = host.indexOf(':', offset);\n-  return ~index\n-    ? host.substring(0, index)\n-    : host;\n+  return host.split(':')[0];\n });\n \n /**\n",
+    "lockfile_sha256": "9298490f32d076d456000ad3bc86a63bbe99ba1acf2fe53fa64fc7fb793082b1",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-09-12T17:46:49-04:00",
+    "base_sha": "98e354b60d15d2503ab69e1356c29b2513fdeeed",
+    "base_tag": "Bug-23-full",
+    "bug": "Bug-23",
+    "buggy_sha": "6a0221553b49938da5d18d4afcbd5e29ebb363ee",
+    "buggy_tag": "Bug-23-test",
+    "fault_files": [
+      "lib/application.js"
+    ],
+    "fault_patch": "diff --git a/lib/application.js b/lib/application.js\nindex b5cb883d..2214bf6c 100644\n--- a/lib/application.js\n+++ b/lib/application.js\n@@ -157,18 +157,9 @@ app.use = function use(fn) {\n   var self = this;\n \n   // default path to '/'\n-  // disambiguate app.use([fn])\n   if (typeof fn !== 'function') {\n-    var arg = fn;\n-\n-    while (Array.isArray(arg) && arg.length !== 0) {\n-      arg = arg[0];\n-    }\n-\n-    if (typeof arg !== 'function' && (arg == null || arg.length !== 0)) {\n-      offset = 1;\n-      path = fn;\n-    }\n+    offset = 1;\n+    path = fn;\n   }\n \n   var fns = flatten(slice.call(arguments, offset));\n",
+    "lockfile_sha256": "de9306d85f0d7d8906b50773b407fba02fe90c0096d93fa33cc486e06b5a0092",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2015-01-12T18:00:49-05:00",
+    "base_sha": "aa333cf18f3f56d960758cad54b30088d1bf02cd",
+    "base_tag": "Bug-24-full",
+    "bug": "Bug-24",
+    "buggy_sha": "3d8ae3df70cbe2fd1747f359ae3da167455d6e48",
+    "buggy_tag": "Bug-24-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex 37e3083f..48871391 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -152,7 +152,9 @@ proto.handle = function(req, res, done) {\n   if (req.method === 'OPTIONS') {\n     done = wrap(done, function(old, err) {\n       if (err || options.length === 0) return old(err);\n-      sendOptionsResponse(res, options, old);\n+\n+      var body = options.join(',');\n+      return res.set('Allow', body).send(body);\n     });\n   }\n \n@@ -569,17 +571,6 @@ function restore(fn, obj) {\n   };\n }\n \n-// send an OPTIONS response\n-function sendOptionsResponse(res, options, next) {\n-  try {\n-    var body = options.join(',');\n-    res.set('Allow', body);\n-    res.send(body);\n-  } catch (err) {\n-    next(err);\n-  }\n-}\n-\n // wrap a function\n function wrap(old, fn) {\n   return function proxy() {\n",
+    "lockfile_sha256": "af25cf687635aef55522bfa5952edf333d36342f1c37193e57e6677d9343798c",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-05-08T13:42:19-04:00",
+    "base_sha": "012daf65c89018894f326c7256b3e658de3ab043",
+    "base_tag": "Bug-25-full",
+    "bug": "Bug-25",
+    "buggy_sha": "1110205bbf4474522c0d77e8fc39761aeadfdf0c",
+    "buggy_tag": "Bug-25-test",
+    "fault_files": [
+      "lib/response.js"
+    ],
+    "fault_patch": "diff --git a/lib/response.js b/lib/response.js\nindex cbfc79f7..31c79c0d 100644\n--- a/lib/response.js\n+++ b/lib/response.js\n@@ -237,13 +237,9 @@ res.jsonp = function(obj){\n   this.charset = this.charset || 'utf-8';\n   this.set('Content-Type', 'application/json');\n \n-  // fixup callback\n-  if (Array.isArray(callback)) {\n-    callback = callback[0];\n-  }\n-\n   // jsonp\n-  if (callback && 'string' === typeof callback) {\n+  if (callback) {\n+    if (Array.isArray(callback)) callback = callback[0];\n     this.set('Content-Type', 'text/javascript');\n     var cb = callback.replace(/[^\\[\\]\\w$.]/g, '');\n     body = 'typeof ' + cb + ' === \\'function\\' && ' + cb + '(' + body + ');';\n",
+    "lockfile_sha256": "9298490f32d076d456000ad3bc86a63bbe99ba1acf2fe53fa64fc7fb793082b1",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-10-29T00:33:02-04:00",
+    "base_sha": "62fcdd47dc64098343a204172642aec113eaf324",
+    "base_tag": "Bug-26-full",
+    "bug": "Bug-26",
+    "buggy_sha": "71d135a369f03582563ea0cdd915d85c9f5215f9",
+    "buggy_tag": "Bug-26-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex c6e6ba21..0ca1b6fe 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -126,7 +126,7 @@ proto.handle = function(req, res, done) {\n \n   var search = 1 + req.url.indexOf('?');\n   var pathlength = search ? search - 1 : req.url.length;\n-  var fqdn = req.url[0] !== '/' && 1 + req.url.substr(0, pathlength).indexOf('://');\n+  var fqdn = 1 + req.url.substr(0, pathlength).indexOf('://');\n   var protohost = fqdn ? req.url.substr(0, req.url.indexOf('/', 2 + fqdn)) : '';\n   var idx = 0;\n   var removed = '';\n",
+    "lockfile_sha256": "7cab07df9a8491bd99e84365ebdd55a27c0d950c86cb7d8adffafad8f064c1e6",
+    "other_changed_files": []
+  },
+  {
+    "base_commit_date": "2014-05-28T22:26:05-04:00",
+    "base_sha": "639bbd8abcc6e00d630f746c60a66a9806b3f052",
+    "base_tag": "Bug-27-full",
+    "bug": "Bug-27",
+    "buggy_sha": "27af01a6623e710c80d4071727496be397f975b9",
+    "buggy_tag": "Bug-27-test",
+    "fault_files": [
+      "lib/router/index.js"
+    ],
+    "fault_patch": "diff --git a/lib/router/index.js b/lib/router/index.js\nindex 982e2440..ef98117e 100644\n--- a/lib/router/index.js\n+++ b/lib/router/index.js\n@@ -290,7 +290,6 @@ proto.process_params = function(layer, called, req, res, done) {\n   var key;\n   var paramVal;\n   var paramCallbacks;\n-  var paramCalled;\n \n   // process params in order\n   // param callbacks can be async\n@@ -313,18 +312,12 @@ proto.process_params = function(layer, called, req, res, done) {\n     name = key.name;\n     paramVal = req.params[name];\n     paramCallbacks = params[name];\n-    paramCalled = called[name];\n \n-    if (paramVal === undefined || !paramCallbacks) {\n+    if (paramVal === undefined || !paramCallbacks || called[name] === paramVal) {\n       return param();\n     }\n \n-    // param previously called with same value or error occurred\n-    if (paramCalled && (paramCalled.err || paramCalled.val === paramVal)) {\n-      return param(paramCalled.err);\n-    }\n-\n-    called[name] = paramCalled = { val: paramVal };\n+    called[name] = paramVal;\n \n     try {\n       return paramCallback();\n@@ -335,11 +328,6 @@ proto.process_params = function(layer, called, req, res, done) {\n \n   // single param callbacks\n   function paramCallback(err) {\n-    if (err && paramCalled) {\n-      // store error\n-      paramCalled.err = err;\n-    }\n-\n     var fn = paramCallbacks[paramIndex++];\n     if (err || !fn) return param(err);\n     fn(req, res, paramCallback, paramVal, key.name);\n",
+    "lockfile_sha256": "13086721b407c3c5c477cdfe8996f299d275a6237c09c8ef24e87b75f6063b9b",
+    "other_changed_files": []
+  }
+]

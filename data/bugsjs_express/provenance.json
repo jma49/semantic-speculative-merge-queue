@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/BugsJS/express",
+  "mirror_head_sha": "dc538f6e810bd462c98ee7e6aae24c64d4b1da93",
+  "benchmark": "BugsJS: a benchmark of JavaScript bugs (Gyimesi et al., ICST 2019, doi:10.1109/ICST.2019.00019)",
+  "license": "MIT (express and the BugsJS mirror); patches derived from MIT-licensed code, LICENSE included",
+  "fetched_at_utc": "2026-11-29T03:21:42.615014+00:00",
+  "node_version": "v26.13.1",
+  "npm_version": "11.20.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "lockfiles": "npm install --package-lock-only --ignore-scripts at each Bug-N-full package.json, resolved against the public npm registry on the fetch date"
+}
