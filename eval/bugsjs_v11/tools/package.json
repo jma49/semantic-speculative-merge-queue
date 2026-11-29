@@ -1,0 +1,9 @@
+{
+  "name": "ssmq-bugsjs-tools",
+  "private": true,
+  "description": "Parser used by the JavaScript port of the suspect ranker (eval/bugsjs_v11).",
+  "license": "MIT",
+  "dependencies": {
+    "acorn": "8.15.0"
+  }
+}
