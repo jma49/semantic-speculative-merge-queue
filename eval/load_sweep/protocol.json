@@ -1,0 +1,19 @@
+{
+  "purpose": "Offered-load sweep for the candidate-tree fault model, including loads below queue capacity and the traces' own merge rates.",
+  "fault_model": "Identical to the nominal condition of eval/tree_faults/harness.py: CI verdicts depend only on the full candidate tree; pair-conflict sampling 0.005; persistent share 1.0; unary defect rate 0.08; job flake rate 0.05.",
+  "loads": {
+    "trace": "Per-repository multiplier that restores the evaluation suffix's observed merge rate (149 gaps over the suffix span).",
+    "x0.25": 0.25, "x0.5": 0.5, "x1": 1.0, "x2": 2.0, "x3": 3.0, "x5": 5.0, "x15": 15.0
+  },
+  "baseline_arrivals_per_hr": 6.0,
+  "duration_profiles": {
+    "synthetic": "Gaussian 12 +/- 2 minutes (the simulator default).",
+    "typescript_observed": "Gaussian with mean and standard deviation of successful TypeScript CI merge_group runs in runs/queue30/summary.json.",
+    "cargo_observed": "Gaussian with mean and standard deviation of successful Cargo CI merge_group runs in runs/queue30/summary.json."
+  },
+  "seeds": [1001, 1020],
+  "policies": "All strategies in eval/tree_faults/engine.py STRATEGIES.",
+  "outputs": "Per cell: accepted and rejected counts by cause, clean FRR, P50 and P95 survivor latency, throughput (merged PRs per simulated hour), makespan, arrival span, drain time after the last arrival, runner utilization, CI minutes per merged PR, stale rechecks, canceled CI minutes, mean root batch width.",
+  "consistency_check": "Cells at x5 and x15 with the synthetic profile must reproduce runs/v10_tree_controlled nominal and saturated merged counts and P95 exactly.",
+  "inference": "Paired seed-block bootstrap (20 seed means, each averaging three repositories), pointwise 95% intervals, exact two-sided sign test; no multiplicity correction."
+}
