@@ -1,0 +1,82 @@
+{
+  "artifact_file": "metrics.jsonl.gz",
+  "artifact_sha256": "dbfbfe812371e92c1b595821606a6bf7215a204d6696b2bc326b85f62171b22b",
+  "command": "python3 eval/v11/matched_arms.py",
+  "consistency_cells_checked": 1080,
+  "dataset_sha256": "072cf878bddf3afbb5a6b68bb13bf042c8bbdd5f2250a1e0e69f70f304a8e9bf",
+  "experiment": "v11_matched_arms",
+  "git_commit": "af6de997492d351b30dbf61d93332ace3b182334",
+  "harness_sha256": "4067164acacb2f1b0f9a04f7bf6f584bb148b13233fbf86dfd0d84ad93da7fc0",
+  "inputs": {
+    "data/traces/kubernetes_kubernetes.json": "bec3d8def27eea02a44a5789edd4b0aac2c1053f1bc1cf98916d5f21745afa27",
+    "data/traces/microsoft_TypeScript.json": "edc7b6cd8ee7203a99f315b0813d28d76750b6c6b35e8f76763b4cd5e6f9a99e",
+    "data/traces/vercel_next_js.json": "d982ad767c03a21d2b00ced8897339d032e67dd795c21a278265fcd4020f798c",
+    "eval/baselines_v8/__init__.py": "a9cf465b43cec2db860b368e17584489033c081284c3f21ea74e25a9bc0c76d8",
+    "eval/baselines_v8/engine.py": "a9e85118e7912e845131eb66cc4d8b493f00a00be26fda66d97ccc119719cc81",
+    "eval/baselines_v8/export_v8_baselines.py": "5dc4e56fc1a085f3023281ae03cd9967ef6fcd64237cf0ac03c5de43f048739a",
+    "eval/baselines_v8/harness_v8_baselines.py": "0c2c727449ad9d27a184ec4d02d63925589e787f78661feedd281d959763b2fe",
+    "eval/baselines_v8/specs.py": "0b3fb5e8254662442510241ab2f2441541edc6c90c72db256c02d57e6a12e6d4",
+    "eval/tree_faults/engine.py": "4c5c125540d1bd8a3315a494ea59759d32867c4316583fdace928039f244f35f",
+    "eval/tree_faults/harness.py": "7d7e50db5155859ba59bda9004918ae6877d3cee1d49a6c775546fa0f1ae23d1",
+    "eval/tree_faults/partition_audit.py": "e2e95d43cb20240c243651dcf8814e4b8c4095f314ac1c9fd6c915b8f6ed8c4d",
+    "eval/tree_faults/report.py": "d5df0a861ed4120afc83462ee30b215e799cb142f7c4b03e12c996a68ed5857b",
+    "eval/v11/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/v11/common.py": "21ba27c1875e4f4aa97e54965bc141fbcd2c42df336ab9dcc61f614b27d670f8",
+    "eval/v11/matched_arms.py": "89a355079c5ca3615de7fcd5584dea880014fe4c7fb7a17dd5393e7b418b8a72",
+    "eval/warmup_expansion/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/warmup_expansion/fast_graph.py": "8f38adbb5d8bcbdc3f65f48fd63022cfadb48f0b397b066dc705b7875e367b95",
+    "runs/v10_load_sweep/metrics.json": "5d132f98fddf33f7d2869f8e2d98c83bf7fcd3399aef754fe0d0954598e9fe74",
+    "runs/v10_tree_controlled/metrics.json": "1280807b881eb916d5e8eee4340650a8b1ec3e1761888e4e995c38964a85def4",
+    "src/ssmq/__init__.py": "827f2703ecf7c9fcbd5f838884dd66bb77cc1052630bc7848e5419436ba71d6d",
+    "src/ssmq/blame_bench.py": "98e29bc9172b3bfee8219cc5955250037b0c2b23ccdec561f82330ce1f1ea8ea",
+    "src/ssmq/git_replay.py": "41f7510d0dfe529f7674dd995bcd7d481b3bca65317b29dce19f112974d53037",
+    "src/ssmq/graph.py": "aacff8c5e8a5109edbd6aabb1dc7d7c18ff435b0d59d885052c5dae2e58cada4",
+    "src/ssmq/loader.py": "67411b430fc1d04b1c9858538b2a7a4815613f20a083372bfd056170b16f1a46",
+    "src/ssmq/models.py": "72a1be9191e1b4f2ff99a932f3d55261b5ecf0b18074d7a997e77852b9379cd9",
+    "src/ssmq/simulator.py": "2d865f76802c08f7cad2ba3c54957eae5ddeaad6f597764f2953fc17739fd219"
+  },
+  "outputs": {
+    "metrics.jsonl.gz": "d513be62050136d1545b5ba80ab8025b0c0e529cfd9b436ce23c5c712d40ec6a",
+    "summary.json": "2562de3a123cfc4081ba12efd374be1fda5bc724fea059c65701195e62412132"
+  },
+  "parameters": {
+    "rates": [
+      0.005,
+      0.001,
+      0.0003
+    ],
+    "repos": [
+      "kubernetes",
+      "typescript",
+      "nextjs"
+    ]
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.9.6",
+  "record_count": 8880,
+  "run_id": "v11_matched_arms",
+  "schema_version": "11.0",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020
+  ],
+  "timestamp_utc": "2026-11-29T03:53:37.887755+00:00"
+}
