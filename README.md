@@ -1,6 +1,6 @@
-# Semantic Speculative Merge Queues
+# When Does Separating Likely-Interfering Changes Help a Merge Queue?
 
-The current anonymous IEEEtran manuscript is **Semantic Speculative Merge Queues: When to Separate Changes and When to Retest** (v9 sensitivity revision). The evaluation uses 600 public merged PRs, native queue timeline events in TypeScript and Cargo, paired exact-tree discrete-event simulations with decoupled scheduler priors (nominal and saturated loads), counterbalanced and weight-matched executable Git replays, and published QuixBugs faults. Queue arrivals and interference in the public projects are modeled; the Git and Python experiments execute real tests.
+The current anonymous IEEEtran manuscript is **When Does Separating Likely-Interfering Changes Help a Merge Queue? A Load-Aware Simulation Study with Native Queue Observations** (response to the blind review in `reports/review_fable52_blind_v9.md`; see `reports/response_fable52_v10.md`). Its evidence: 600 public merged PRs; a discrete-event simulator whose CI verdicts depend only on the full candidate tree, swept from each trace's observed merge rate to 90 PRs/h; a warm-up horizon sweep on 1,000-PR cohorts; a 30-day time-sampled audit of native GitHub merge queues in TypeScript and Cargo; and executable Git and QuixBugs experiments. Queue arrivals and interference in the public projects are modeled; the Git and Python experiments execute real tests.
 
 From the repository root, verify the current release offline with Python and Git:
 
@@ -9,6 +9,6 @@ python3 eval/verify_submission.py --verify-only
 python3 -W error -m unittest discover -s tests
 ```
 
-Regenerate the manuscript displays with `python3 eval/export_v7.py` and `python3 eval/export_v8_displays.py`. Build the PDF with `latexmk -pdf main.tex` in `paper/`. Create the companion anonymous review supplement with `python3 scripts/build_review_zip.py --output ../ssmq-review.zip`. The builder verifies a freshly extracted copy.
+Regenerate the manuscript macros, tables and figures with `python3 eval/export_v10_displays.py` (and `python3 eval/export_v7.py` for the trace and executable totals), and the AI disclosure with `python3 scripts/gen_ai_disclosure.py`. Build the PDF with `latexmk -pdf main.tex` in `paper/`. Create the companion anonymous review supplement with `python3 scripts/build_review_zip.py --output ../ssmq-review.zip`. The builder verifies a freshly extracted copy.
 
-Run manifests under `runs/v7_*` , `runs/v8_*` and `runs/v9_sensitivity` identify the source and input hashes for the current paper. Earlier numbered runs (`runs/v2_*` through `runs/v6_*`) and their harnesses are retained unmodified for historical comparison.
+The paper's sealed runs are `runs/v10_load_sweep`, `runs/v10_tree_controlled`, `runs/v10_warmup_expansion`, `runs/queue30` and the executable `runs/v7_exp0`, `v7_exp10`, `v7_exp11`, `v7_exp12`. Runs under the superseded batch-membership fault model (`runs/v7_sim_*`, `runs/v8_*`, `runs/v9_sensitivity`), the eight-day queue audit, and earlier numbered runs (`runs/v2_*` through `runs/v6_*`) are retained unmodified and verified but are not cited by the manuscript; the review package ships only the runs its verifier needs.

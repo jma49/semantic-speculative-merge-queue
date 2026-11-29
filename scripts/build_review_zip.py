@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build an anonymous supplement from an allowlist and verify the delivered ZIP after extraction."""
 import argparse
+import gzip
 import json
 import os
 from pathlib import Path
@@ -15,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "eval"))
 from verify_v7 import RUNS, digest, member, read_json, require, verify_exports
 
-README = """# Semantic Speculative Merge Queues — review supplement (v9)
+README = """# When does separating likely-interfering changes help a merge queue? Review supplement
 
 Unzip the archive and run the following commands from its root. The verification uses
 Python 3.9+ and its standard library and runs offline.
@@ -26,17 +27,25 @@ python3 -B -W error -m unittest discover -s tests
 ```
 
 The verifier checks file inventory and hashes, original metrics and source inputs, pinned
-merge-window membership, changed-file counts and regenerated paper displays. Each sealed
+merge-window membership, changed-file counts and regenerated paper displays. The paper's
+macros, tables and figures come from `eval/export_v10_displays.py` (sealed runs
+`runs/v10_load_sweep`, `runs/v10_tree_controlled`, `runs/v10_warmup_expansion`,
+`runs/queue30` and the executable `runs/v7_*` runs) and `eval/export_v7.py`. Each sealed
 run includes its command, workload, environment, seeds and raw output. Published-repository
 commit identifiers are withheld during anonymous review. Source-file hashes identify the
 exact experimental code in this package. Merge OIDs belonging to the public trace repositories
 and temporary fixture tree OIDs remain available.
 
 To repeat the experiments, use a fresh output directory beside the unpacked supplement.
+The load sweep and warm-up harnesses write to their fixed run directories and refuse to
+overwrite them: move `runs/v10_load_sweep` or `runs/v10_warmup_expansion` aside, then run
+`python3 eval/load_sweep/harness.py` or `python3 eval/warmup_expansion/harness.py` (several
+minutes with eight processes) and compare the new `metrics.json` with the sealed one.
 Simulation uses worker processes. Executable replays require Git with support for worktrees
 and `git init -b`. Wall-clock measurements depend on the host.
 
 ```sh
+python3 eval/tree_faults/harness.py --output ../ssmq-rerun/v10_tree_controlled
 python3 eval/harness_v7.py --runs-dir ../ssmq-rerun
 python3 eval/git_v7.py blame --runs-dir ../ssmq-rerun
 python3 eval/git_v7.py git --runs-dir ../ssmq-rerun
@@ -85,10 +94,14 @@ def check_identity(stage):
     tokens = [t.casefold() for t in denied if len(t) >= 4]
     for path in stage.rglob("*"):
         if path.is_file():
-            data = path.read_text(encoding="utf-8").casefold()
+            raw = path.read_bytes()
+            if path.suffix == ".gz":  # scan compressed data too
+                raw = gzip.decompress(raw)
+            data = raw.decode("utf-8").casefold()
             if any(t in data or t in str(path.relative_to(stage)).casefold() for t in tokens):
                 raise ValueError(f"checkout identity in {path.relative_to(stage)}")
-            if re.search(r"(?:/users/|/home/|/private/var/folders/|/var/folders/|file://)", data):
+            # Absolute home or temp paths (a repository path such as pages/api/users/ is fine).
+            if re.search(r"(?:^|[\s\"'(=:,\[])(?:/users/|/home/|~/)|/private/var/folders/|/var/folders/|file://", data):
                 raise ValueError(f"local user path in {path.relative_to(stage)}")
 
 
@@ -99,20 +112,31 @@ def populate(stage):
                   "eval/sim_displays_v7.py", "eval/export_v7.py"})
     for pattern in ("data/traces/*.json", "src/ssmq/*.py", "tests/test_*.py"):
         names.update(p.relative_to(ROOT).as_posix() for p in ROOT.glob(pattern))
-    names.update({"eval/export_v8_displays.py", "results/v8_paper.json", "eval/verify_submission.py", "eval/__init__.py"})
-    for directory in ("eval/historical_ci", "eval/queue_events_v8", "eval/baselines_v8", "eval/sensitivity_v9",
-                      "data/historical_ci", "data/queue_events_v8"):
+    names.update({"eval/export_v8_displays.py", "eval/verify_submission.py", "eval/__init__.py",
+                  "eval/export_v10_displays.py", "results/v10_paper.json", "scripts/gen_ai_disclosure.py",
+                  "reports/v10_phase1.md", "reports/v10_phase2.md"})
+    # Code for the superseded eight-day audit and baselines stays (newer harnesses import it), but
+    # their data, runs and displays are not cited by the manuscript and are left out.
+    names.update(f"paper/generated/{n}" for n in ("v10.tex", "tables/v10_traces.tex", "tables/v10_audit.tex",
+                                                  "tables/v10_policies.tex", "figures/v10_load.tex",
+                                                  "figures/v10_forest.tex", "figures/v10_warmup.tex",
+                                                  "figures/v10_ecdf.tex", "figures/v10_git.tex"))
+    for directory in ("eval/historical_ci", "eval/queue_events_v8", "eval/baselines_v8",
+                      "eval/tree_faults", "eval/warmup_expansion", "eval/queue30", "eval/load_sweep",
+                      "data/warmup_expansion", "data/queue30"):
         names.update(p.relative_to(ROOT).as_posix() for p in (ROOT / directory).rglob("*")
                      if p.is_file() and "__pycache__" not in p.parts)
-    additions = ("v8_historical_ci", "v8_queue_events", "v8_baselines", "v9_sensitivity")
+    additions = (
+                 "v10_tree_controlled", "v10_warmup_expansion", "v10_load_sweep", "queue30")
     for run_id in additions:
         names.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "runs" / run_id).iterdir()
                      if p.is_file() and p.name != "manifest.json")
     for run_id in (*RUNS, *additions):
         prefix = f"runs/{run_id}"
         manifest = read_json(member(ROOT, f"{prefix}/manifest.json"))
-        names.update(manifest["input_sha256"])
-        names.add(f"{prefix}/metrics.json")
+        names.update(manifest.get("input_sha256") or manifest.get("inputs") or {})
+        if (ROOT / prefix / "metrics.json").exists():
+            names.add(f"{prefix}/metrics.json")
         manifest["git_commit"] = "withheld-for-anonymous-review"
         target = stage / prefix / "manifest.json"
         target.parent.mkdir(parents=True)
