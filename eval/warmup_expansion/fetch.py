@@ -47,6 +47,33 @@ def graphql(query, **variables):
     raise RuntimeError(proc.stderr[-500:] or proc.stdout[:500])
 
 
+MERGE = """
+query($id:ID!) { node(id:$id) { ... on PullRequest { mergeCommit { oid parents(first:2) { nodes { oid } } } } } }"""
+
+
+def recover_paths(repo, pr_id, cache):
+    """GitHub APIs list at most 3000 files; diff the merge commit against its first parent."""
+    commit = graphql(MERGE, id=pr_id)["node"]["mergeCommit"]
+    oid, parent = commit["oid"], commit["parents"]["nodes"][0]["oid"]
+    git = cache / "git" / repo.replace("/", "_")
+    if not git.exists():
+        subprocess.run(["git", "init", "-q", "--bare", str(git)], check=True)
+    for key, value in (("remote.origin.url", f"https://github.com/{repo}.git"),
+                       ("remote.origin.promisor", "true"),
+                       ("remote.origin.partialclonefilter", "blob:none"),
+                       ("core.repositoryformatversion", "1"), ("extensions.partialclone", "origin")):
+        subprocess.run(["git", "-C", str(git), "config", key, value], check=True)
+    subprocess.run(["git", "-C", str(git), "fetch", "-q", "--filter=blob:none", "--depth=2",
+                    "origin", oid], check=True, timeout=1800)
+    # GitHub lists a renamed file once under its new path. Git's default
+    # similarity rename detection (limit 1000; exact renames beyond it)
+    # reproduced GitHub's changedFiles on every recovered PR; the count check
+    # below still fails closed on any disagreement.
+    out = subprocess.run(["git", "-C", str(git), "-c", "diff.renameLimit=1000", "diff", "--name-only",
+                          "-M", parent, oid], check=True, capture_output=True, text=True).stdout
+    return [line for line in out.splitlines() if line], oid
+
+
 def enumerate_range(repo, start, end, ledger):
     query = f"repo:{repo} is:pr is:merged merged:{start}..{end} sort:created-asc"
     after = None
@@ -118,11 +145,15 @@ def fetch_repo(repo, cache):
                 if not page["pageInfo"]["hasNextPage"]:
                     break
                 page=graphql(MORE,id=ref["id"],after=page["pageInfo"]["endCursor"])["node"]["files"]
+            recovered=None
+            if len(files)==3000 and node["changedFiles"]>3000:
+                files,recovered=recover_paths(repo,ref["id"],cache)
             if len(set(files))!=node["changedFiles"] or len(files)!=node["changedFiles"]:
                 raise ValueError(f'{repo} #{node["number"]}: {len(files)} of {node["changedFiles"]} paths')
             group.append(dict(repo=repo,number=node["number"],merged_at=node["mergedAt"],
                               created_at=node["createdAt"],base=node["baseRefName"],additions=node["additions"],
-                              deletions=node["deletions"],changed_files_count=node["changedFiles"],files=sorted(files)))
+                              deletions=node["deletions"],changed_files_count=node["changedFiles"],files=sorted(files),
+                              **({"paths_recovered_from_merge_commit":recovered} if recovered else {})))
         save(path,group)
         rows.extend(group)
     save(OUT / f"{stem}.json",rows)
