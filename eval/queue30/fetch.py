@@ -78,11 +78,11 @@ def timelines(prs):
 
 
 def workflows(repo):
-    date = datetime.fromisoformat(START)
+    date = datetime.fromisoformat(START.replace("Z", "+00:00"))
     rows, ledger = [], []
     fields = ("id", "workflow_id", "name", "event", "status", "conclusion", "head_branch", "created_at",
               "run_started_at", "updated_at", "run_attempt")
-    while date < datetime.fromisoformat(END):
+    while date < datetime.fromisoformat(END.replace("Z", "+00:00")):
         lo = date.strftime("%Y-%m-%d")
         page, observed = 1, 0
         while True:

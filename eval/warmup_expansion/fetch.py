@@ -105,7 +105,10 @@ def fetch_repo(repo, cache):
             rows.extend(json.loads(path.read_text()))
             continue
         group=[]
-        for ref,node in zip(batch,graphql(DETAIL,ids=[r["id"] for r in batch])["nodes"],strict=True):
+        nodes=graphql(DETAIL,ids=[r["id"] for r in batch])["nodes"]
+        if len(nodes)!=len(batch):
+            raise ValueError("Node lookup length mismatch")
+        for ref,node in zip(batch,nodes):
             if (ref["id"],ref["mergedAt"])!=(node["id"],node["mergedAt"]):
                 raise ValueError("PR identity mismatch")
             page=node["files"]

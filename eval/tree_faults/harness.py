@@ -32,7 +32,7 @@ CONDITIONS = {
     "dense_stress": replace(BASE_TREE, semantic_conflict_prob=.18),
 }
 METRICS = ("merged_prs", "false_rejection_rate", "p95_latency_min",
-           "ci_minutes_per_merged_pr", "stale_rechecks")
+           "ci_minutes_per_merged_pr", "stale_rechecks", "canceled_ci_minutes")
 CONTRASTS = [
     ("StackedBatch-FilteredCone", "StackedBatch-FIFO"),
     ("StackedSingle-FilteredCone", "StackedSingle-FIFO"),
@@ -51,7 +51,8 @@ def cell(spec):
             raise ValueError("P95 and compute/merge undefined in an empty survivor set")
         row = dict(repo=repo, condition=condition, strategy=strategy, seed=seed)
         for name in (*METRICS, "escaped_defects", "rejected_prs", "clean_prs_total",
-                     "rejected_persistent_conflict", "mean_root_batch_size"):
+                     "rejected_persistent_conflict", "mean_root_batch_size",
+                     "wasted_ci_runs", "total_ci_runs"):
             row[name] = getattr(m, name)
         result.append(row)
     return result

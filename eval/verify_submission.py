@@ -20,6 +20,10 @@ def main():
         ("eval/baselines_v8/verify_v8_baselines.py", "--verify-only"),
         ("eval/historical_ci/verify_historical_ci.py", "--verify-only"),
         ("eval/queue_events_v8/verify_queue_events.py",),
+        ("eval/tree_faults/harness.py", "--verify-only"),
+        ("eval/tree_faults/partition_audit.py",),
+        ("eval/tree_faults/report.py", "--check"),
+        ("-m", "unittest", "tests.test_tree_faults"),
     ]
     env = dict(os.environ, PYTHONPATH=str(ROOT), PYTHONDONTWRITEBYTECODE="1")
     for check in checks:
