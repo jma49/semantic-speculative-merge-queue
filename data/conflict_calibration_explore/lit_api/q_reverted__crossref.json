@@ -1,0 +1,1363 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 6890790,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       31
+      ]
+     ],
+     "date-time": "2026-07-31T22:39:26Z",
+     "timestamp": 1785537566618,
+     "version": "3.56.0"
+    },
+    "reference-count": 64,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         3,
+         2
+        ]
+       ],
+       "date-time": "2019-03-02T00:00:00Z",
+       "timestamp": 1551484800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Empir Software Eng"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10664-019-09688-8",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       2
+      ]
+     ],
+     "date-time": "2019-03-02T00:46:18Z",
+     "timestamp": 1551487578000
+    },
+    "page": "2171-2208",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 29,
+    "title": [
+     "Characterizing and identifying reverted commits"
+    ],
+    "prefix": "10.1007",
+    "volume": "24",
+    "author": [
+     {
+      "given": "Meng",
+      "family": "Yan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-6302-3256",
+      "authenticated-orcid": false,
+      "given": "Xin",
+      "family": "Xia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David",
+      "family": "Lo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ahmed E.",
+      "family": "Hassan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shanping",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       2
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "9688_CR1",
+      "first-page": "103",
+      "volume": "3",
+      "author": "H Abdi",
+      "year": "2007",
+      "unstructured": "Abdi H (2007) Bonferroni and \u0161id\u00e1k corrections for multiple comparisons. Encyclopedia of measurement and statistics 3:103\u2013107",
+      "journal-title": "Encyclopedia of measurement and statistics"
+     },
+     {
+      "key": "9688_CR2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Beller M, Bacchelli A, Zaidman A, Juergens E (2014) Modern code reviews in open-source projects: Which problems do they fix?. In: Proceedings of the 11th working conference on mining software repositories. ACM, pp 202\u2013211",
+      "DOI": "10.1145/2597073.2597082"
+     },
+     {
+      "key": "9688_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird C, Nagappan N, Murphy B, Gall H, Devanbu P (2011) Don\u2019t touch my code!: examining the effects of ownership on software quality. In: Proceedings of the 19th ACM SIGSOFT symposium and the 13th European conference on foundations of software engineering. ACM, pp 4\u201314",
+      "DOI": "10.1145/2025113.2025119"
+     },
+     {
+      "key": "9688_CR4",
+      "unstructured": "Boyd K, Costa VS, Davis J, Page CD (2012) Unachievable region in precision-recall space and its effect on empirical evaluation. In: Proceedings of the international conference on machine learning, NIH public access, vol 2012, p 349"
+     },
+     {
+      "issue": "7",
+      "key": "9688_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "1145",
+      "DOI": "10.1016/S0031-3203(96)00142-2",
+      "volume": "30",
+      "author": "AP Bradley",
+      "year": "1997",
+      "unstructured": "Bradley AP (1997) The use of the area under the roc curve in the evaluation of machine learning algorithms. Pattern Recognit 30(7):1145\u20131159",
+      "journal-title": "Pattern Recognit"
+     },
+     {
+      "issue": "1",
+      "key": "9688_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "5",
+      "DOI": "10.1023/A:1010933404324",
+      "volume": "45",
+      "author": "L Breiman",
+      "year": "2001",
+      "unstructured": "Breiman L (2001) Random forests. Mach Learn 45(1):5\u201332",
+      "journal-title": "Mach Learn"
+     },
+     {
+      "key": "9688_CR7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Breunig MM, Kriegel HP, Ng RT, Sander J (2000) Lof: identifying density-based local outliers. In: ACM Sigmod record, vol 29. ACM, pp 93\u2013104",
+      "DOI": "10.1145/335191.335388"
+     },
+     {
+      "key": "9688_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Codoban M, Ragavan SS, Dig D, Bailey B (2015) Software history under the lens: a study on why and how developers examine it. In: 2015 IEEE international conference on software maintenance and evolution (ICSME). IEEE, pp 1\u201310",
+      "DOI": "10.1109/ICSM.2015.7332446"
+     },
+     {
+      "issue": "7",
+      "key": "9688_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "641",
+      "DOI": "10.1109/TSE.2016.2616306",
+      "volume": "43",
+      "author": "DA da Costa",
+      "year": "2017",
+      "unstructured": "da Costa DA, McIntosh S, Shang W, Kulesza U, Coelho R, Hassan AE (2017) A framework for evaluating the results of the szz approach for identifying bug-introducing changes. IEEE Trans Softw Eng 43(7):641\u2013657",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Davis J, Goadrich M (2006) The relationship between precision-recall and roc curves. In: Proceedings of the 23rd international conference on machine learning. ACM, pp 233\u2013240",
+      "DOI": "10.1145/1143844.1143874"
+     },
+     {
+      "key": "9688_CR11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Fan Y, Xia X, Lo D, Hassan AE (2018a) Chaff from the wheat: characterizing and determining valid bug reports. IEEE transactions on software engineering",
+      "DOI": "10.1109/TSE.2018.2864217"
+     },
+     {
+      "key": "9688_CR12",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Fan Y, Xia X, Lo D, Li S (2018b) Early prediction of merged code changes to prioritize reviewing tasks. Empir Softw Eng, pp 1\u201348",
+      "DOI": "10.1007/s10664-018-9602-0"
+     },
+     {
+      "key": "9688_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Fluri B, Gall HC (2006) Classifying change types for qualifying change couplings. In: 14th IEEE international conference on program comprehension, 2006. ICPC 2006. IEEE, pp 35\u201345",
+      "DOI": "10.1109/ICPC.2006.16"
+     },
+     {
+      "issue": "11",
+      "key": "9688_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "725",
+      "DOI": "10.1109/TSE.2007.70731",
+      "volume": "33",
+      "author": "B Fluri",
+      "year": "2007",
+      "unstructured": "Fluri B, Wuersch M, PInzger M, Gall H (2007) Change distilling: tree differencing for fine-grained source code change extraction. IEEE Trans Softw Eng 33 (11):725\u2013743",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "369",
+      "DOI": "10.1016/j.infsof.2014.05.017",
+      "volume": "57",
+      "author": "Y Fu",
+      "year": "2015",
+      "unstructured": "Fu Y, Yan M, Zhang X, Xu L, Yang D, Kymer JD (2015) Automated classification of software change messages by semi-supervised latent dirichlet allocation. Inf Softw Technol 57:369\u2013377",
+      "journal-title": "Inf Softw Technol"
+     },
+     {
+      "issue": "1",
+      "key": "9688_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "10",
+      "DOI": "10.1145/1656274.1656278",
+      "volume": "11",
+      "author": "M Hall",
+      "year": "2009",
+      "unstructured": "Hall M, Frank E, Holmes G, Pfahringer B, Reutemann P, Witten IH (2009) The weka data mining software: an update. ACM SIGKDD Explorations Newsletter 11(1):10\u201318",
+      "journal-title": "ACM SIGKDD Explorations Newsletter"
+     },
+     {
+      "key": "9688_CR17",
+      "volume-title": "Data mining: concepts and techniques",
+      "author": "J Han",
+      "year": "2011",
+      "unstructured": "Han J, Pei J, Kamber M (2011) Data mining: concepts and techniques. Elsevier, Amsterdam"
+     },
+     {
+      "key": "9688_CR18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hassan AE (2008) Automated classification of change messages in open source projects. In: Proceedings of the 2008 ACM symposium on applied computing. ACM, pp 837\u2013841",
+      "DOI": "10.1145/1363686.1363876"
+     },
+     {
+      "key": "9688_CR19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hassan AE (2009) Predicting faults using the complexity of code changes. In: Proceedings of the 31st international conference on software engineering. IEEE Computer Society, pp 78\u201388",
+      "DOI": "10.1109/ICSE.2009.5070510"
+     },
+     {
+      "key": "9688_CR20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Herzig K, Just S, Zeller A (2013) It\u2019s not a bug, it\u2019s a feature: how misclassification impacts bug prediction. In: Proceedings of the 2013 international conference on software engineering. IEEE Press, pp 392\u2013401",
+      "DOI": "10.1109/ICSE.2013.6606585"
+     },
+     {
+      "key": "9688_CR21",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hindle A, German DM, Holt R (2008) What do large commits tell us?: a taxonomical study of large commits. In: Proceedings of the 2008 international working conference on mining software repositories. ACM, pp 99\u2013108",
+      "DOI": "10.1145/1370750.1370773"
+     },
+     {
+      "issue": "3",
+      "key": "9688_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "299",
+      "DOI": "10.1109/TKDE.2005.50",
+      "volume": "17",
+      "author": "J Huang",
+      "year": "2005",
+      "unstructured": "Huang J, Ling CX (2005) Using auc and accuracy in evaluating learning algorithms. IEEE Trans Knowl Data Eng 17(3):299\u2013310",
+      "journal-title": "IEEE Trans Knowl Data Eng"
+     },
+     {
+      "key": "9688_CR23",
+      "unstructured": "Huang Q, Shihab E, Xia X, Lo D, Li S (2017) Identifying self-admitted technical debt in open source projects using text mining. Empir Softw Eng, pp 1\u201334"
+     },
+     {
+      "key": "9688_CR24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Jiang T, Tan L, Kim S (2013) Personalized defect prediction. In: Proceedings of the 28th IEEE/ACM international conference on automated software engineering. IEEE Press, pp 279\u2013289",
+      "DOI": "10.1109/ASE.2013.6693087"
+     },
+     {
+      "key": "9688_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kabinna S, Shang W, Bezemer CP, Hassan AE (2016) Examining the stability of logging statements. In: 2016 IEEE 23rd international conference on software analysis, evolution, and reengineering (SANER), vol 1, pp 326\u2013337",
+      "DOI": "10.1109/SANER.2016.29"
+     },
+     {
+      "issue": "6",
+      "key": "9688_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "757",
+      "DOI": "10.1109/TSE.2012.70",
+      "volume": "39",
+      "author": "Y Kamei",
+      "year": "2013",
+      "unstructured": "Kamei Y, Shihab E, Adams B, Hassan AE, Mockus A, Sinha A, Ubayashi N (2013) A large-scale empirical study of just-in-time quality assurance. IEEE Trans Softw Eng 39(6):757\u2013773",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "issue": "2",
+      "key": "9688_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "181",
+      "DOI": "10.1109/TSE.2007.70773",
+      "volume": "34",
+      "author": "S Kim",
+      "year": "2008",
+      "unstructured": "Kim S, Whitehead Jr EJ, Zhang Y (2008) Classifying software changes: clean or buggy? IEEE Trans Softw Eng 34(2):181\u2013196",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "issue": "1\u20132",
+      "key": "9688_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "5",
+      "DOI": "10.1007/s10994-013-5432-x",
+      "volume": "97",
+      "author": "TA Lampert",
+      "year": "2014",
+      "unstructured": "Lampert TA, Gan\u00e7arski P (2014) The bane of skew. Mach Learn 97(1\u20132):5\u201332",
+      "journal-title": "Mach Learn"
+     },
+     {
+      "issue": "4",
+      "key": "9688_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "485",
+      "DOI": "10.1109/TSE.2008.35",
+      "volume": "34",
+      "author": "S Lessmann",
+      "year": "2008",
+      "unstructured": "Lessmann S, Baesens B, Mues C, Pietsch S (2008) Benchmarking classification models for software defect prediction: a proposed framework and novel findings. IEEE Trans Softw Eng 34(4):485\u2013496",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR30",
+      "unstructured": "Li H, Shang W, Zou Y, Hassan AE (2016) Towards just-in-time suggestions for log changes. Empir Softw Eng, pp 1\u201335"
+     },
+     {
+      "issue": "4",
+      "key": "9688_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "1831",
+      "DOI": "10.1007/s10664-016-9467-z",
+      "volume": "22",
+      "author": "H Li",
+      "year": "2017",
+      "unstructured": "Li H, Shang W, Zou Y, Hassan AE (2017) Towards just-in-time suggestions for log changes. Empir Softw Eng 22(4):1831\u20131865",
+      "journal-title": "Empir Softw Eng"
+     },
+     {
+      "key": "9688_CR32",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Li H, Chen THP, Shang W, Hassan AE (2018) Studying software logging using topic models. Empir Softw Eng, pp 1\u201340",
+      "DOI": "10.1007/s10664-018-9595-8"
+     },
+     {
+      "key": "9688_CR33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Long JD, Feng D, Cliff N (2003) Ordinal analysis of behavioral data. Handbook of psychology",
+      "DOI": "10.1002/0471264385.wei0225"
+     },
+     {
+      "key": "9688_CR34",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Macho C, McIntosh S, Pinzger M (2016) Predicting build co-changes with source code change and commit categories. In: 2016 IEEE 23rd international conference on software analysis, evolution, and reengineering (SANER), vol 1. IEEE, pp 541\u2013551",
+      "DOI": "10.1109/SANER.2016.22"
+     },
+     {
+      "issue": "3",
+      "key": "9688_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "430",
+      "DOI": "10.1109/TSE.2008.71",
+      "volume": "35",
+      "author": "MV M\u00e4ntyl\u00e4",
+      "year": "2009",
+      "unstructured": "M\u00e4ntyl\u00e4 MV, Lassenius C (2009) What types of defects are really discovered in code reviews? IEEE Trans Softw Eng 35(3):430\u2013448",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR36",
+      "unstructured": "McCallum A, Nigam K, et al. (1998) A comparison of event models for naive bayes text classification. In: AAAI-98 workshop on learning for text categorization, Madison, WI, vol 752, pp 41\u201348"
+     },
+     {
+      "key": "9688_CR37",
+      "doi-asserted-by": "crossref",
+      "unstructured": "McIntosh S, Adams B, Nagappan M, Hassan AE (2014) Mining co-change information to understand when build changes are necessary. In: 2014 IEEE international conference on software maintenance and evolution (ICSME). IEEE, pp 241\u2013250",
+      "DOI": "10.1109/ICSME.2014.46"
+     },
+     {
+      "key": "9688_CR38",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Mockus A, Votta LG (2000) Identifying reasons for software changes using historic databases. In: icsm, pp 120\u2013130",
+      "DOI": "10.1109/ICSM.2000.883028"
+     },
+     {
+      "issue": "2",
+      "key": "9688_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "169",
+      "DOI": "10.1002/bltj.2229",
+      "volume": "5",
+      "author": "A Mockus",
+      "year": "2000",
+      "unstructured": "Mockus A, Weiss DM (2000) Predicting risk of software changes. Bell Labs Tech J 5(2):169\u2013180",
+      "journal-title": "Bell Labs Tech J"
+     },
+     {
+      "key": "9688_CR40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Nam J, Kim S (2015) Clami: defect prediction on unlabeled datasets (t). In: 2015 30th IEEE/ACM international conference on automated software engineering (ASE). IEEE, pp 452\u2013463",
+      "DOI": "10.1109/ASE.2015.56"
+     },
+     {
+      "key": "9688_CR41",
+      "unstructured": "Romano J, Kromrey JD, Coraggio J, Skowronek J, Devine L (2006) Exploring methods for evaluating group differences on the nsse and other surveys: Are the t-test and cohen\u2019s d indices the most appropriate choices. In: Annual meeting of the southern association for institutional research, Citeseer"
+     },
+     {
+      "key": "9688_CR42",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rosen C, Grawi B, Shihab E (2015) Commit guru: analytics and risk prediction of software commits. In: Proceedings of the 2015 10th joint meeting on foundations of software engineering. ACM, pp 966\u2013969",
+      "DOI": "10.1145/2786805.2803183"
+     },
+     {
+      "key": "9688_CR43",
+      "unstructured": "Scott AJ, Knott M (1974) A cluster analysis method for grouping means in the analysis of variance. Biometrics, pp 507\u2013512"
+     },
+     {
+      "key": "9688_CR44",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Shimagaki J, Kamei Y, McIntosh S, Pursehouse D, Ubayashi N (2016) Why are commits being reverted?: a comparative study of industrial and open source projects. In: 2016 IEEE international conference on software maintenance and evolution (ICSME). IEEE, pp 301\u2013311",
+      "DOI": "10.1109/ICSME.2016.83"
+     },
+     {
+      "key": "9688_CR45",
+      "doi-asserted-by": "crossref",
+      "unstructured": "\u015aliwerski J, Zimmermann T, Zeller A (2005) When do changes induce fixes?. In: ACM Sigsoft software engineering notes, vol 30. ACM, pp 1\u20135",
+      "DOI": "10.1145/1083142.1083147"
+     },
+     {
+      "issue": "2",
+      "key": "9688_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "89",
+      "DOI": "10.1109/MS.2015.30",
+      "volume": "32",
+      "author": "R Souza",
+      "year": "2015",
+      "unstructured": "Souza R, Chavez C, Bittencourt RA (2015) Rapid releases and patch backouts: a software analytics approach. IEEE Softw 32(2):89\u201396",
+      "journal-title": "IEEE Softw"
+     },
+     {
+      "key": "9688_CR47",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tantithamthavorn C, McIntosh S, Hassan AE, Ihara A, Matsumoto K (2015) The impact of mislabelling on the performance and interpretation of defect prediction models. In: 2015 IEEE/ACM 37th IEEE international conference on software engineering (ICSE), vol 1, pp 812\u2013823",
+      "DOI": "10.1109/ICSE.2015.93"
+     },
+     {
+      "issue": "1",
+      "key": "9688_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1109/TSE.2016.2584050",
+      "volume": "43",
+      "author": "C Tantithamthavorn",
+      "year": "2017",
+      "unstructured": "Tantithamthavorn C, McIntosh S, Hassan AE, Matsumoto K (2017) An empirical comparison of model validation techniques for defect prediction models. IEEE Trans Softw Eng 43(1):1\u201318",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR49",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tao Y, Han D, Kim S (2014) Writing acceptable patches: an empirical study of open source project patches. In: 2014 IEEE international conference on software maintenance and evolution (ICSME). IEEE, pp 271\u2013280",
+      "DOI": "10.1109/ICSME.2014.49"
+     },
+     {
+      "key": "9688_CR50",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tian Y, Nagappan M, Lo D, Hassan AE (2015) What are the characteristics of high-rated apps? a case study on free android applications. In: 2015 IEEE international conference on software maintenance and evolution (ICSME). IEEE, pp 301\u2013310",
+      "DOI": "10.1109/ICSM.2015.7332476"
+     },
+     {
+      "key": "9688_CR51",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Valdivia Garcia H, Shihab E (2014) Characterizing and predicting blocking bugs in open source projects. In: Proceedings of the 11th working conference on mining software repositories. ACM, pp 72\u201381",
+      "DOI": "10.1145/2597073.2597099"
+     },
+     {
+      "key": "9688_CR52",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Wilcoxon F (1992) Individual comparisons by ranking methods. Breakthroughs in statistics, pp 196\u2013202",
+      "DOI": "10.1007/978-1-4612-4380-9_16"
+     },
+     {
+      "issue": "1",
+      "key": "9688_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "41",
+      "DOI": "10.1023/A:1007519102914",
+      "volume": "35",
+      "author": "DH Wolpert",
+      "year": "1999",
+      "unstructured": "Wolpert DH, Macready WG (1999) An efficient method to estimate bagging\u2019s generalization error. Mach Learn 35(1):41\u201355",
+      "journal-title": "Mach Learn"
+     },
+     {
+      "key": "9688_CR54",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Xia X, Lo D, Qiu W, Wang X, Zhou B (2014) Automated configuration bug report prediction using text mining. In: 2014 IEEE 38th annual computer software and applications conference (COMPSAC). IEEE, pp 107\u2013116",
+      "DOI": "10.1109/COMPSAC.2014.17"
+     },
+     {
+      "key": "9688_CR55",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Xia X, Lo D, McIntosh S, Shihab E, Hassan AE (2015a) Cross-project build co-change prediction. In: 2015 IEEE 22nd international conference on software analysis, evolution and reengineering (SANER). IEEE, pp 311\u2013320",
+      "DOI": "10.1109/SANER.2015.7081841"
+     },
+     {
+      "key": "9688_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "93",
+      "DOI": "10.1016/j.infsof.2014.12.006",
+      "volume": "61",
+      "author": "X Xia",
+      "year": "2015",
+      "unstructured": "Xia X, Lo D, Shihab E, Wang X, Yang X (2015b) Elblocker: predicting blocking bugs with ensemble imbalance learning. Inf Softw Technol 61:93\u2013106",
+      "journal-title": "Inf Softw Technol"
+     },
+     {
+      "issue": "10",
+      "key": "9688_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "977",
+      "DOI": "10.1109/TSE.2016.2543218",
+      "volume": "42",
+      "author": "X Xia",
+      "year": "2016",
+      "unstructured": "Xia X, Lo D, Pan SJ, Nagappan N, Wang X (2016a) Hydra: massively compositional model for cross-project defect prediction. IEEE Trans Softw Eng 42 (10):977\u2013998",
+      "journal-title": "IEEE Trans Softw Eng"
+     },
+     {
+      "key": "9688_CR58",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Xia X, Shihab E, Kamei Y, Lo D, Wang X (2016b) Predicting crashing releases of mobile applications. In: Proceedings of the 10th ACM/IEEE international symposium on empirical software engineering and measurement. ACM, p 29",
+      "DOI": "10.1145/2961111.2962606"
+     },
+     {
+      "key": "9688_CR59",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Xia X, Bao L, Lo D, Kochhar PS, Hassan AE, Xing Z (2017) What do developers search for on the web? Empir Softw Eng, pp 1\u201337",
+      "DOI": "10.1007/s10664-017-9514-4"
+     },
+     {
+      "key": "9688_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "296",
+      "DOI": "10.1016/j.jss.2015.12.019",
+      "volume": "113",
+      "author": "M Yan",
+      "year": "2016",
+      "unstructured": "Yan M, Fu Y, Zhang X, Yang D, Xu L, Kymer JD (2016) Automatically classifying software changes via discriminative topic model: supporting multi-category and cross-project. J Syst Softw 113:296\u2013308",
+      "journal-title": "J Syst Softw"
+     },
+     {
+      "key": "9688_CR61",
+      "unstructured": "Yan M, Fang Y, Lo D, Xia X, Zhang X (2017) File-level defect prediction: unsupervised vs. supervised models. In: 2017 ACM/IEEE international symposium on empirical software engineering and measurement (ESEM), IEEE, pp 344\u2013353"
+     },
+     {
+      "key": "9688_CR62",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yan M, Xia X, Shihab E, Lo D, Yin J, Yang X (2018) Automating change-level self-admitted technical debt determination. IEEE Trans Softw Eng",
+      "DOI": "10.1109/TSE.2018.2831232"
+     },
+     {
+      "key": "9688_CR63",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yang Y, Zhou Y, Liu J, Zhao Y, Lu H, Xu L, Xu B, Leung H (2016) Effort-aware just-in-time defect prediction: simple unsupervised models could be better than supervised models. In: Proceedings of the 2016 24th ACM SIGSOFT international symposium on foundations of software engineering. ACM, pp 157\u2013168",
+      "DOI": "10.1145/2950290.2950353"
+     },
+     {
+      "key": "9688_CR64",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yoon Y, Myers BA (2012) An exploratory study of backtracking strategies used by developers. In: Proceedings of the 5th international workshop on co-operative and human aspects of software engineering. IEEE Press, pp 138\u2013144",
+      "DOI": "10.1109/CHASE.2012.6223012"
+     }
+    ],
+    "container-title": [
+     "Empirical Software Engineering"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-019-09688-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/article/10.1007/s10664-019-09688-8/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-019-09688-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       9,
+       12
+      ]
+     ],
+     "date-time": "2022-09-12T22:39:09Z",
+     "timestamp": 1663022349000
+    },
+    "score": 31.538174,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/s10664-019-09688-8"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       2
+      ]
+     ]
+    },
+    "references-count": 64,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        8
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9688"
+    ],
+    "URL": "https://doi.org/10.1007/s10664-019-09688-8",
+    "ISSN": [
+     "1382-3256",
+     "1573-7616"
+    ],
+    "issn-type": [
+     {
+      "value": "1382-3256",
+      "type": "print"
+     },
+     {
+      "value": "1573-7616",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2 March 2019",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       5
+      ]
+     ],
+     "date-time": "2026-11-05T02:02:23Z",
+     "timestamp": 1793844143123,
+     "version": "4.6.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 16,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         9,
+         27
+        ]
+       ],
+       "date-time": "2021-09-27T00:00:00Z",
+       "timestamp": 1632700800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       27
+      ]
+     ]
+    },
+    "DOI": "10.1145/3474624.3474629",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2021-10-05T19:47:46Z",
+     "timestamp": 1633463266000
+    },
+    "page": "11-15",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+     "Inside Commits: An Empirical Study on Commits in Open-Source Software"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "M\u00edvian",
+      "family": "Ferreira",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Universidade Federal de Minas Gerais, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Diego",
+      "family": "Gol\u00e7alves",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Federal Center for Technological Education of Minas Gerais, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kecia",
+      "family": "Ferreira",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "CEFET-MG, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mariza",
+      "family": "Bigonha",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "UFMG, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       5
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPC.2008.24"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025119"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "volume-title": "22nd International Conference on Software Analysis, Evolution, and Reengineering (SANER). 341\u2013350",
+      "author": "Dias M."
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-013-9245-0"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPC.2017.35"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2601248.2601283"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2512207"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2011.91"
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "volume-title": "23rd IEEE/ACM International Conference on Automated Software Engineering (ASE). 63\u201371",
+      "author": "Hattori P."
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "volume-title": "10th Working Conference on Mining Software Repositories (MSR). 121\u2013130",
+      "author": "Herzig K."
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "volume-title": "International Working Conference on Mining Software Repositories. 99\u2013108",
+      "author": "Hindle Abram",
+      "year": "2008"
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-012-9233-9"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3238147.3238169"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "Predicting Build Co-changes with Source Code Change and Commit Categories. In 23rd International Conference on Software Analysis, Evolution, and Reengineering (SANER), Vol.\u00a01. 541\u2013551",
+      "author": "Macho C."
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "volume-title": "Computer Science and Convergence",
+      "author": "Marzban Maryam"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2993717.2993729"
+     }
+    ],
+    "event": {
+     "name": "SBES '21: Brazilian Symposium on Software Engineering",
+     "location": "Joinville Brazil",
+     "acronym": "SBES '21"
+    },
+    "container-title": [
+     "Brazilian Symposium on Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3474624.3474629",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3474624.3474629",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       17
+      ]
+     ],
+     "date-time": "2025-06-17T20:18:50Z",
+     "timestamp": 1750191530000
+    },
+    "score": 28.006111,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3474624.3474629"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       27
+      ]
+     ]
+    },
+    "references-count": 16,
+    "alternative-id": [
+     "10.1145/3474624.3474629",
+     "10.1145/3474624"
+    ],
+    "URL": "https://doi.org/10.1145/3474624.3474629",
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       27
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       2
+      ]
+     ],
+     "date-time": "2025-08-02T16:18:11Z",
+     "timestamp": 1754151491190,
+     "version": "3.41.2"
+    },
+    "reference-count": 21,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         7,
+         1
+        ]
+       ],
+       "date-time": "2025-07-01T00:00:00Z",
+       "timestamp": 1751328000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         7,
+         1
+        ]
+       ],
+       "date-time": "2025-07-01T00:00:00Z",
+       "timestamp": 1751328000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1109/icics65354.2025.11072959",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       18
+      ]
+     ],
+     "date-time": "2025-07-18T17:42:20Z",
+     "timestamp": 1752860540000
+    },
+    "page": "1-6",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "What and Why Commits are Reverted Through API Migrations: A Comparative Study of Open-Source Software Projects"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Omar",
+      "family": "Meqdadi",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "University of Wisconsin,Department of Computer Science,Green Bay,Wisconsin,USA"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Hatim",
+      "family": "Migdadi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hashemite University,Department of Mathematics,Zarqa,Jordan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nazim",
+      "family": "Choudhury",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Wisconsin,Department of Computer Science,Green Bay,Wisconsin,USA"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/A:1025368318006"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2013.61"
+     },
+     {
+      "key": "ref3",
+      "first-page": "492",
+      "article-title": "The dimensions of maintenance",
+      "volume-title": "in Proceedings of the 2nd international conference on Software engineering",
+      "author": "Swanson",
+      "year": "1976"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2019.01.008"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CHASE.2012.6223012"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2016.83"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-021-10051-z"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09688-8"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2021.3087419"
+     },
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/UEMCON59035.2023.10316025"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.11591/ijece.v10i3.pp2719-2733"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3368691.3368693"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1932682.1869486"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPC.2008.24"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2017.44"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2010.5609719"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1370750.1370773"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-28872-2_21"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MS.2015.30"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2000799.2000805"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10270-011-0197-9"
+     }
+    ],
+    "event": {
+     "name": "2025 16th International Conference on Information and Communication Systems (ICICS)",
+     "location": "Irbid, Jordan",
+     "start": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        1
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        3
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2025 16th International Conference on Information and Communication Systems (ICICS)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11072952/11072953/11072959.pdf?arnumber=11072959",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       19
+      ]
+     ],
+     "date-time": "2025-07-19T04:53:48Z",
+     "timestamp": 1752900828000
+    },
+    "score": 27.62952,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11072959/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       1
+      ]
+     ]
+    },
+    "references-count": 21,
+    "URL": "https://doi.org/10.1109/icics65354.2025.11072959",
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       1
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=empirical%20study%20reverted%20commits&rows=3"
+}

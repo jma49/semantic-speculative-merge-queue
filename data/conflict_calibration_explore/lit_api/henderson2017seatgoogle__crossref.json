@@ -1,0 +1,679 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 6423844,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       30
+      ]
+     ],
+     "date-time": "2022-03-30T17:35:26Z",
+     "timestamp": 1648661726601
+    },
+    "reference-count": 3,
+    "publisher": "Korea Information Processing Society",
+    "issue": "1",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "KIPS Transactions on Software and Data Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       1,
+       31
+      ]
+     ]
+    },
+    "DOI": "10.3745/ktsde.2015.4.1.57",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       3,
+       12
+      ]
+     ],
+     "date-time": "2015-03-12T22:07:11Z",
+     "timestamp": 1426198031000
+    },
+    "page": "57-64",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Context Awareness Model using the Improved Google Activity Recognition"
+    ],
+    "prefix": "10.3745",
+    "volume": "4",
+    "author": [
+     {
+      "given": "Seungeun",
+      "family": "Baek",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sangwon",
+      "family": "Park",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "2055",
+    "reference": [
+     {
+      "key": "JBCRJM_2015_v4n1_57_009",
+      "first-page": "129",
+      "volume": "11",
+      "year": "2010",
+      "journal-title": "Journal of Internet Computing and Services"
+     },
+     {
+      "key": "JBCRJM_2015_v4n1_57_010",
+      "first-page": "139",
+      "volume": "18",
+      "year": "2008",
+      "journal-title": "Telecommunication Review"
+     },
+     {
+      "key": "JBCRJM_2015_v4n1_57_011",
+      "first-page": "74",
+      "volume": "12",
+      "year": "2010",
+      "journal-title": "ACM SIGKDO Explorations Newsletter"
+     }
+    ],
+    "container-title": [
+     "KIPS Transactions on Software and Data Engineering"
+    ],
+    "original-title": [
+     "\uac1c\uc120\ub41c Google Activity Recognition\uc744 \uc774\uc6a9\ud55c \uc0c1\ud669\uc778\uc9c0 \ubaa8\ub378"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://ocean.kisti.re.kr/downfile/crosscheck/kips/JAKO201506960268116.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2016,
+       12,
+       14
+      ]
+     ],
+     "date-time": "2016-12-14T20:58:01Z",
+     "timestamp": 1481749081000
+    },
+    "score": 22.523983,
+    "resource": {
+     "primary": {
+      "URL": "http://koreascience.or.kr/journal/view.jsp?kj=JBCRJM&py=2015&vnc=v4n1&sp=57"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       1,
+       31
+      ]
+     ]
+    },
+    "references-count": 3,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        1,
+        31
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.3745/ktsde.2015.4.1.57",
+    "ISSN": [
+     "2287-5905"
+    ],
+    "issn-type": [
+     {
+      "value": "2287-5905",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       1,
+       31
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2026-10-08T11:58:48Z",
+     "timestamp": 1791460728354,
+     "version": "4.3.4"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 18,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         5,
+         27
+        ]
+       ],
+       "date-time": "2018-05-27T00:00:00Z",
+       "timestamp": 1527379200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       27
+      ]
+     ]
+    },
+    "DOI": "10.1145/3183519.3183521",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       6,
+       12
+      ]
+     ],
+     "date-time": "2018-06-12T18:12:32Z",
+     "timestamp": 1528827152000
+    },
+    "page": "163-171",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 83,
+    "title": [
+     "State of mutation testing at google"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Goran",
+      "family": "Petrovi\u0107",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Google Inc."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marko",
+      "family": "Ivankovi\u0107",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google Inc."
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       27
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2006.83"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "unstructured": "Go Authors. 2016. Go Slice Types. https://golang.org/ref/spec#Slice-types. (2016).  Go Authors. 2016. Go Slice Types. https://golang.org/ref/spec#Slice-types. (2016)."
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/C-M.1978.218136"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/C-M.1978.218136"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "unstructured": "Google Inc. 2006. gRPC: A high performance open-source universal RPC framework. https://grpc.io. (2006).  Google Inc. 2006. gRPC: A high performance open-source universal RPC framework. https://grpc.io. (2006)."
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "unstructured": "Google Inc. 2006. Guice: a lightweight dependency injection framework for Java 6 and above. https://github.com/google/guice. (2006).  Google Inc. 2006. Guice: a lightweight dependency injection framework for Java 6 and above. https://github.com/google/guice. (2006)."
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "unstructured": "Google Inc. 2008. gflags: C++ library for commandline flags processing. https://github.com/gflags/gflags. (2008).  Google Inc. 2008. gflags: C++ library for commandline flags processing. https://github.com/gflags/gflags. (2008)."
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "unstructured": "Google Inc. 2009. The Closure Compiler: a tool for making JavaScript download and run faster. https://developers.google.com/closure/compiler/. (2009).  Google Inc. 2009. The Closure Compiler: a tool for making JavaScript download and run faster. https://developers.google.com/closure/compiler/. (2009)."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "unstructured": "Google Inc. 2015. Bazel build system. https://bazel.io/. (2015).  Google Inc. 2015. Bazel build system. https://bazel.io/. (2015)."
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2486788.2486877"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2635868.2635929"
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "unstructured": "Steven S Muchnick. 1997. Advanced compiler design implementation. Morgan Kaufmann.   Steven S Muchnick. 1997. Advanced compiler design implementation. Morgan Kaufmann."
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/227607.227610"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/257572.257597"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "unstructured": "A Jefferson Offutt and Jeffrey M Voas. 1996. Subsumption of condition coverage techniques by mutation testing. (1996).  A Jefferson Offutt and Jeffrey M Voas. 1996. Subsumption of condition coverage techniques by mutation testing. (1996)."
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2854146"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s12130-999-1026-0"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2818754.2818828"
+     }
+    ],
+    "event": {
+     "name": "ICSE '18: 40th International Conference on Software Engineering",
+     "location": "Gothenburg Sweden",
+     "acronym": "ICSE '18",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "IEEE-CS Computer Society"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 40th International Conference on Software Engineering: Software Engineering in Practice"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3183519.3183521",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3183519.3183521",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T01:08:11Z",
+     "timestamp": 1750208891000
+    },
+    "score": 22.359138,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3183519.3183521"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       27
+      ]
+     ]
+    },
+    "references-count": 18,
+    "alternative-id": [
+     "10.1145/3183519.3183521",
+     "10.1145/3183519"
+    ],
+    "URL": "https://doi.org/10.1145/3183519.3183521",
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       27
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2018-05-27",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       29
+      ]
+     ],
+     "date-time": "2025-10-29T13:02:35Z",
+     "timestamp": 1761742955476,
+     "version": "3.41.0"
+    },
+    "reference-count": 4,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2007,
+         3,
+         1
+        ]
+       ],
+       "date-time": "2007-03-01T00:00:00Z",
+       "timestamp": 1172707200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "SIGSOFT Softw. Eng. Notes"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2007,
+       3
+      ]
+     ]
+    },
+    "abstract": "<jats:p>Trends are a valuable tool to shape one's research, decide on acquisitions, inform about technologies or standards used in the development process. Google Trends is a new service by Google for researching the amount of searches and news articles collected by their search engines, which can be used to discover trends in software engineering. In May 2006 Google Trends was opened to the public to support researching trends based on searches to Google Search and news articles collected in Google News. This short paper shows how information from Google Trend can be used to analyze media attention, search interests, and cause-effect relations of one topic or between multiple topics such as technologies, tools, or methodologies.</jats:p>",
+    "DOI": "10.1145/1234741.1234765",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2007,
+       4,
+       5
+      ]
+     ],
+     "date-time": "2007-04-05T19:52:18Z",
+     "timestamp": 1175802738000
+    },
+    "page": "1-2",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 24,
+    "title": [
+     "Discovering trends in software engineering with google trend"
+    ],
+    "prefix": "10.1145",
+    "volume": "32",
+    "author": [
+     {
+      "given": "J\u00f6rg",
+      "family": "Rech",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Fraunhofer Institute for Experimental Software Engineering, Kaiserslautern, Germany"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2007,
+       3
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_2_1_1_1",
+      "unstructured": "Google Trend: http://www.google.com/trends  Google Trend: http://www.google.com/trends"
+     },
+     {
+      "key": "e_1_2_1_2_1",
+      "unstructured": "A discussion group about Google Trends http://groups.google.com/group/Google-Labs-Trends  A discussion group about Google Trends http://groups.google.com/group/Google-Labs-Trends"
+     },
+     {
+      "key": "e_1_2_1_3_1",
+      "unstructured": "Gardner Hype Cycle http://en.wikipedia.org/wiki/Gartner's_Hype_Cycle  Gardner Hype Cycle http://en.wikipedia.org/wiki/Gartner's_Hype_Cycle"
+     },
+     {
+      "key": "e_1_2_1_4_1",
+      "unstructured": "Understanding Hype Cycles http://www.gartner.com/pages/story.php.id.8795.s.8.jsp  Understanding Hype Cycles http://www.gartner.com/pages/story.php.id.8795.s.8.jsp"
+     }
+    ],
+    "container-title": [
+     "ACM SIGSOFT Software Engineering Notes"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/1234741.1234765",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1234741.1234765",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T15:06:39Z",
+     "timestamp": 1750259199000
+    },
+    "score": 22.354916,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1234741.1234765"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2007,
+       3
+      ]
+     ]
+    },
+    "references-count": 4,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        3
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1145/1234741.1234765"
+    ],
+    "URL": "https://doi.org/10.1145/1234741.1234765",
+    "ISSN": [
+     "0163-5948"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0163-5948"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2007,
+       3
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2007-03-01",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Software%20engineering%20at%20Google&rows=3"
+}

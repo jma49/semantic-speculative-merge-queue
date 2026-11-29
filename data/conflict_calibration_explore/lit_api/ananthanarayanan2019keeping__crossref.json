@@ -1,0 +1,750 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 1639999,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2026-11-04T18:47:23Z",
+     "timestamp": 1793818043811,
+     "version": "4.6.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 47,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         3,
+         25
+        ]
+       ],
+       "date-time": "2019-03-25T00:00:00Z",
+       "timestamp": 1553472000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       25
+      ]
+     ]
+    },
+    "DOI": "10.1145/3302424.3303970",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       22
+      ]
+     ],
+     "date-time": "2019-03-22T13:10:03Z",
+     "timestamp": 1553260203000
+    },
+    "page": "1-15",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+     "Keeping Master Green at Scale"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Sundaram",
+      "family": "Ananthanarayanan",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Masoud Saeida",
+      "family": "Ardekani",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Denis",
+      "family": "Haenikel",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Balaji",
+      "family": "Varadarajan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Simon",
+      "family": "Soriano",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dhaval",
+      "family": "Patel",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ali-Reza",
+      "family": "Adl-Tabatabai",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Uber Technologies"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       25
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "unstructured": "2018. Bazel. https://bazel.build/.  2018. Bazel. https://bazel.build/."
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "unstructured": "2018. Bors. https://github.com/graydon/bors.  2018. Bors. https://github.com/graydon/bors."
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "unstructured": "2018. Buck. https://buckbuild.com/.  2018. Buck. https://buckbuild.com/."
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "unstructured": "2018. Commit Queue. https://dev.chromium.org/developers/tree-sheriffs/sheriff-details-chromium-os/commit-queue-overview.  2018. Commit Queue. https://dev.chromium.org/developers/tree-sheriffs/sheriff-details-chromium-os/commit-queue-overview."
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "unstructured": "2018. Cycle.js. https://cycle.js.org/.  2018. Cycle.js. https://cycle.js.org/."
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "unstructured": "2018. Dropwizard. https://www.dropwizard.io.  2018. Dropwizard. https://www.dropwizard.io."
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "unstructured": "2018. Git-bisect. https://git-scm.com/docs/git-bisect.  2018. Git-bisect. https://git-scm.com/docs/git-bisect."
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "unstructured": "2018. NullAway. https://github.com/uber/NullAway.  2018. NullAway. https://github.com/uber/NullAway."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "unstructured": "2018. Rust-lang. https://www.rust-lang.org.  2018. Rust-lang. https://www.rust-lang.org."
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "unstructured": "2018. Scikit. http://scikit-learn.org/stable/.  2018. Scikit. http://scikit-learn.org/stable/."
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "unstructured": "2018. ThreadSanitizer. https://clang.llvm.org/docs/ThreadSanitizer.html.  2018. ThreadSanitizer. https://clang.llvm.org/docs/ThreadSanitizer.html."
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "unstructured": "2018. Zuul. https://zuul-ci.org/.  2018. Zuul. https://zuul-ci.org/."
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/223784.223787"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "Orca: Differential Bug Localization in Large-Scale Services. In Symposium on Operating Systems Design and Implementation (OSDI). 493--509",
+      "author": "Bhagwan Ranjita",
+      "year": "2018",
+      "unstructured": "Ranjita Bhagwan , Rahul Kumar , Chandra Sekhar Maddila , and Adithya Abraham Philip . 2018 . Orca: Differential Bug Localization in Large-Scale Services. In Symposium on Operating Systems Design and Implementation (OSDI). 493--509 . Ranjita Bhagwan, Rahul Kumar, Chandra Sekhar Maddila, and Adithya Abraham Philip. 2018. Orca: Differential Bug Localization in Large-Scale Services. In Symposium on Operating Systems Design and Implementation (OSDI). 493--509."
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240823"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3106237.3106297"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2009.5070506"
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "volume-title": "Symposium on Operating Systems Design and Implementation (OSDI). 251--264",
+      "author": "Corbett James C",
+      "year": "2012",
+      "unstructured": "James C Corbett , Jeffrey Dean , Michael Epstein , Andrew Fikes , Christopher Frost , J J Furman , Sanjay Ghemawat , Andrey Gubarev , Christopher Heiser , Peter Hochschild , Wilson Hsieh , Sebastian Kanthak , Eugene Kogan , Hongyi Li , Alexander Lloyd , Sergey Melnik , David Mwaura , David Nagle , Sean Quinlan , Rajesh Rao , Lindsay Rolig , Yasushi Saito , Michal Szymaniak , Christopher Taylor , Ruth Wang , and Dale Woodford . 2012 . Spanner: Google's Globally-Distributed Database . In Symposium on Operating Systems Design and Implementation (OSDI). 251--264 . James C Corbett, Jeffrey Dean, Michael Epstein, Andrew Fikes, Christopher Frost, J J Furman, Sanjay Ghemawat, Andrey Gubarev, Christopher Heiser, Peter Hochschild, Wilson Hsieh, Sebastian Kanthak, Eugene Kogan, Hongyi Li, Alexander Lloyd, Sergey Melnik, David Mwaura, David Nagle, Sean Quinlan, Rajesh Rao, Lindsay Rolig, Yasushi Saito, Michal Szymaniak, Christopher Taylor, Ruth Wang, and Dale Woodford. 2012. Spanner: Google's Globally-Distributed Database. In Symposium on Operating Systems Design and Implementation (OSDI). 251--264."
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/958160.958177"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "volume-title": "European Conference on Computer Supported Cooperative Work (ECSCW). 159--178",
+      "author": "Dewan Prasun",
+      "year": "2007",
+      "unstructured": "Prasun Dewan and Rajesh Hegde . 2007 . European Conference on Computer Supported Cooperative Work (ECSCW). 159--178 . Prasun Dewan and Rajesh Hegde. 2007. European Conference on Computer Supported Cooperative Work (ECSCW). 159--178."
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/945445.945468"
+     },
+     {
+      "key": "e_1_3_2_1_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2771783.2771784"
+     },
+     {
+      "key": "e_1_3_2_1_24_1",
+      "volume-title": "Improving Early Detection of Software Merge Conflicts. In International Conference on Software Engineering (ICSE). 342--352",
+      "author": "Guimar\u00e3es M\u00e1rio Lu\u00eds",
+      "year": "2012",
+      "unstructured": "M\u00e1rio Lu\u00eds Guimar\u00e3es and Ant\u00f3nio Rito Silva . 2012 . Improving Early Detection of Software Merge Conflicts. In International Conference on Software Engineering (ICSE). 342--352 . M\u00e1rio Lu\u00eds Guimar\u00e3es and Ant\u00f3nio Rito Silva. 2012. Improving Early Detection of Software Merge Conflicts. In International Conference on Software Engineering (ICSE). 342--352."
+     },
+     {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/A:1012487302797"
+     },
+     {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2594291.2594315"
+     },
+     {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3183519.3183550"
+     },
+     {
+      "key": "e_1_3_2_1_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2012.70"
+     },
+     {
+      "key": "e_1_3_2_1_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2007.70773"
+     },
+     {
+      "key": "e_1_3_2_1_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2006.23"
+     },
+     {
+      "key": "e_1_3_2_1_31_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1065010.1065014"
+     },
+     {
+      "key": "e_1_3_2_1_32_1",
+      "volume-title": "Predictive Test Selection. Computing Research Repository (CoRR) abs/1810.05286",
+      "author": "Machalica Mateusz",
+      "year": "2018",
+      "unstructured": "Mateusz Machalica , Alex Samylkin , Meredith Porth , and Satish Chandra . 2018. Predictive Test Selection. Computing Research Repository (CoRR) abs/1810.05286 ( 2018 ). arXiv:1810.05286 http://arxiv.org/abs/1810.05286 Mateusz Machalica, Alex Samylkin, Meredith Porth, and Satish Chandra. 2018. Predictive Test Selection. Computing Research Repository (CoRR) abs/1810.05286 (2018). arXiv:1810.05286 http://arxiv.org/abs/1810.05286"
+     },
+     {
+      "key": "e_1_3_2_1_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.16"
+     },
+     {
+      "key": "e_1_3_2_1_34_1",
+      "volume-title": "Symposium on Operating Systems Design and Implementation (OSDI). 479--494",
+      "author": "Mu Shuai",
+      "year": "2014",
+      "unstructured": "Shuai Mu , Yang Cui , Yang Zhang , Wyatt Lloyd , and Jinyang Li . 2014 . Extracting More Concurrency from Distributed Transactions . In Symposium on Operating Systems Design and Implementation (OSDI). 479--494 . Shuai Mu, Yang Cui, Yang Zhang, Wyatt Lloyd, and Jinyang Li. 2014. Extracting More Concurrency from Distributed Transactions. In Symposium on Operating Systems Design and Implementation (OSDI). 479--494."
+     },
+     {
+      "key": "e_1_3_2_1_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1133981.1134018"
+     },
+     {
+      "key": "e_1_3_2_1_36_1",
+      "volume-title": "Symposium on Operating Systems Design and Implementation (OSDI). 251--264",
+      "author": "Peng Daniel",
+      "year": "2010",
+      "unstructured": "Daniel Peng and Frank Dabek . 2010 . Large-scale incremental processing using distributed transactions and notifications . In Symposium on Operating Systems Design and Implementation (OSDI). 251--264 . Daniel Peng and Frank Dabek. 2010. Large-scale incremental processing using distributed transactions and notifications. In Symposium on Operating Systems Design and Implementation (OSDI). 251--264."
+     },
+     {
+      "key": "e_1_3_2_1_37_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/383876.383878"
+     },
+     {
+      "key": "e_1_3_2_1_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2854146"
+     },
+     {
+      "key": "e_1_3_2_1_39_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/248233.248262"
+     },
+     {
+      "key": "e_1_3_2_1_40_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/379605.379661"
+     },
+     {
+      "key": "e_1_3_2_1_41_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1321631.1321647"
+     },
+     {
+      "key": "e_1_3_2_1_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2815400.2815401"
+     },
+     {
+      "key": "e_1_3_2_1_43_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2213836.2213838"
+     },
+     {
+      "key": "e_1_3_2_1_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1294261.1294275"
+     },
+     {
+      "key": "e_1_3_2_1_45_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/QRS.2015.14"
+     },
+     {
+      "key": "e_1_3_2_1_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3180155.3180198"
+     },
+     {
+      "key": "e_1_3_2_1_47_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.13"
+     }
+    ],
+    "event": {
+     "name": "EuroSys '19: Fourteenth EuroSys Conference 2019",
+     "location": "Dresden Germany",
+     "acronym": "EuroSys '19",
+     "sponsor": [
+      "SIGOPS ACM Special Interest Group on Operating Systems"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the Fourteenth EuroSys Conference 2019"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3302424.3303970",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T01:01:49Z",
+     "timestamp": 1750208509000
+    },
+    "score": 26.890957,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3302424.3303970"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       25
+      ]
+     ]
+    },
+    "references-count": 47,
+    "alternative-id": [
+     "10.1145/3302424.3303970",
+     "10.1145/3302424"
+    ],
+    "URL": "https://doi.org/10.1145/3302424.3303970",
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       25
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2019-03-25",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       30
+      ]
+     ],
+     "date-time": "2022-03-30T23:52:17Z",
+     "timestamp": 1648684337580
+    },
+    "publisher-location": "London :",
+    "reference-count": 0,
+    "publisher": "Sampson Low, Son, & Marston, 14 Ludgate Hill,",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       1864
+      ]
+     ]
+    },
+    "DOI": "10.5962/bhl.title.36395",
+    "type": "monograph",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       11,
+       23
+      ]
+     ],
+     "date-time": "2011-11-23T04:46:12Z",
+     "timestamp": 1322023572000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Bee-keeping / by \"The Times\" bee-master."
+    ],
+    "prefix": "10.5962",
+    "author": [
+     {
+      "given": "John",
+      "family": "Cumming",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "3444",
+    "deposited": {
+     "date-parts": [
+      [
+       2011,
+       11,
+       23
+      ]
+     ],
+     "date-time": "2011-11-23T04:46:26Z",
+     "timestamp": 1322023586000
+    },
+    "score": 22.710888,
+    "resource": {
+     "primary": {
+      "URL": "http://www.biodiversitylibrary.org/bibliography/36395"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1864
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.5962/bhl.title.36395",
+    "published": {
+     "date-parts": [
+      [
+       1864
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       17
+      ]
+     ],
+     "date-time": "2024-01-17T00:01:44Z",
+     "timestamp": 1705449704748
+    },
+    "reference-count": 0,
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "issue": "169",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Sci. STKE"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2003,
+       2,
+       11
+      ]
+     ]
+    },
+    "abstract": "<jats:p>\n            Lee\n            <jats:italic>at al</jats:italic>\n            . have described a circadian pattern of mitogen-activated protein kinase (MAPK) phosphorylation in the suprachiasmatic nucleus (SCN) that depends on input from the eye. The SCN functions as the master pacemaker that drives physiological and behavioral circadian rhythms in mammals. Although SCN clocks are reset by environmental inputs such as light, all SCN rhythms are currently believed to be endogenously generated independent of input from outside the SCN. Lee\n            <jats:italic>et al.</jats:italic>\n            used an antibody specific for the phosphorylated form of the MAPKs extracellular signal-regulated kinase 1 and 2 (ERK) to immunostain sections of hamster SCN at different circadian times. They observed two rhythmic patterns of ERK phosphorylation for hamsters housed in constant dim light. During the subjective day, a shell-like pattern of phosphorylated ERK (pERK) appeared, whereas during subjective night, pERK was only apparent in a core-like pattern within the caudal SCN. Transplanted SCNs, which restored behavioral and physiological rhythmicity to SCN-lesioned hamsters but did not receive the normal neuronal inputs, showed the shell pattern of pERK rhythm but not the core pattern. Similarly, hamsters and mice whose eyes were removed showed behavioral and physiological circadian rhythms but not the core pERK rhythm. Tract-tracing experiments suggested that the pERK cells in the core region received input from cells in the retina. These data suggest that circadian cycling in at least one region of the SCN depends on input from the retina.\n          </jats:p>\n          <jats:p>\n            H. S. Lee, J. L. Nelms, M. Nguyen, R. Silver, M. N. Lehman, The eye is necessary for circadian rhythm in the suprachiasmatic nucleus.\n            <jats:italic>Nature Neurosci.</jats:italic>\n            <jats:bold>6</jats:bold>\n            , 111-112 (2003).\n            <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"url\" xlink:href=\"www.nature.com/neurosci\">[Online Journal]</jats:ext-link>\n          </jats:p>",
+    "DOI": "10.1126/stke.2003.169.tw60",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2003,
+       5,
+       10
+      ]
+     ],
+     "date-time": "2003-05-10T00:47:47Z",
+     "timestamp": 1052527667000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Keeping an Eye on the Master Clock"
+    ],
+    "prefix": "10.1126",
+    "volume": "2003",
+    "member": "221",
+    "container-title": [
+     "Science's STKE"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://syndication.highwire.org/content/doi/10.1126/stke.2003.169.tw60",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       16
+      ]
+     ],
+     "date-time": "2024-01-16T17:29:12Z",
+     "timestamp": 1705426152000
+    },
+    "score": 20.155231,
+    "resource": {
+     "primary": {
+      "URL": "https://www.science.org/doi/10.1126/stke.2003.169.tw60"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2003,
+       2,
+       11
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "169",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        2,
+        11
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1126/stke.2003.169.tw60"
+    ],
+    "URL": "https://doi.org/10.1126/stke.2003.169.tw60",
+    "ISSN": [
+     "1525-8882"
+    ],
+    "issn-type": [
+     {
+      "value": "1525-8882",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       2,
+       11
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Keeping%20master%20green%20at%20scale&rows=3"
+}

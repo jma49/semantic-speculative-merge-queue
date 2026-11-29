@@ -1,0 +1,1469 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 442095,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:33:13Z",
+     "timestamp": 1795671193269,
+     "version": "4.11.3"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 27,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2014,
+         5,
+         31
+        ]
+       ],
+       "date-time": "2014-05-31T00:00:00Z",
+       "timestamp": 1401494400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "DOI": "10.1145/2597073.2597074",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       20
+      ]
+     ],
+     "date-time": "2014-05-20T09:48:00Z",
+     "timestamp": 1400579280000
+    },
+    "page": "92-101",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 619,
+    "title": [
+     "The promises and perils of mining GitHub"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Eirini",
+      "family": "Kalliamvakou",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "University of Victoria, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Georgios",
+      "family": "Gousios",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Delft University of Technology, Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kelly",
+      "family": "Blincoe",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Victoria, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Leif",
+      "family": "Singer",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Victoria, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniel M.",
+      "family": "German",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Victoria, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniela",
+      "family": "Damian",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Victoria, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2009.5070530"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2486788.2486882"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1882291.1882308"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MS.2013.13"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1595696.1595716"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2145204.2145396"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "unstructured": "K. Finley. Github has surpassed sourceforge and google code in popularity. http://readwrite.com/ 2011/06/02/github-has-passed-sourceforge 2011.  K. Finley. Github has surpassed sourceforge and google code in popularity. http://readwrite.com/ 2011/06/02/github-has-passed-sourceforge 2011."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "first-page": "236",
+      "volume-title": "Proceedings of the 10th Conference on Mining Software Repositories, MSR \u201913",
+      "author": "Gousios G.",
+      "year": "2013",
+      "unstructured": "G. Gousios . The GHTorrent dataset and tool suite . In Proceedings of the 10th Conference on Mining Software Repositories, MSR \u201913 , pages 233\u2013 236 , 2013 . G. Gousios. The GHTorrent dataset and tool suite. In Proceedings of the 10th Conference on Mining Software Repositories, MSR \u201913, pages 233\u2013236, 2013."
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568260"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "first-page": "21",
+      "volume-title": "Proc. of the 9th Working Conf. on Mining Software Repositories",
+      "author": "Gousios G.",
+      "year": "2012",
+      "unstructured": "G. Gousios and D. Spinellis . GHTorrent: GitHub\u2019s data from a firehose. In MSR \u201912 : Proc. of the 9th Working Conf. on Mining Software Repositories , pages 12\u2013 21 , jun 2012 . G. Gousios and D. Spinellis. GHTorrent: GitHub\u2019s data from a firehose. In MSR \u201912: Proc. of the 9th Working Conf. on Mining Software Repositories, pages 12\u201321, jun 2012."
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597073.2597122"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "unstructured": "I. Grigorik. The github archive. http://www.githubarchive.org/ 2012.  I. Grigorik. The github archive. http://www.githubarchive.org/ 2012."
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1049/ic:20040467"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2441776.2441792"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2468356.2468382"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/WCRE.2010.37"
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2486788.2486804"
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2491411.2491418"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "first-page": "36",
+      "volume-title": "Proceedings of the First International Conference on Open Source Systems (OSS 2005",
+      "author": "Rainer A.",
+      "year": "2005",
+      "unstructured": "A. Rainer and S. Gale . Evaluating the quality and quantity of data on open source software projects . In Proceedings of the First International Conference on Open Source Systems (OSS 2005 ), pages 29\u2013 36 , 2005 . A. Rainer and S. Gale. Evaluating the quality and quantity of data on open source software projects. In Proceedings of the First International Conference on Open Source Systems (OSS 2005), pages 29\u201336, 2005."
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2491411.2491444"
+     },
+     {
+      "key": "e_1_3_2_1_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1368088.1368162"
+     },
+     {
+      "key": "e_1_3_2_1_24_1",
+      "unstructured": "Y. Takhteyev and A. Hilts. Investigating the geography of open source software through github. http://takhteyev.org/papers/ Takhteyev-Hilts-2010.pdf 2010.  Y. Takhteyev and A. Hilts. Investigating the geography of open source software through github. http://takhteyev.org/papers/ Takhteyev-Hilts-2010.pdf 2010."
+     },
+     {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CSMR.2013.41"
+     },
+     {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2141512.2141583"
+     },
+     {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2487085.2487131"
+     },
+     {
+      "key": "e_1_3_2_1_28_1",
+      "first-page": "147",
+      "volume-title": "Proc. of the First Int. Conf. on Open Source Systems (OSS 2005",
+      "author": "Weiss D.",
+      "year": "2005",
+      "unstructured": "D. Weiss . Quantitative analysis of open source projects on sourceforge . In Proc. of the First Int. Conf. on Open Source Systems (OSS 2005 ), pages 140\u2013 147 , 2005 . D. Weiss. Quantitative analysis of open source projects on sourceforge. In Proc. of the First Int. Conf. on Open Source Systems (OSS 2005), pages 140\u2013147, 2005."
+     }
+    ],
+    "event": {
+     "name": "ICSE '14: 36th International Conference on Software Engineering",
+     "location": "Hyderabad India",
+     "acronym": "ICSE '14",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "TCSE IEEE Computer Society's Tech. Council on Software Engin."
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 11th Working Conference on Mining Software Repositories"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/2597073.2597074",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/2597073.2597074",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T02:56:03Z",
+     "timestamp": 1750215363000
+    },
+    "score": 37.019882,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/2597073.2597074"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "references-count": 27,
+    "alternative-id": [
+     "10.1145/2597073.2597074",
+     "10.1145/2597073"
+    ],
+    "URL": "https://doi.org/10.1145/2597073.2597074",
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2014-05-31",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:29:10Z",
+     "timestamp": 1795670950510,
+     "version": "4.11.3"
+    },
+    "reference-count": 41,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "5",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         9,
+         5
+        ]
+       ],
+       "date-time": "2015-09-05T00:00:00Z",
+       "timestamp": 1441411200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Empir Software Eng"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10664-015-9393-5",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       4
+      ]
+     ],
+     "date-time": "2015-09-04T22:38:49Z",
+     "timestamp": 1441406329000
+    },
+    "page": "2035-2071",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 275,
+    "title": [
+     "An in-depth study of the promises and perils of mining GitHub"
+    ],
+    "prefix": "10.1007",
+    "volume": "21",
+    "author": [
+     {
+      "given": "Eirini",
+      "family": "Kalliamvakou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Georgios",
+      "family": "Gousios",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kelly",
+      "family": "Blincoe",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Leif",
+      "family": "Singer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniel M.",
+      "family": "German",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniela",
+      "family": "Damian",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       5
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "9393_CR1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Aranda J, Venolia G (2009) The secret life of bugs: Going past the errors and omissions in software repositories. In: Proceedings of the 31st international conference on software engineering, pp 298\u2013 308",
+      "DOI": "10.1109/ICSE.2009.5070530"
+     },
+     {
+      "key": "9393_CR2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bacchelli A, Bird C (2013) Expectations, outcomes, and challenges of modern code review. In: Proceedings international conference on soft engineering, ICSE \u201913, pp 712\u2013721",
+      "DOI": "10.1109/ICSE.2013.6606617"
+     },
+     {
+      "key": "9393_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bachmann A, Bird C, Rahman F, Devanbu P, Bernstein A (2010) The missing links: bugs and bug-fix commits. In: Proceedings of the 18th ACM SIGSOFT international symposium on Foundations of software engineering, pp 97\u2013106",
+      "DOI": "10.1145/1882291.1882308"
+     },
+     {
+      "key": "9393_CR4",
+      "unstructured": "Baysal O, Gousios G (2014) The MSR\u201914 Mining Challenge., http://2014.msrconf.org/challenge.php"
+     },
+     {
+      "issue": "1",
+      "key": "9393_CR5",
+      "doi-asserted-by": "crossref",
+      "first-page": "52",
+      "DOI": "10.1109/MS.2013.13",
+      "volume": "30",
+      "author": "A Begel",
+      "year": "2013",
+      "unstructured": "Begel A, Bosch J, Storey MA (2013) Social networking meets software development: perspectives from github, msdn, stack exchange, and topcoder. Software, IEEE 30(1):52\u201366",
+      "journal-title": "Software, IEEE"
+     },
+     {
+      "key": "9393_CR6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird C, Bachmann A, Aune E, Duffy J, Bernstein A, et al. (2009a) Fair and balanced?: bias in bug-fix datasets. In: Proceedings of the the symposium on the foundations of software engineering, pp 121\u2013130",
+      "DOI": "10.1145/1595696.1595716"
+     },
+     {
+      "key": "9393_CR7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird C, Rigby PC, Barr ET, Hamilton DJ, German DM, Devanbu P (2009b) The promises and perils of mining git. In: Mining software repositories, (MSR\u201909). IEEE, pp 1\u201310",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "9393_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bissyande TF, Lo D, Jiang L, Reveillere L, Klein J, Le Traon Y (2013) Got issues? who cares about it? a large scale investigation of issue trackers from github. In: 2013 IEEE 24th international symposium on software reliability engineering (ISSRE). IEEE, pp 188\u2013197",
+      "DOI": "10.1109/ISSRE.2013.6698918"
+     },
+     {
+      "key": "9393_CR9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Corbin J, Strauss A (2008) Basics of qualitative research: Techniques and procedures for developing grounded theory. Sage",
+      "DOI": "10.4135/9781452230153"
+     },
+     {
+      "key": "9393_CR10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Dabbish L, Stuart C, Tsay J, Herbsleb J (2012) Social coding in GitHub: transparency and collaboration in an open software repository. In: Proceedings conference on computer supported cooperative work, pp 1277\u20131286",
+      "DOI": "10.1145/2145204.2145396"
+     },
+     {
+      "key": "9393_CR11",
+      "unstructured": "Finley K (2011) Github Has Surpassed Sourceforge and Google Code in Popularity., http://readwrite.com/2011/06/02/github-has-passed-sourceforge"
+     },
+     {
+      "key": "9393_CR12",
+      "unstructured": "Gousios G (2013) The GHTorrent dataset and tool suite. In: Proceedings of the 10th Conference on mining software repositories, MSR \u201913, pp 233\u2013236. http://dl.acm.org/citation.cfm?id=2487085.2487132"
+     },
+     {
+      "key": "9393_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Spinellis D (2012) GHTorrent: GitHub\u2019s data from a firehose. In: MSR \u201912: proceedings of the 9th working conference on mining software repositories, pp 12\u201321",
+      "DOI": "10.1109/MSR.2012.6224294"
+     },
+     {
+      "key": "9393_CR14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Zaidman A (2014a) A dataset for pull-based development research. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 368\u2013371",
+      "DOI": "10.1145/2597073.2597122"
+     },
+     {
+      "key": "9393_CR15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Zaidman A (2014b) A dataset for pull-based development research. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 368\u2013371",
+      "DOI": "10.1145/2597073.2597122"
+     },
+     {
+      "key": "9393_CR16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Pinzger M, Av D (2014) An exploratory study of the pull-based software development model. In: Proceedings of the 36th international conference on software engineering, ICSE 2014, pp 345\u2013 355",
+      "DOI": "10.1145/2568225.2568260"
+     },
+     {
+      "key": "9393_CR17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Zaidman A, Storey MA, Av D (2015) Work practices and challenges in pull-based development: The integrator\u0102\u0179s perspective. In: Proceedings of the 37th international conference on software engineering, ICSE 2015, to appear",
+      "DOI": "10.1109/ICSE.2015.55"
+     },
+     {
+      "key": "9393_CR18",
+      "unstructured": "Grigorik I (2012) The Github archive., http://www.githubarchive.org/"
+     },
+     {
+      "key": "9393_CR19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Howison J, Crowston K (2004) The perils and pitfalls of mining sourceforge. In: Proceedings of the international workshop on mining software repositories, pp 7\u201311",
+      "DOI": "10.1049/ic:20040467"
+     },
+     {
+      "key": "9393_CR20",
+      "unstructured": "Kalliamvakou E, Damian D, Singer L, German DM (2014a) The code-centric collaboration perspective: evidence from GitHub. Technical Report DCS-352-IR, University of Victoria"
+     },
+     {
+      "key": "9393_CR21",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kalliamvakou E, Gousios G, Blincoe K, Singer L, German DM, Damian D (2014b) The promises and perils of mining github. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 92\u2013101",
+      "DOI": "10.1145/2597073.2597074"
+     },
+     {
+      "key": "9393_CR22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kochhar PS, Bissyand\u00e9 TF, Lo D, Jiang L (2013) Adoption of software testing in open source projects\u2013a preliminary study on 50,000 projects. In: 2013 17th European conference on software maintenance and reengineering (CSMR). IEEE, pp 353\u2013356",
+      "DOI": "10.1109/CSMR.2013.48"
+     },
+     {
+      "key": "9393_CR23",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Marlow J, Dabbish L, Herbsleb J (2013) Impression formation in online peer production: activity traces and personal profiles in github. In: Proceedings of conference computer supported cooperative work, pp 117\u2013128",
+      "DOI": "10.1145/2441776.2441792"
+     },
+     {
+      "key": "9393_CR24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Matragkas N, Williams JR, Kolovos DS, Paige RF (2014) Analysing the \u2019biodiversity\u2019 of open source ecosystems: The github case. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 356\u2013359",
+      "DOI": "10.1145/2597073.2597119"
+     },
+     {
+      "key": "9393_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "McDonald N, Goggins S (2013) Performance and participation in open source software on github. In: CHI\u201913 extended abstracts on human factors in computing systems. ACM, pp 139\u2013144",
+      "DOI": "10.1145/2468356.2468382"
+     },
+     {
+      "key": "9393_CR26",
+      "unstructured": "Neath K (2012) Notifications &amp; stars., https://github.com/blog/1204-notifications-stars"
+     },
+     {
+      "key": "9393_CR27",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Nguyen TH, Adams B, Hassan AE (2010) A case study of bias in bug-fix datasets. In: 2010 17th working conference on reverse engineering (WCRE). IEEE, pp 259\u2013268",
+      "DOI": "10.1109/WCRE.2010.37"
+     },
+     {
+      "key": "9393_CR28",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Padhye R, Mani S, Sinha VS (2014) A Study of External Community Contribution to Open-source Projects on GitHub. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 332\u2013335",
+      "DOI": "10.1145/2597073.2597113"
+     },
+     {
+      "key": "9393_CR29",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Pham R, Singer L, Liskin O, Figueira Filho F, Schneider K (2013) Creating a shared understanding of testing culture on a social coding site. In: Proceedings of international conference on soft engineering, ICSE \u201913, pp 112\u2013121",
+      "DOI": "10.1109/ICSE.2013.6606557"
+     },
+     {
+      "key": "9393_CR30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rahman F, Posnett D, Herraiz I, Devanbu P (2013) Sample size vs. bias in defect prediction. In: Proceedings of the 2013 9th joint meeting on foundations of software engineering, pp 147\u2013157",
+      "DOI": "10.1145/2491411.2491418"
+     },
+     {
+      "key": "9393_CR31",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rahman MM, Roy CK (2014) An insight into the pull requests of GitHub. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 364\u2013367",
+      "DOI": "10.1145/2597073.2597121"
+     },
+     {
+      "key": "9393_CR32",
+      "unstructured": "Rainer A, Gale S (2005) Evaluating the quality and quantity of data on open source software projects. In: Proceedings of the first international conference on open source systems (OSS 2005), pp 29\u2013 36"
+     },
+     {
+      "key": "9393_CR33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rigby P C, Bird C (2013) Convergent contemporary software peer review practices. In: Proceedings of the 2013 9th joint meeting on foundations of software engineering, ESEC/FSE 2013, pp 202\u2013212",
+      "DOI": "10.1145/2491411.2491444"
+     },
+     {
+      "key": "9393_CR34",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rigby PC, German DM, Storey MA (2008) Open source software peer review practices: a case study of the Apache server. In: Proceedings of the 30th international conferences on software engineering, ICSE \u201908, pp 541\u2013550",
+      "DOI": "10.1145/1368088.1368162"
+     },
+     {
+      "key": "9393_CR35",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sheoran J, Blincoe K, Kalliamvakou E, Damian D, Ell J (2014) Understanding \u201dwatchers\u201d on github. In: Proceedings of the 11th working conference on mining software repositories, MSR 2014, pp 336\u2013339",
+      "DOI": "10.1145/2597073.2597114"
+     },
+     {
+      "key": "9393_CR36",
+      "unstructured": "Takhteyev Y, Hilts A (2010) Investigating the geography of open source software through github. http://takhteyev.org/papers/Takhteyev-Hilts-2010.pdf"
+     },
+     {
+      "key": "9393_CR37",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Thung F, Bissyande T, Lo D, Jiang L (2013) Network structure of social coding in GitHub. In: 17th European conference on software maintenance and reengineering (CSMR), pp 323\u2013326",
+      "DOI": "10.1109/CSMR.2013.41"
+     },
+     {
+      "key": "9393_CR38",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tsay J, Dabbish L, Herbsleb J (2014) Influence of social and technical factors for evaluating contribution in github. In: Proceedings of the 36th international conference on software engineering, ICSE 2014, pp 356\u2013366",
+      "DOI": "10.1145/2568225.2568315"
+     },
+     {
+      "key": "9393_CR39",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tsay JT, Dabbish L, Herbsleb J (2012) Social media and success in open source projects. In: Proceedings of computer supported cooperative work companion, pp 223\u2013226",
+      "DOI": "10.1145/2141512.2141583"
+     },
+     {
+      "key": "9393_CR40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Wagstrom P, Jergensen C, Sarma A (2013) A network of rails: a graph dataset of ruby on rails and associated projects. In: Proceedings of the 10th international work conferences on mining software repositories, pp 229\u2013232",
+      "DOI": "10.1109/MSR.2013.6624033"
+     },
+     {
+      "key": "9393_CR41",
+      "unstructured": "Weiss D (2005) Quantitative analysis of open source projects on sourceforge. In: Proceedings of the first international conference on open source systems (OSS 2005), pp 140\u2013147"
+     }
+    ],
+    "container-title": [
+     "Empirical Software Engineering"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-015-9393-5.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/article/10.1007/s10664-015-9393-5/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-015-9393-5",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       8,
+       30
+      ]
+     ],
+     "date-time": "2019-08-30T02:21:27Z",
+     "timestamp": 1567131687000
+    },
+    "score": 32.686623,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/s10664-015-9393-5"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       5
+      ]
+     ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        10
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9393"
+    ],
+    "URL": "https://doi.org/10.1007/s10664-015-9393-5",
+    "ISSN": [
+     "1382-3256",
+     "1573-7616"
+    ],
+    "issn-type": [
+     {
+      "value": "1382-3256",
+      "type": "print"
+     },
+     {
+      "value": "1573-7616",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       5
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       11
+      ]
+     ],
+     "date-time": "2026-06-11T14:15:26Z",
+     "timestamp": 1781187326986,
+     "version": "3.54.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 64,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         10,
+         11
+        ]
+       ],
+       "date-time": "2021-10-11T00:00:00Z",
+       "timestamp": 1633910400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "funder": [
+     {
+      "name": "NWO Vici",
+      "award": [
+       "VI.C.182.032"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "VI.C.182.032"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1145/3475716.3475775",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       6
+      ]
+     ],
+     "date-time": "2021-10-06T11:43:50Z",
+     "timestamp": 1633520630000
+    },
+    "page": "1-11",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 6,
+    "title": [
+     "Promises and Perils of Inferring Personality on GitHub"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Frenk C.J.",
+      "family": "van Mil",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Delft University of Technology, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ayushi",
+      "family": "Rastogi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Groningen, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andy",
+      "family": "Zaidman",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Delft University of Technology, The Netherlands"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       11
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "unstructured": "[n. d.]. https://www.wolframalpha.com/input/?i=averageenglishwordlength  [n. d.]. https://www.wolframalpha.com/input/?i=averageenglishwordlength"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "volume-title": "Are team personality and climate related to satisfaction and software quality? Aggregating results from a twice replicated experiment. Information and Software Technology 57 (01",
+      "author": "Acu\u00f1a S.",
+      "year": "2015"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICIMTech.2019.8843817"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.eurpsy.2016.01.500"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "volume-title": "Know You: A New Model to Predict Personality with Social Media. CoRR abs/1704.05513",
+      "author": "Arnoux P.",
+      "year": "2017"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "B. J. Arterberry M. P. Martens J. M. Cadigan and D. Rohrer. 2014. Application of Generalizability Theory to the Big Five Inventory. Personality and individual differences 69 (Oct. 2014) 98--103. https://doi.org/10.1016/j.paid.2014.05.015  B. J. Arterberry M. P. Martens J. M. Cadigan and D. Rohrer. 2014. Application of Generalizability Theory to the Big Five Inventory. Personality and individual differences 69 (Oct. 2014) 98--103. https://doi.org/10.1016/j.paid.2014.05.015",
+      "DOI": "10.1016/j.paid.2014.05.015"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2337223.2337268"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "V. Benet and O. John. 1998. Los Cinco Grandes Across Cultures and Ethnic Groups: Multitrait Multimethod Analyses of the Big Five in Spanish and English. Journal of personality and social psychology 75 (10 1998) 729--50. https://doi.org/10.1037//0022-3514.75.3.729  V. Benet and O. John. 1998. Los Cinco Grandes Across Cultures and Ethnic Groups: Multitrait Multimethod Analyses of the Big Five in Spanish and English. Journal of personality and social psychology 75 (10 1998) 729--50. https://doi.org/10.1037//0022-3514.75.3.729",
+      "DOI": "10.1037//0022-3514.75.3.729"
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3196369.3196372"
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2019.05.012"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "G. Carducci G. Rizzo D. Monti E. Palumbo and M. Morisio. 2018. Twit-Personality: Computing Personality Traits from Tweets Using Word Embeddings and Supervised Learning. Information (Switzerland) 9 (5 2018). https://doi.org/10.3390/info9050127  G. Carducci G. Rizzo D. Monti E. Palumbo and M. Morisio. 2018. Twit-Personality: Computing Personality Traits from Tweets Using Word Embeddings and Supervised Learning. Information (Switzerland) 9 (5 2018). https://doi.org/10.3390/info9050127",
+      "DOI": "10.3390/info9050127"
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/3192424.3192493"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "unstructured": "IBM Cloud. 2019. IBM Cloud Docs Personality Insight. https://cloud.ibm.com/docs/services/personality-insights  IBM Cloud. 2019. IBM Cloud Docs Personality Insight. https://cloud.ibm.com/docs/services/personality-insights"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "Statistical power analysis for the behavioral sciences",
+      "author": "Cohen J.",
+      "year": "2037"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "volume-title": "Statistical power analysis. Current directions in psychological science 1, 3",
+      "author": "Cohen J.",
+      "year": "1992"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "volume-title": "The Revised NEO Personality Inventory (NEO-PI-R)",
+      "author": "Costa Paul T"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "unstructured": "Council of European Union. 2016. Council regulation (EU) no 2016/679. https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng  Council of European Union. 2016. Council regulation (EU) no 2016/679. https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "volume-title": "Mathematical methods of statistics",
+      "author": "Cram\u00e9r H."
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2012.11.006"
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/08874417.2004.11647579"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Fossati S. Borroni D. Marchione and C. Maffei. 2011. The Big Five Inventory (BFI): Reliability and Validity of its Italian Translation in Three Independent Nonclinical Samples. European Journal of Psychological Assessment - EUR J PSYCHOL ASSESS 27 (01 2011) 50--58. https://doi.org/10.1027/1015-5759/a000043  A. Fossati S. Borroni D. Marchione and C. Maffei. 2011. The Big Five Inventory (BFI): Reliability and Validity of its Italian Translation in Three Independent Nonclinical Samples. European Journal of Psychological Assessment - EUR J PSYCHOL ASSESS 27 (01 2011) 50--58. https://doi.org/10.1027/1015-5759/a000043",
+      "DOI": "10.1027/1015-5759/a000043"
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Gilal J. Jaafar M. Omar S. Basri and A. Izzatdin. 2016. Balancing the Personality of Programmer: Software Development Team Composition. Malaysian Journal of Computer Science 29 (03 2016). https://doi.org/10.22452/mjcs.vol29no2.5  A. Gilal J. Jaafar M. Omar S. Basri and A. Izzatdin. 2016. Balancing the Personality of Programmer: Software Development Team Composition. Malaysian Journal of Computer Science 29 (03 2016). https://doi.org/10.22452/mjcs.vol29no2.5",
+      "DOI": "10.22452/mjcs.vol29no2.5"
+     },
+     {
+      "key": "e_1_3_2_1_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1979742.1979614"
+     },
+     {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1979742.1979614"
+     },
+     {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2487085.2487132"
+     },
+     {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/1046496404268538"
+     },
+     {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/00224545.1957.9714317"
+     },
+     {
+      "key": "e_1_3_2_1_28_1",
+      "volume-title": "International Journal of Innovation and Applied Studies (04",
+      "author": "Hee Ong",
+      "year": "2014"
+     },
+     {
+      "key": "e_1_3_2_1_29_1",
+      "volume-title": "Bakamitsos",
+      "author": "Iacobucci Dawn",
+      "year": "2016"
+     },
+     {
+      "key": "e_1_3_2_1_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2019.2960357"
+     },
+     {
+      "key": "e_1_3_2_1_31_1",
+      "unstructured": "O. John L. Naumann and C. Soto. 2008. Paradigm shift to the integrative big five trait taxonomy: History measurement and conceptual issues. Guilford Press 114--158.  O. John L. Naumann and C. Soto. 2008. Paradigm shift to the integrative big five trait taxonomy: History measurement and conceptual issues. Guilford Press 114--158."
+     },
+     {
+      "key": "e_1_3_2_1_32_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "O. P. John E. M. Donahue and Kentle R. L. 1991. The \"Big Five\" Inventory - Versions 4a and 54. Journal of Personality and Social Psychology (1991). https://doi.org/10.1037/t07550-000  O. P. John E. M. Donahue and Kentle R. L. 1991. The \"Big Five\" Inventory - Versions 4a and 54. Journal of Personality and Social Psychology (1991). https://doi.org/10.1037/t07550-000",
+      "DOI": "10.1037/t07550-000"
+     },
+     {
+      "key": "e_1_3_2_1_33_1",
+      "unstructured": "O. P. John and S. Srivastava. 1999. The Big Five trait taxonomy: History measurement and theoretical perspectives. Handbook of personality: Theory and research 2 1999 (1999) 102--138.  O. P. John and S. Srivastava. 1999. The Big Five trait taxonomy: History measurement and theoretical perspectives. Handbook of personality: Theory and research 2 1999 (1999) 102--138."
+     },
+     {
+      "key": "e_1_3_2_1_34_1",
+      "first-page": "1",
+      "article-title": "Cross-cultural personality differences between East Asia and Northern Europe in IPIP-NEO",
+      "volume": "3",
+      "author": "Kajonius P. J.",
+      "year": "2017",
+      "journal-title": "International Journal of Personality Psychology"
+     },
+     {
+      "key": "e_1_3_2_1_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597073.2597074"
+     },
+     {
+      "key": "e_1_3_2_1_36_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2014.03.004"
+     },
+     {
+      "key": "e_1_3_2_1_37_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1320040111"
+     },
+     {
+      "key": "e_1_3_2_1_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0147-1767(00)00050-X"
+     },
+     {
+      "key": "e_1_3_2_1_39_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "R. McCrae and P. Costa. 1987. Validation of the five factor model of personality across instruments and observers. Journal of personality and social psychology 52 (02 1987) 81--90. https://doi.org/10.1037/0022-3514.52.1.81  R. McCrae and P. Costa. 1987. Validation of the five factor model of personality across instruments and observers. Journal of personality and social psychology 52 (02 1987) 81--90. https://doi.org/10.1037/0022-3514.52.1.81",
+      "DOI": "10.1037/0022-3514.52.1.81"
+     },
+     {
+      "key": "e_1_3_2_1_40_1",
+      "volume-title": "The First Language (L1) or Mother Tongue Model Vs. The Second Language (L2) Model of Literacy Instruction. Journal of Education and Human Development 3 (01",
+      "author": "Mizza D.",
+      "year": "2014"
+     },
+     {
+      "key": "e_1_3_2_1_41_1",
+      "unstructured": "Opinion GDPR June 2007. Opinion 4/2007 on the concept of personal data. Article 29 Data Protection Working Party.  Opinion GDPR June 2007. Opinion 4/2007 on the concept of personal data. Article 29 Data Protection Working Party."
+     },
+     {
+      "key": "e_1_3_2_1_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2897586.2897611"
+     },
+     {
+      "key": "e_1_3_2_1_43_1",
+      "volume-title": "The secret life of pronouns. New Scientist - NEW SCI 211 (9",
+      "author": "Pennebaker J.",
+      "year": "2011"
+     },
+     {
+      "key": "e_1_3_2_1_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISSRE.2016.43"
+     },
+     {
+      "key": "e_1_3_2_1_45_1",
+      "volume-title": "On the Personality Traits of GitHub Contributors. In 2016 IEEE 27th International Symposium on Software Reliability Engineering (ISSRE). 77--86",
+      "author": "Rastogi A."
+     },
+     {
+      "key": "e_1_3_2_1_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2007.35"
+     },
+     {
+      "key": "e_1_3_2_1_47_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "J. Rolland. 2002. The Five-Factor Model of Personality Across Cultures. 7--28. https://doi.org/10.1007/978-1-4615-0763-5_2  J. Rolland. 2002. The Five-Factor Model of Personality Across Cultures. 7--28. https://doi.org/10.1007/978-1-4615-0763-5_2",
+      "DOI": "10.1007/978-1-4615-0763-5_2"
+     },
+     {
+      "key": "e_1_3_2_1_48_1",
+      "unstructured": "R. Rosenthal H. Cooper and L. Hedges. 1994. Parametric measures of effect size. The handbook of research synthesis 621 2 (1994) 231--244.  R. Rosenthal H. Cooper and L. Hedges. 1994. Parametric measures of effect size. The handbook of research synthesis 621 2 (1994) 231--244."
+     },
+     {
+      "key": "e_1_3_2_1_49_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.procs.2015.12.122"
+     },
+     {
+      "key": "e_1_3_2_1_50_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "D. Schmitt J. Allik R. McCrae V. Benet J. Ver\u00edssimo and U. Reips. 2007. The geographic distribution of Big Five personality traits. Journal of Cross-Cultural Psychology 38 (03 2007) 173--212. https://doi.org/10.1177/0022022106297299  D. Schmitt J. Allik R. McCrae V. Benet J. Ver\u00edssimo and U. Reips. 2007. The geographic distribution of Big Five personality traits. Journal of Cross-Cultural Psychology 38 (03 2007) 173--212. https://doi.org/10.1177/0022022106297299",
+      "DOI": "10.1177/0022022106297299"
+     },
+     {
+      "key": "e_1_3_2_1_51_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5964/jspp.v7i1.964"
+     },
+     {
+      "key": "e_1_3_2_1_52_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "H. Schwartz J. Eichstaedt M. Kern L. Dziurzynski S. Ramones M. Agrawal A. Shah M. Kosinski D. Stillwell M. Seligman and L. Ungar. 2013. Personality Gender and Age in the Language of Social Media: The Open-Vocabulary Approach. PloS one 8 (09 2013) e73791. https://doi.org/10.1371/journal.pone.0073791  H. Schwartz J. Eichstaedt M. Kern L. Dziurzynski S. Ramones M. Agrawal A. Shah M. Kosinski D. Stillwell M. Seligman and L. Ungar. 2013. Personality Gender and Age in the Language of Social Media: The Open-Vocabulary Approach. PloS one 8 (09 2013) e73791. https://doi.org/10.1371/journal.pone.0073791",
+      "DOI": "10.1371/journal.pone.0073791"
+     },
+     {
+      "key": "e_1_3_2_1_53_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. S. Sodiya H. Longe A. Onashoga A. Oludele and L. Omotosho. 2007. An Improved Assessment of Personality Traits in Software Engineering. In InSITE 2007: Informing Science + IT Education Conference. https://doi.org/10.28945/3164  A. S. Sodiya H. Longe A. Onashoga A. Oludele and L. Omotosho. 2007. An Improved Assessment of Personality Traits in Software Engineering. In InSITE 2007: Informing Science + IT Education Conference. https://doi.org/10.28945/3164",
+      "DOI": "10.28945/3164"
+     },
+     {
+      "key": "e_1_3_2_1_54_1",
+      "volume-title": "Big Five personality traits",
+      "author": "Soto C."
+     },
+     {
+      "key": "e_1_3_2_1_55_1",
+      "volume-title": "Personality-based stigmas and unfair discrimination in work organizations. Discrimination at work: The psychological and organizational bases",
+      "author": "Stone-Romero Eugene F",
+      "year": "2005"
+     },
+     {
+      "key": "e_1_3_2_1_56_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/biomet/6.1.1"
+     },
+     {
+      "key": "e_1_3_2_1_57_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Y. Tausczik and J. Pennebaker. 2010. The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods. Journal of Language and Social Psychology 29 (3 2010) 24--54. https://doi.org/10.1177/0261927X09351676  Y. Tausczik and J. Pennebaker. 2010. The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods. Journal of Language and Social Psychology 29 (3 2010) 24--54. https://doi.org/10.1177/0261927X09351676",
+      "DOI": "10.1177/0261927X09351676"
+     },
+     {
+      "key": "e_1_3_2_1_58_1",
+      "volume-title": "Inferring Personality from GitHub Communication Data: Promises & Perils. Master's thesis",
+      "author": "van Mil Frenk C.J."
+     },
+     {
+      "key": "e_1_3_2_1_59_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3475716.3475775"
+     },
+     {
+      "key": "e_1_3_2_1_60_1",
+      "unstructured": "Frenk C.J. van Mil. 2020. Supplementary data for the Master Thesis: Inferring Personality from GitHub Communication Data: Promises and Perils. https://data.4tu.nl/articles/dataset/Supplementary_data_for_the_Master_Thesis_Inferring_Personality_from_GitHub_Communication_Data_Promises_Perils/12702809/1  Frenk C.J. van Mil. 2020. Supplementary data for the Master Thesis: Inferring Personality from GitHub Communication Data: Promises and Perils. https://data.4tu.nl/articles/dataset/Supplementary_data_for_the_Master_Thesis_Inferring_Personality_from_GitHub_Communication_Data_Promises_Perils/12702809/1"
+     },
+     {
+      "key": "e_1_3_2_1_61_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2307/3001968"
+     },
+     {
+      "key": "e_1_3_2_1_62_1",
+      "volume-title": "Personality in 100,000 Words: A large-scale analysis of personality and word use among bloggers. Journal of research in personality 44 (6",
+      "author": "Yarkoni T.",
+      "year": "2010"
+     },
+     {
+      "key": "e_1_3_2_1_63_1",
+      "volume-title": "Personality Traits of GitHub Maintainers and Their Effects on Project Success. Master's thesis",
+      "author": "Yun Seonghu"
+     },
+     {
+      "key": "e_1_3_2_1_64_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3379597.3387489"
+     }
+    ],
+    "event": {
+     "name": "ESEM '21: ACM / IEEE International Symposium on Empirical Software Engineering and Measurement",
+     "location": "Bari Italy",
+     "acronym": "ESEM '21",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "IEEE CS"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 15th ACM / IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3475716.3475775",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3475716.3475775",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       17
+      ]
+     ],
+     "date-time": "2025-06-17T20:48:17Z",
+     "timestamp": 1750193297000
+    },
+    "score": 29.070026,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3475716.3475775"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       11
+      ]
+     ]
+    },
+    "references-count": 64,
+    "alternative-id": [
+     "10.1145/3475716.3475775",
+     "10.1145/3475716"
+    ],
+    "URL": "https://doi.org/10.1145/3475716.3475775",
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2021-10-11",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=The%20promises%20and%20perils%20of%20mining%20GitHub&rows=3"
+}

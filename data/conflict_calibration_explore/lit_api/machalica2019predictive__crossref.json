@@ -1,0 +1,594 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 1478867,
+  "items": [
+   {
+    "institution": [
+     {
+      "name": "US Dept of the Army",
+      "acronym": [
+       "ARI"
+      ],
+      "department": [
+       "Funding"
+      ]
+     },
+     {
+      "name": "ARMY RESEARCH INST FOR THE BEHAVIORAL AND SOCIAL SCIENCES ALEXANDRIA VA",
+      "department": [
+       "Performing"
+      ]
+     }
+    ],
+    "indexed": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       29
+      ]
+     ],
+     "date-time": "2024-08-29T00:10:20Z",
+     "timestamp": 1724890220605
+    },
+    "publisher-location": "Fort Belvoir, VA",
+    "reference-count": 0,
+    "publisher": "Defense Technical Information Center",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       1978,
+       3,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.21236/ada077951",
+    "type": "report",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       9,
+       19
+      ]
+     ],
+     "date-time": "2017-09-19T16:07:52Z",
+     "timestamp": 1505837272000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "The Current Predictive Validity of the Flight Aptitude Selection Test"
+    ],
+    "prefix": "10.21236",
+    "author": [
+     {
+      "given": "R. F.",
+      "family": "Eastman",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R. L.",
+      "family": "McMullen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "9879",
+    "original-title": [
+     ""
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       28
+      ]
+     ],
+     "date-time": "2024-08-28T23:29:14Z",
+     "timestamp": 1724887754000
+    },
+    "score": 22.472378,
+    "resource": {
+     "primary": {
+      "URL": "http://www.dtic.mil/docs/citations/ADA077951"
+     }
+    },
+    "subtitle": [
+     ""
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       1978,
+       3,
+       1
+      ]
+     ]
+    },
+    "references-count": 0,
+    "alternative-id": [
+     "ARI-RM-78-2"
+    ],
+    "URL": "https://doi.org/10.21236/ada077951",
+    "published": {
+     "date-parts": [
+      [
+       1978,
+       3,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       21
+      ]
+     ],
+     "date-time": "2025-11-21T04:00:12Z",
+     "timestamp": 1763697612040,
+     "version": "3.45.0"
+    },
+    "posted": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       3
+      ]
+     ]
+    },
+    "group-title": "PsyArXiv",
+    "reference-count": 0,
+    "publisher": "Center for Open Science",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         3,
+         3
+        ]
+       ],
+       "date-time": "2022-03-03T00:00:00Z",
+       "timestamp": 1646265600000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "abstract": "<p>We introduce the statistical concept of 'compensatory selection', which arises when selecting a subset of applicants based on multiple predictors, such as when standardized test scores are used in combination with other predictors required in a school application (e.g., previous grades, references letters, and personal statements). Post-hoc analyses often fail to find a positive correlation between test scores and subsequent success, and this failure is sometimes taken as evidence against the predictive validity of the standardized test. The present analysis reveals that the failure to find a negative correlation indicates that the standardized test is in fact a valid predictor of success. This is due to compensation between predictors during selection: Some students are admitted despite a low test score because their application is exceptional in other respects, while other students are admitted primarily based on a high test score despite weakness in the rest of their application. This compensatory selection process introduces a negative correlation between test scores and other predictors among those admitted. If test scores are valid predictors of success, this negative correlation between the predictors counteracts the positive correlation between test scores and success that would have been observed if all applicants were admitted. If test scores are not predictive of success, but were nevertheless used in a compensatory selection process, there would be a spurious negative correlation between test scores and success (i.e., an admitted student with a weak application except for a high test score would be unlikely to succeed). The selection effect that is described here is fundamentally different from the well-known 'restricted range' problem and can powerfully alter results even in situations that accept most applicants.</p>",
+    "DOI": "10.31234/osf.io/3fe6u",
+    "type": "posted-content",
+    "created": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       3
+      ]
+     ],
+     "date-time": "2022-03-03T12:51:51Z",
+     "timestamp": 1646311911000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "A 'compensatory selection' effect with standardized tests: Lack of correlation between test scores and success is evidence that test scores are predictive of success"
+    ],
+    "prefix": "10.31234",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-7709-7993",
+      "authenticated-orcid": true,
+      "given": "David E.",
+      "family": "Huber",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Adrian",
+      "family": "Staub",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "15934",
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       21
+      ]
+     ],
+     "date-time": "2025-11-21T03:35:29Z",
+     "timestamp": 1763696129000
+    },
+    "score": 20.467968,
+    "resource": {
+     "primary": {
+      "URL": "https://osf.io/3fe6u_v1"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       3
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.31234/osf.io/3fe6u",
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       3
+      ]
+     ]
+    },
+    "subtype": "preprint"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       20
+      ]
+     ],
+     "date-time": "2025-02-20T08:40:10Z",
+     "timestamp": 1740040810267,
+     "version": "3.37.3"
+    },
+    "reference-count": 18,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2025-01-01T00:00:00Z",
+       "timestamp": 1735689600000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 15282,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Psychometrika"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1983,
+       3
+      ]
+     ]
+    },
+    "abstract": "<jats:p>The problem of inferring the validity of a selection test (<jats:italic>x</jats:italic>) as a predictor of some criterion (<jats:italic>y</jats:italic>) when complete <jats:italic>xy</jats:italic> data are not available is investigated. The basic approach is to construct the predictive probability distribution of the unobserved <jats:italic>y</jats:italic> scores and then derive interval estimates of the least squares regression weights, the difference in average <jats:italic>y</jats:italic> scores for selected and unselected cases, and the residual variance in predicting <jats:italic>y</jats:italic> from <jats:italic>x</jats:italic>. Further, an approximation to the predictive distribution of the squared correlation between <jats:italic>x</jats:italic> and <jats:italic>y</jats:italic> in a future group is derived.</jats:p>",
+    "DOI": "10.1007/bf02314680",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2006,
+       2,
+       15
+      ]
+     ],
+     "date-time": "2006-02-15T14:55:42Z",
+     "timestamp": 1140015342000
+    },
+    "page": "113-127",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+     "Validating a Selection Test, a Predictive Probability Approach"
+    ],
+    "prefix": "10.1017",
+    "volume": "48",
+    "author": [
+     {
+      "given": "Alan L.",
+      "family": "Gross",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Philippa",
+      "family": "Perry",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "56",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       1
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "volume-title": "Statistical Theories of Mental Test Scores",
+      "year": "1968",
+      "author": "Lord",
+      "key": "S0033312300033792_CR10"
+     },
+     {
+      "volume-title": "Statistical Methods for Educational and Psychological Research",
+      "year": "1974",
+      "author": "Novick",
+      "key": "S0033312300033792_CR11"
+     },
+     {
+      "key": "S0033312300033792_CR16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/01621459.1977.10480610"
+     },
+     {
+      "key": "S0033312300033792_CR1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.21236/AD0695411"
+     },
+     {
+      "volume-title": "An Introduction to Linear Statistical Models, Volume I",
+      "year": "1961",
+      "author": "Graybill",
+      "key": "S0033312300033792_CR7"
+     },
+     {
+      "key": "S0033312300033792_CR4",
+      "first-page": "884",
+      "article-title": "Restriction and selection in samples from bivariate normal distributions",
+      "volume": "50",
+      "author": "Cohen",
+      "year": "1955",
+      "journal-title": "Journal of the American Statistical Association"
+     },
+     {
+      "key": "S0033312300033792_CR2",
+      "unstructured": "Kagen, E. , Estimating correlations from restricted samples: An empirical investigation comparing Bayesian and classical estimation. Unpublished doctoral dissertation, Department of Education, City University of New York, 1977."
+     },
+     {
+      "key": "S0033312300033792_CR15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/biomet/63.3.581"
+     },
+     {
+      "key": "S0033312300033792_CR14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/001316447903900305"
+     },
+     {
+      "volume-title": "Bias in Prediction",
+      "year": "1963",
+      "author": "Rydberg",
+      "key": "S0033312300033792_CR17"
+     },
+     {
+      "key": "S0033312300033792_CR18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/01621459.1965.10480817"
+     },
+     {
+      "volume-title": "Bayesian inference in statistical analysis",
+      "year": "1973",
+      "author": "Box",
+      "key": "S0033312300033792_CR3"
+     },
+     {
+      "key": "S0033312300033792_CR6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/001316447903900119"
+     },
+     {
+      "key": "S0033312300033792_CR8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1037/13240-000"
+     },
+     {
+      "key": "S0033312300033792_CR5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1214/aoms/1177706885"
+     },
+     {
+      "key": "S0033312300033792_CR9",
+      "first-page": "28",
+      "article-title": "A note on Karl Pearson's selection formulae",
+      "volume": "62",
+      "author": "Lawley",
+      "year": "1943",
+      "journal-title": "Royal Society of Edinburgh Proceedings, Section A"
+     },
+     {
+      "key": "S0033312300033792_CR12",
+      "first-page": "202",
+      "article-title": "The noncentral x2 and F-distributions and their approximations",
+      "volume": "36",
+      "author": "Patnaik",
+      "year": "1949",
+      "journal-title": "Biometrika"
+     },
+     {
+      "volume-title": "Applied Multivariate Analysis",
+      "year": "1972",
+      "author": "Press",
+      "key": "S0033312300033792_CR13"
+     }
+    ],
+    "container-title": [
+     "Psychometrika"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/BF02314680.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/article/10.1007/BF02314680/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0033312300033792",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       20
+      ]
+     ],
+     "date-time": "2025-02-20T07:40:03Z",
+     "timestamp": 1740037203000
+    },
+    "score": 19.9276,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0033312300033792/type/journal_article"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1983,
+       3
+      ]
+     ]
+    },
+    "references-count": 18,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1983,
+        3
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0033312300033792"
+    ],
+    "URL": "https://doi.org/10.1007/bf02314680",
+    "ISSN": [
+     "0033-3123",
+     "1860-0980"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0033-3123"
+     },
+     {
+      "type": "electronic",
+      "value": "1860-0980"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1983,
+       3
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Predictive%20test%20selection&rows=3"
+}

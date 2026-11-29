@@ -1,0 +1,1203 @@
+{
+ "id": "https://openalex.org/W2933249718",
+ "doi": "https://doi.org/10.1145/3302424.3303970",
+ "title": "Keeping Master Green at Scale",
+ "display_name": "Keeping Master Green at Scale",
+ "alternate_titles": [],
+ "publication_year": 2019,
+ "publication_date": "2019-03-25",
+ "ids": {
+  "openalex": "https://openalex.org/W2933249718",
+  "doi": "https://doi.org/10.1145/3302424.3303970",
+  "mag": "2933249718"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1145/3302424.3303970",
+  "doi": "https://doi.org/10.1145/3302424.3303970",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+  "source": {
+   "id": "https://openalex.org/S4306418317",
+   "display_name": "European Conference on Computer Systems",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4244652618",
+   "display_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W2933249718",
+  "https://openalex.org/W4244652618"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5031778534",
+    "display_name": "Sundaram Ananthanarayanan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sundaram Ananthanarayanan",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5071587981",
+    "display_name": "Masoud Saeida Ardekani",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8396-3149",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8396-3149"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Masoud Saeida Ardekani",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5069206388",
+    "display_name": "Denis Haenikel",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Denis Haenikel",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056623034",
+    "display_name": "Balaji Varadarajan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Balaji Varadarajan",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5086017724",
+    "display_name": "Simon Soriano",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Simon Soriano",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Dhaval Patel",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dhaval Patel",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5007158460",
+    "display_name": "Ali-Reza Adl-Tabatabai",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2946016260",
+     "display_name": "Uber AI (United States)",
+     "ror": "https://ror.org/05vm0ed18",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ali-Reza Adl-Tabatabai",
+   "raw_affiliation_strings": [
+    "Uber Technologies"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Uber Technologies",
+     "institution_ids": [
+      "https://openalex.org/I2946016260"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I2946016260"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 1.1924,
+ "has_fulltext": true,
+ "cited_by_count": 21,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.78424267,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 87,
+  "max": 98
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "15"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10430",
+  "display_name": "Software Engineering Techniques and Practices",
+  "score": 0.864300012588501,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1710",
+   "display_name": "Information Systems"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.864300012588501,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10260",
+   "display_name": "Software Engineering Research",
+   "score": 0.10809999704360962,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12127",
+   "display_name": "Software System Performance and Reliability",
+   "score": 0.021800000220537186,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/continuous-integration",
+   "display_name": "continuous integration",
+   "score": 0.6449999809265137
+  },
+  {
+   "id": "https://openalex.org/keywords/large-scale-software-development",
+   "display_name": "large-scale software development",
+   "score": 0.49799999594688416
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C153180980",
+   "wikidata": "https://www.wikidata.org/wiki/Q19776675",
+   "display_name": "Commit",
+   "level": 2,
+   "score": 0.8420097827911377
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6702917814254761
+  },
+  {
+   "id": "https://openalex.org/C157764524",
+   "wikidata": "https://www.wikidata.org/wiki/Q1383412",
+   "display_name": "Throughput",
+   "level": 3,
+   "score": 0.6061517596244812
+  },
+  {
+   "id": "https://openalex.org/C51929080",
+   "wikidata": "https://www.wikidata.org/wiki/Q2425187",
+   "display_name": "Codebase",
+   "level": 3,
+   "score": 0.6017841696739197
+  },
+  {
+   "id": "https://openalex.org/C20454292",
+   "wikidata": "https://www.wikidata.org/wiki/Q735523",
+   "display_name": "Master/slave",
+   "level": 2,
+   "score": 0.5756227374076843
+  },
+  {
+   "id": "https://openalex.org/C2776760102",
+   "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+   "display_name": "Code (set theory)",
+   "level": 3,
+   "score": 0.5187221169471741
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.4634295403957367
+  },
+  {
+   "id": "https://openalex.org/C26517878",
+   "wikidata": "https://www.wikidata.org/wiki/Q228039",
+   "display_name": "Key (lock)",
+   "level": 2,
+   "score": 0.4633199870586395
+  },
+  {
+   "id": "https://openalex.org/C14185376",
+   "wikidata": "https://www.wikidata.org/wiki/Q30232",
+   "display_name": "Agile software development",
+   "level": 2,
+   "score": 0.43950676918029785
+  },
+  {
+   "id": "https://openalex.org/C115903868",
+   "wikidata": "https://www.wikidata.org/wiki/Q80993",
+   "display_name": "Software engineering",
+   "level": 1,
+   "score": 0.40336668491363525
+  },
+  {
+   "id": "https://openalex.org/C38652104",
+   "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+   "display_name": "Computer security",
+   "level": 1,
+   "score": 0.3368295729160309
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.2719357907772064
+  },
+  {
+   "id": "https://openalex.org/C77088390",
+   "wikidata": "https://www.wikidata.org/wiki/Q8513",
+   "display_name": "Database",
+   "level": 1,
+   "score": 0.15685033798217773
+  },
+  {
+   "id": "https://openalex.org/C199360897",
+   "wikidata": "https://www.wikidata.org/wiki/Q9143",
+   "display_name": "Programming language",
+   "level": 1,
+   "score": 0.1203475296497345
+  },
+  {
+   "id": "https://openalex.org/C177264268",
+   "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+   "display_name": "Set (abstract data type)",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C555944384",
+   "wikidata": "https://www.wikidata.org/wiki/Q249",
+   "display_name": "Wireless",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1145/3302424.3303970",
+   "doi": "https://doi.org/10.1145/3302424.3303970",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+   "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+   "source": {
+    "id": "https://openalex.org/S4306418317",
+    "display_name": "European Conference on Computer Systems",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319798",
+    "host_organization_name": "Association for Computing Machinery",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319798"
+    ],
+    "host_organization_lineage_names": [
+     "Association for Computing Machinery"
+    ],
+    "type": "conference"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1145/3302424.3303970",
+  "doi": "https://doi.org/10.1145/3302424.3303970",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+  "source": {
+   "id": "https://openalex.org/S4306418317",
+   "display_name": "European Conference on Computer Systems",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+  "raw_type": "proceedings-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2933249718.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2933249718.grobid-xml"
+ },
+ "referenced_works_count": 33,
+ "referenced_works": [
+  "https://openalex.org/W1655956671",
+  "https://openalex.org/W1845494277",
+  "https://openalex.org/W1985896931",
+  "https://openalex.org/W2013409485",
+  "https://openalex.org/W2019817607",
+  "https://openalex.org/W2020538887",
+  "https://openalex.org/W2046368282",
+  "https://openalex.org/W2060440895",
+  "https://openalex.org/W2066787289",
+  "https://openalex.org/W2079027980",
+  "https://openalex.org/W2096800101",
+  "https://openalex.org/W2105691657",
+  "https://openalex.org/W2110026634",
+  "https://openalex.org/W2116821290",
+  "https://openalex.org/W2123511529",
+  "https://openalex.org/W2126166995",
+  "https://openalex.org/W2143426320",
+  "https://openalex.org/W2147386665",
+  "https://openalex.org/W2150874999",
+  "https://openalex.org/W2154007683",
+  "https://openalex.org/W2167626029",
+  "https://openalex.org/W2469513535",
+  "https://openalex.org/W2589663975",
+  "https://openalex.org/W2591823109",
+  "https://openalex.org/W2740675210",
+  "https://openalex.org/W2794497357",
+  "https://openalex.org/W2807713652",
+  "https://openalex.org/W2897352130",
+  "https://openalex.org/W2898817152",
+  "https://openalex.org/W3146893295",
+  "https://openalex.org/W4233319527",
+  "https://openalex.org/W4251803824",
+  "https://openalex.org/W4300810260"
+ ],
+ "related_works": [
+  "https://openalex.org/W2102212651",
+  "https://openalex.org/W7099463388",
+  "https://openalex.org/W3006477540",
+  "https://openalex.org/W7172023563",
+  "https://openalex.org/W1968745662",
+  "https://openalex.org/W2401468146",
+  "https://openalex.org/W6941240023",
+  "https://openalex.org/W2937328785",
+  "https://openalex.org/W6911894594",
+  "https://openalex.org/W3133143587"
+ ],
+ "abstract_inverted_index": {
+  "Giant": [
+   0
+  ],
+  "monolithic": [
+   1,
+   176
+  ],
+  "source-code": [
+   2
+  ],
+  "repositories": [
+   3
+  ],
+  "are": [
+   4
+  ],
+  "one": [
+   5
+  ],
+  "of": [
+   6,
+   10,
+   24,
+   131,
+   171
+  ],
+  "the": [
+   7,
+   11,
+   67,
+   127
+  ],
+  "fundamental": [
+   8
+  ],
+  "pillars": [
+   9
+  ],
+  "back": [
+   12
+  ],
+  "end": [
+   13,
+   112
+  ],
+  "infrastructure": [
+   14
+  ],
+  "in": [
+   15,
+   160
+  ],
+  "large": [
+   16
+  ],
+  "and": [
+   17,
+   31,
+   47,
+   62,
+   89,
+   129,
+   166
+  ],
+  "fast-paced": [
+   18
+  ],
+  "software": [
+   19
+  ],
+  "companies.": [
+   20
+  ],
+  "The": [
+   21
+  ],
+  "sheer": [
+   22
+  ],
+  "volume": [
+   23
+  ],
+  "everyday": [
+   25
+  ],
+  "code": [
+   26,
+   83
+  ],
+  "changes": [
+   27
+  ],
+  "demands": [
+   28
+  ],
+  "a": [
+   29,
+   55,
+   81,
+   93,
+   97,
+   116,
+   164
+  ],
+  "reliable": [
+   30
+  ],
+  "efficient": [
+   32
+  ],
+  "change": [
+   33
+  ],
+  "management": [
+   34
+  ],
+  "system": [
+   35
+  ],
+  "with": [
+   36
+  ],
+  "three": [
+   37
+  ],
+  "uncompromisable": [
+   38
+  ],
+  "key": [
+   39
+  ],
+  "requirements": [
+   40
+  ],
+  "---": [
+   41
+  ],
+  "always": [
+   42,
+   59,
+   136
+  ],
+  "green": [
+   43,
+   137
+  ],
+  "master,": [
+   44
+  ],
+  "high": [
+   45
+  ],
+  "throughput,": [
+   46
+  ],
+  "low": [
+   48
+  ],
+  "commit": [
+   49,
+   84,
+   155
+  ],
+  "turnaround": [
+   50
+  ],
+  "time.": [
+   51
+  ],
+  "Green": [
+   52
+  ],
+  "refers": [
+   53
+  ],
+  "to": [
+   54,
+   76,
+   86,
+   169,
+   174
+  ],
+  "master": [
+   56,
+   73,
+   95,
+   138
+  ],
+  "branch": [
+   57,
+   139
+  ],
+  "that": [
+   58,
+   100,
+   118
+  ],
+  "successfully": [
+   60,
+   151
+  ],
+  "compiles": [
+   61
+  ],
+  "passes": [
+   63
+  ],
+  "all": [
+   64,
+   142
+  ],
+  "build": [
+   65,
+   143
+  ],
+  "steps,": [
+   66
+  ],
+  "opposite": [
+   68
+  ],
+  "being": [
+   69
+  ],
+  "red.": [
+   70
+  ],
+  "A": [
+   71
+  ],
+  "broken": [
+   72
+  ],
+  "(red)": [
+   74
+  ],
+  "leads": [
+   75
+  ],
+  "delayed": [
+   77
+  ],
+  "feature": [
+   78
+  ],
+  "rollouts": [
+   79
+  ],
+  "because": [
+   80
+  ],
+  "faulty": [
+   82
+  ],
+  "needs": [
+   85
+  ],
+  "be": [
+   87,
+   121
+  ],
+  "detected": [
+   88
+  ],
+  "rolled": [
+   90,
+   122
+  ],
+  "backed.": [
+   91
+  ],
+  "Additionally,": [
+   92
+  ],
+  "red": [
+   94
+  ],
+  "has": [
+   96,
+   158
+  ],
+  "cascading": [
+   98
+  ],
+  "effect": [
+   99
+  ],
+  "hampers": [
+   101
+  ],
+  "developer": [
+   102
+  ],
+  "productivity---": [
+   103
+  ],
+  "developers": [
+   104
+  ],
+  "might": [
+   105,
+   111
+  ],
+  "face": [
+   106
+  ],
+  "local": [
+   107
+  ],
+  "test/build": [
+   108
+  ],
+  "failures,": [
+   109
+  ],
+  "or": [
+   110
+  ],
+  "up": [
+   113
+  ],
+  "working": [
+   114
+  ],
+  "on": [
+   115
+  ],
+  "codebase": [
+   117
+  ],
+  "will": [
+   119
+  ],
+  "eventually": [
+   120
+  ],
+  "back.": [
+   123
+  ],
+  "This": [
+   124
+  ],
+  "paper": [
+   125
+  ],
+  "presents": [
+   126
+  ],
+  "design": [
+   128
+  ],
+  "implementation": [
+   130
+  ],
+  "SubmitQueue.": [
+   132
+  ],
+  "It": [
+   133
+  ],
+  "guarantees": [
+   134
+  ],
+  "an": [
+   135
+  ],
+  "at": [
+   140
+  ],
+  "scale:": [
+   141
+  ],
+  "steps": [
+   144
+  ],
+  "(e.g.,": [
+   145
+  ],
+  "compilation,": [
+   146
+  ],
+  "unit": [
+   147
+  ],
+  "tests,": [
+   148
+  ],
+  "UI": [
+   149
+  ],
+  "tests)": [
+   150
+  ],
+  "execute": [
+   152
+  ],
+  "for": [
+   153,
+   162
+  ],
+  "every": [
+   154
+  ],
+  "point.": [
+   156
+  ],
+  "SubmitQueue": [
+   157
+  ],
+  "been": [
+   159
+  ],
+  "production": [
+   161
+  ],
+  "over": [
+   163
+  ],
+  "year,": [
+   165
+  ],
+  "can": [
+   167
+  ],
+  "scale": [
+   168
+  ],
+  "thousands": [
+   170
+  ],
+  "daily": [
+   172
+  ],
+  "commits": [
+   173
+  ],
+  "giant": [
+   175
+  ],
+  "repositories.": [
+   177
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2933249718",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2019-04-11T00:00:00"
+}

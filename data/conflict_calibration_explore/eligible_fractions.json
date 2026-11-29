@@ -1,0 +1,23 @@
+{
+ "kubernetes": {
+  "stream_prs": 150,
+  "pairs": 11175,
+  "nominal_cone_overlap": 0.6853691275167785,
+  "directory_proxy": 0.10970917225950783,
+  "uniform": 1.0
+ },
+ "typescript": {
+  "stream_prs": 150,
+  "pairs": 11175,
+  "nominal_cone_overlap": 0.9239373601789709,
+  "directory_proxy": 0.2247874720357942,
+  "uniform": 1.0
+ },
+ "nextjs": {
+  "stream_prs": 150,
+  "pairs": 11175,
+  "nominal_cone_overlap": 0.5907829977628636,
+  "directory_proxy": 0.07731543624161073,
+  "uniform": 1.0
+ }
+}

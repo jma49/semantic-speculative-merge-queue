@@ -1,0 +1,2486 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 10444,
+  "db_response_time_ms": 233,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (semantic conflicts merge scenarios behavioral interference) in the title, abstract, or full text",
+   "x_new_oql": "get works with (semantic conflicts merge scenarios behavioral interference) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "semantic conflicts merge scenarios behavioral interference",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:semantic conflicts merge scenarios behavioral interference&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4387686888",
+   "doi": "https://doi.org/10.48550/arxiv.2310.04269",
+   "title": "Detecting Semantic Conflicts using Static Analysis",
+   "display_name": "Detecting Semantic Conflicts using Static Analysis",
+   "alternate_titles": [],
+   "relevance_score": 50.3868,
+   "publication_year": 2023,
+   "publication_date": "2023-10-06",
+   "ids": {
+    "openalex": "https://openalex.org/W4387686888",
+    "doi": "https://doi.org/10.48550/arxiv.2310.04269",
+    "arxiv": "https://arxiv.org/abs/2310.04269"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:arXiv.org:2310.04269",
+    "doi": "https://doi.org/10.48550/arxiv.2310.04269",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2310.04269",
+    "pdf_url": "https://arxiv.org/pdf/2310.04269",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4387686888"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "preprint",
+   "is_traditional": true,
+   "indexed_in": [
+    "arxiv",
+    "datacite"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/2310.04269",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5071040965",
+      "display_name": "Galileu Santos de Jesus",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "de Jesus, Galileu Santos",
+     "raw_affiliation_strings": [
+      "Centro de Inform\u00e1tica , Universidade Federal de Pernambuco Recife , Pernambuco , Brazil Paulo Borba"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Inform\u00e1tica , Universidade Federal de Pernambuco Recife , Pernambuco , Brazil Paulo Borba",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5073460644",
+      "display_name": "Paulo Henrique Monteiro Borba",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0381-2843",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0381-2843"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Borba, Paulo",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021715300",
+      "display_name": "Rodrigo Bonif\u00e1cio",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2380-2829",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2380-2829"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bonif\u00e1cio, Rodrigo",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5026776795",
+      "display_name": "Matheus Barbosa de Oliveira",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1811-7736",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1811-7736"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "de Oliveira, Matheus Barbosa",
+     "raw_affiliation_strings": [
+      "Centro de Inform\u00e1tica , Universidade Federal de Pernambuco Recife , Pernambuco , Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Inform\u00e1tica , Universidade Federal de Pernambuco Recife , Pernambuco , Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 8,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.9843999743461609,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.9843999743461609,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.007000000216066837,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.0034000000450760126,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/semantic-conflicts",
+     "display_name": "semantic conflicts",
+     "score": 0.8949999809265137
+    },
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.7829999923706055
+    },
+    {
+     "id": "https://openalex.org/keywords/version-control",
+     "display_name": "version control",
+     "score": 0.6340000033378601
+    },
+    {
+     "id": "https://openalex.org/keywords/static-analysis",
+     "display_name": "static analysis",
+     "score": 0.7110000252723694
+    },
+    {
+     "id": "https://openalex.org/keywords/interference-detection",
+     "display_name": "interference detection",
+     "score": 0.6570000052452087
+    },
+    {
+     "id": "https://openalex.org/keywords/software-integration",
+     "display_name": "software integration",
+     "score": 0.49799999594688416
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.8303921818733215
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7769349813461304
+    },
+    {
+     "id": "https://openalex.org/C153083717",
+     "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+     "display_name": "Leverage (statistics)",
+     "level": 2,
+     "score": 0.7404609322547913
+    },
+    {
+     "id": "https://openalex.org/C97686452",
+     "wikidata": "https://www.wikidata.org/wiki/Q7604153",
+     "display_name": "Static analysis",
+     "level": 2,
+     "score": 0.6941577196121216
+    },
+    {
+     "id": "https://openalex.org/C81669768",
+     "wikidata": "https://www.wikidata.org/wiki/Q2359161",
+     "display_name": "Precision and recall",
+     "level": 2,
+     "score": 0.6299742460250854
+    },
+    {
+     "id": "https://openalex.org/C100660578",
+     "wikidata": "https://www.wikidata.org/wiki/Q18733",
+     "display_name": "Recall",
+     "level": 2,
+     "score": 0.49063625931739807
+    },
+    {
+     "id": "https://openalex.org/C124101348",
+     "wikidata": "https://www.wikidata.org/wiki/Q172491",
+     "display_name": "Data mining",
+     "level": 1,
+     "score": 0.40264832973480225
+    },
+    {
+     "id": "https://openalex.org/C2522767166",
+     "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+     "display_name": "Data science",
+     "level": 1,
+     "score": 0.3459196090698242
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.30383169651031494
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.28679364919662476
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.167061448097229
+    },
+    {
+     "id": "https://openalex.org/C41895202",
+     "wikidata": "https://www.wikidata.org/wiki/Q8162",
+     "display_name": "Linguistics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C138885662",
+     "wikidata": "https://www.wikidata.org/wiki/Q5891",
+     "display_name": "Philosophy",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "pmh:oai:arXiv.org:2310.04269",
+     "doi": "https://doi.org/10.48550/arxiv.2310.04269",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2310.04269",
+     "pdf_url": "https://arxiv.org/pdf/2310.04269",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:2310.04269",
+    "doi": "https://doi.org/10.48550/arxiv.2310.04269",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/2310.04269",
+    "pdf_url": "https://arxiv.org/pdf/2310.04269",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320321091",
+     "display_name": "Coordena\u00e7\u00e3o de Aperfei\u00e7oamento de Pessoal de N\u00edvel Superior",
+     "ror": "https://ror.org/00x0ma614"
+    },
+    {
+     "id": "https://openalex.org/F4320322025",
+     "display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+     "ror": "https://ror.org/03swz6y49"
+    },
+    {
+     "id": "https://openalex.org/F4320323678",
+     "display_name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+     "ror": "https://ror.org/02te5rf52"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4387686888.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4387686888.grobid-xml"
+   },
+   "referenced_works_count": 37,
+   "referenced_works": [
+    "https://openalex.org/W64996139",
+    "https://openalex.org/W98718822",
+    "https://openalex.org/W1536098516",
+    "https://openalex.org/W1996993752",
+    "https://openalex.org/W2007267771",
+    "https://openalex.org/W2034269885",
+    "https://openalex.org/W2034527657",
+    "https://openalex.org/W2039499923",
+    "https://openalex.org/W2049134176",
+    "https://openalex.org/W2064625489",
+    "https://openalex.org/W2072385532",
+    "https://openalex.org/W2080696000",
+    "https://openalex.org/W2092483417",
+    "https://openalex.org/W2094944943",
+    "https://openalex.org/W2109452325",
+    "https://openalex.org/W2144344516",
+    "https://openalex.org/W2155951198",
+    "https://openalex.org/W2166743230",
+    "https://openalex.org/W2297774820",
+    "https://openalex.org/W2605547445",
+    "https://openalex.org/W2740265035",
+    "https://openalex.org/W2761459579",
+    "https://openalex.org/W2763994238",
+    "https://openalex.org/W2810820984",
+    "https://openalex.org/W2898097209",
+    "https://openalex.org/W3000085978",
+    "https://openalex.org/W3040728396",
+    "https://openalex.org/W3092430836",
+    "https://openalex.org/W3097717691",
+    "https://openalex.org/W3132826558",
+    "https://openalex.org/W3210965569",
+    "https://openalex.org/W4206770190",
+    "https://openalex.org/W4221045018",
+    "https://openalex.org/W4233909901",
+    "https://openalex.org/W4285490371",
+    "https://openalex.org/W4313563779",
+    "https://openalex.org/W7071276456"
+   ],
+   "related_works": [
+    "https://openalex.org/W4408316313",
+    "https://openalex.org/W4398239277",
+    "https://openalex.org/W7116890637",
+    "https://openalex.org/W4296534617",
+    "https://openalex.org/W6948372796",
+    "https://openalex.org/W4403427009",
+    "https://openalex.org/W4415405261",
+    "https://openalex.org/W2810820984",
+    "https://openalex.org/W4389988864",
+    "https://openalex.org/W2057432538"
+   ],
+   "abstract_inverted_index": {
+    "Version": [
+     0
+    ],
+    "control": [
+     1
+    ],
+    "system": [
+     2
+    ],
+    "tools": [
+     3,
+     14
+    ],
+    "empower": [
+     4
+    ],
+    "developers": [
+     5,
+     30
+    ],
+    "to": [
+     6,
+     93,
+     159,
+     176
+    ],
+    "independently": [
+     7
+    ],
+    "work": [
+     8
+    ],
+    "on": [
+     9,
+     54,
+     142
+    ],
+    "their": [
+     10,
+     32
+    ],
+    "development": [
+     11
+    ],
+    "tasks.": [
+     12
+    ],
+    "These": [
+     13
+    ],
+    "also": [
+     15,
+     167
+    ],
+    "facilitate": [
+     16
+    ],
+    "the": [
+     17,
+     88,
+     160
+    ],
+    "integration": [
+     18
+    ],
+    "of": [
+     19,
+     39,
+     90,
+     109,
+     133
+    ],
+    "changes": [
+     20
+    ],
+    "through": [
+     21
+    ],
+    "merging": [
+     22,
+     61,
+     97
+    ],
+    "operations,": [
+     23
+    ],
+    "and": [
+     24,
+     136
+    ],
+    "report": [
+     25
+    ],
+    "textual": [
+     26,
+     64
+    ],
+    "conflicts.": [
+     27
+    ],
+    "However,": [
+     28
+    ],
+    "when": [
+     29,
+     60,
+     96
+    ],
+    "integrate": [
+     31
+    ],
+    "changes,": [
+     33
+    ],
+    "they": [
+     34
+    ],
+    "might": [
+     35
+    ],
+    "encounter": [
+     36
+    ],
+    "other": [
+     37,
+     164
+    ],
+    "types": [
+     38
+    ],
+    "conflicts": [
+     40,
+     65
+    ],
+    "that": [
+     41,
+     86,
+     121,
+     140,
+     166
+    ],
+    "are": [
+     42
+    ],
+    "not": [
+     43
+    ],
+    "detected": [
+     44
+    ],
+    "by": [
+     45
+    ],
+    "current": [
+     46
+    ],
+    "merge": [
+     47,
+     115
+    ],
+    "tools.": [
+     48
+    ],
+    "In": [
+     49
+    ],
+    "this": [
+     50,
+     80
+    ],
+    "paper,": [
+     51
+    ],
+    "we": [
+     52,
+     82
+    ],
+    "focus": [
+     53
+    ],
+    "dynamic": [
+     55,
+     143
+    ],
+    "semantic": [
+     56,
+     147,
+     178
+    ],
+    "conflicts,": [
+     57,
+     148,
+     179
+    ],
+    "which": [
+     58
+    ],
+    "occur": [
+     59
+    ],
+    "reports": [
+     62
+    ],
+    "no": [
+     63
+    ],
+    "but": [
+     66,
+     149
+    ],
+    "results": [
+     67,
+     118
+    ],
+    "in": [
+     68,
+     131,
+     163
+    ],
+    "undesired": [
+     69
+    ],
+    "interference": [
+     70,
+     95,
+     126
+    ],
+    "-": [
+     71
+    ],
+    "causing": [
+     72
+    ],
+    "unexpected": [
+     73
+    ],
+    "program": [
+     74
+    ],
+    "behavior": [
+     75
+    ],
+    "at": [
+     76
+    ],
+    "runtime.": [
+     77
+    ],
+    "To": [
+     78
+    ],
+    "address": [
+     79
+    ],
+    "issue,": [
+     81
+    ],
+    "propose": [
+     83
+    ],
+    "a": [
+     84,
+     107
+    ],
+    "technique": [
+     85,
+     105,
+     123,
+     155
+    ],
+    "explores": [
+     87
+    ],
+    "use": [
+     89,
+     172
+    ],
+    "static": [
+     91,
+     169
+    ],
+    "analysis": [
+     92,
+     144,
+     170
+    ],
+    "detect": [
+     94,
+     177
+    ],
+    "contributions": [
+     98
+    ],
+    "from": [
+     99,
+     114
+    ],
+    "two": [
+     100
+    ],
+    "developers.": [
+     101
+    ],
+    "We": [
+     102
+    ],
+    "evaluate": [
+     103
+    ],
+    "our": [
+     104,
+     122
+    ],
+    "using": [
+     106
+    ],
+    "dataset": [
+     108
+    ],
+    "99": [
+     110
+    ],
+    "experimental": [
+     111
+    ],
+    "units": [
+     112
+    ],
+    "extracted": [
+     113
+    ],
+    "scenarios.": [
+     116
+    ],
+    "The": [
+     117
+    ],
+    "provide": [
+     119
+    ],
+    "evidence": [
+     120
+    ],
+    "presents": [
+     124
+    ],
+    "significant": [
+     125
+    ],
+    "detection": [
+     127
+    ],
+    "capability.": [
+     128
+    ],
+    "It": [
+     129
+    ],
+    "outperforms,": [
+     130
+    ],
+    "terms": [
+     132
+    ],
+    "F1": [
+     134
+    ],
+    "score": [
+     135
+    ],
+    "recall,": [
+     137
+    ],
+    "previous": [
+     138
+    ],
+    "methods": [
+     139
+    ],
+    "rely": [
+     141
+    ],
+    "for": [
+     145
+    ],
+    "detecting": [
+     146
+    ],
+    "these": [
+     150
+    ],
+    "show": [
+     151
+    ],
+    "better": [
+     152
+    ],
+    "precision.": [
+     153
+    ],
+    "Our": [
+     154
+    ],
+    "precision": [
+     156
+    ],
+    "is": [
+     157
+    ],
+    "comparable": [
+     158
+    ],
+    "ones": [
+     161
+    ],
+    "observed": [
+     162
+    ],
+    "studies": [
+     165
+    ],
+    "leverage": [
+     168
+    ],
+    "or": [
+     171
+    ],
+    "theorem": [
+     173
+    ],
+    "proving": [
+     174
+    ],
+    "techniques": [
+     175
+    ],
+    "albeit": [
+     180
+    ],
+    "with": [
+     181
+    ],
+    "significantly": [
+     182
+    ],
+    "improved": [
+     183
+    ],
+    "overall": [
+     184
+    ],
+    "performance.": [
+     185
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4387686888",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-11-24T14:10:38.155754",
+   "created_date": "2023-10-17T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4408316313",
+   "doi": "https://doi.org/10.22541/au.174166923.34540658/v1",
+   "title": "A Lightweight Technique for Detecting Semantic Conflicts with Static Analysis",
+   "display_name": "A Lightweight Technique for Detecting Semantic Conflicts with Static Analysis",
+   "alternate_titles": [],
+   "relevance_score": 46.659256,
+   "publication_year": 2024,
+   "publication_date": "2024-01-01",
+   "ids": {
+    "openalex": "https://openalex.org/W4408316313",
+    "doi": "https://doi.org/10.22541/au.174166923.34540658/v1"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.22541/au.174166923.34540658/v1",
+    "doi": "https://doi.org/10.22541/au.174166923.34540658/v1",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.22541/au.174166923.34540658/v1",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363604296",
+     "display_name": "Authorea",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4408316313"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "preprint",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://dx.doi.org/10.2139/ssrn.5035182",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5071040965",
+      "display_name": "Galileu Santos de Jesus",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Galileu  Santos de Jesus",
+     "raw_affiliation_strings": [
+      "Universidade Federal de Pernambuco Centro de Informatica"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal de Pernambuco Centro de Informatica",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5073460644",
+      "display_name": "Paulo Henrique Monteiro Borba",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0381-2843",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0381-2843"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Paulo Borba",
+     "raw_affiliation_strings": [
+      "Universidade Federal de Pernambuco Centro de Informatica"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal de Pernambuco Centro de Informatica",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021715300",
+      "display_name": "Rodrigo Bonif\u00e1cio",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2380-2829",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2380-2829"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I150729083",
+       "display_name": "Universidade de Bras\u00edlia",
+       "ror": "https://ror.org/02xfp8v59",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I150729083"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Rodrigo Bonif\u00e1cio",
+     "raw_affiliation_strings": [
+      "Universidade de Bras\u00edlia (UnB), Instituto de Psicologia, Campus Darcy Ribeiro, Asa Norte, Brasilia, 70910-900, Brazil",
+      "Universidade de Brasilia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade de Bras\u00edlia (UnB), Instituto de Psicologia, Campus Darcy Ribeiro, Asa Norte, Brasilia, 70910-900, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I150729083"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Universidade de Brasilia",
+       "institution_ids": [
+        "https://openalex.org/I150729083"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5026776795",
+      "display_name": "Matheus Barbosa de Oliveira",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1811-7736",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1811-7736"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Matheus  Barbosa de Oliveira",
+     "raw_affiliation_strings": [
+      "Universidade Federal de Pernambuco Centro de Informatica"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal de Pernambuco Centro de Informatica",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5071040965"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I25112270"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.98580002784729,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.98580002784729,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.00989999994635582,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.0017000000225380063,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/semantic-conflicts",
+     "display_name": "semantic conflicts",
+     "score": 0.8149999976158142
+    },
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.7440000176429749
+    },
+    {
+     "id": "https://openalex.org/keywords/static-analysis",
+     "display_name": "static analysis",
+     "score": 0.6790000200271606
+    },
+    {
+     "id": "https://openalex.org/keywords/interference-detection",
+     "display_name": "interference detection",
+     "score": 0.8309999704360962
+    },
+    {
+     "id": "https://openalex.org/keywords/version-control",
+     "display_name": "version control",
+     "score": 0.6869999766349792
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6207624077796936
+    },
+    {
+     "id": "https://openalex.org/C97686452",
+     "wikidata": "https://www.wikidata.org/wiki/Q7604153",
+     "display_name": "Static analysis",
+     "level": 2,
+     "score": 0.4371417164802551
+    },
+    {
+     "id": "https://openalex.org/C204321447",
+     "wikidata": "https://www.wikidata.org/wiki/Q30642",
+     "display_name": "Natural language processing",
+     "level": 1,
+     "score": 0.3689144253730774
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.33859825134277344
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.2457771897315979
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "doi:10.22541/au.174166923.34540658/v1",
+     "doi": "https://doi.org/10.22541/au.174166923.34540658/v1",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.22541/au.174166923.34540658/v1",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363604296",
+      "display_name": "Authorea",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    },
+    {
+     "id": "doi:10.2139/ssrn.5035182",
+     "doi": "https://doi.org/10.2139/ssrn.5035182",
+     "is_oa": true,
+     "landing_page_url": "http://dx.doi.org/10.2139/ssrn.5035182",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210172589",
+      "display_name": "SSRN Electronic Journal",
+      "issn_l": "1556-5068",
+      "issn": [
+       "1556-5068"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_name": "RELX Group (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.2139/ssrn.5035182",
+    "doi": "https://doi.org/10.2139/ssrn.5035182",
+    "is_oa": true,
+    "landing_page_url": "http://dx.doi.org/10.2139/ssrn.5035182",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W4387686888",
+    "https://openalex.org/W4398239277",
+    "https://openalex.org/W7116890637",
+    "https://openalex.org/W4403427009",
+    "https://openalex.org/W4415405261",
+    "https://openalex.org/W4296534617",
+    "https://openalex.org/W6948372796",
+    "https://openalex.org/W4389988864",
+    "https://openalex.org/W2057432538",
+    "https://openalex.org/W2810820984"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408316313",
+   "counts_by_year": [],
+   "updated_date": "2026-11-22T12:46:00.618207",
+   "created_date": "2025-03-12T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4398239277",
+   "doi": "https://doi.org/10.1145/3639478.3643118",
+   "title": "Lightweight Semantic Conflict Detection with Static Analysis",
+   "display_name": "Lightweight Semantic Conflict Detection with Static Analysis",
+   "alternate_titles": [],
+   "relevance_score": 44.728203,
+   "publication_year": 2024,
+   "publication_date": "2024-04-14",
+   "ids": {
+    "openalex": "https://openalex.org/W4398239277",
+    "doi": "https://doi.org/10.1145/3639478.3643118"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1145/3639478.3643118",
+    "doi": "https://doi.org/10.1145/3639478.3643118",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3639478.3643118",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210203175",
+     "display_name": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+     "issn_l": "0270-5257",
+     "issn": [
+      "0270-5257",
+      "1558-1225"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "norway-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 IEEE/ACM 46th International Conference on Software Engineering: Companion Proceedings",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4398239361",
+     "display_name": "Proceedings of the 2024 IEEE/ACM 46th International Conference on Software Engineering: Companion Proceedings",
+     "relationship": "volume",
+     "link_type": "volume"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4398239277",
+    "https://openalex.org/W4398239361"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5103168785",
+      "display_name": "Galileu S. Jesus",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8749-0302",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8749-0302"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Galileu Santos De Jesus",
+     "raw_affiliation_strings": [
+      "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-8749-0302",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5073460644",
+      "display_name": "Paulo Henrique Monteiro Borba",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0381-2843",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0381-2843"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Paulo Borba",
+     "raw_affiliation_strings": [
+      "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0381-2843",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021715300",
+      "display_name": "Rodrigo Bonif\u00e1cio",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2380-2829",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2380-2829"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I150729083",
+       "display_name": "Universidade de Bras\u00edlia",
+       "ror": "https://ror.org/02xfp8v59",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I150729083"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Rodrigo Bonif\u00e1cio",
+     "raw_affiliation_strings": [
+      "CIC - UnB, Computer Science Department University of Bras\u00edlia, Bras\u00edlia, Distrito Federal, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2380-2829",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "CIC - UnB, Computer Science Department University of Bras\u00edlia, Bras\u00edlia, Distrito Federal, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I150729083"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5080090339",
+      "display_name": "Matheus Vieira Barbosa de Oliveira",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8758-2389",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8758-2389"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Matheus Barbosa De Oliveira",
+     "raw_affiliation_strings": [
+      "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-8758-2389",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "CIn - UFPE, Federal University of Pernambuco, Recife, Pernambuco, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.157,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 8,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.83356929,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 96,
+    "max": 97
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "343",
+    "last_page": "345"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.9965999722480774,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.9965999722480774,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.0013000000035390258,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.0013000000035390258,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.7419999837875366
+    },
+    {
+     "id": "https://openalex.org/keywords/version-control",
+     "display_name": "version control",
+     "score": 0.7260000109672546
+    },
+    {
+     "id": "https://openalex.org/keywords/static-analysis",
+     "display_name": "static analysis",
+     "score": 0.7110000252723694
+    },
+    {
+     "id": "https://openalex.org/keywords/dynamic-interference",
+     "display_name": "dynamic interference",
+     "score": 0.5759999752044678
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.8933415412902832
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.8123904466629028
+    },
+    {
+     "id": "https://openalex.org/C97686452",
+     "wikidata": "https://www.wikidata.org/wiki/Q7604153",
+     "display_name": "Static analysis",
+     "level": 2,
+     "score": 0.6066247224807739
+    },
+    {
+     "id": "https://openalex.org/C192209626",
+     "wikidata": "https://www.wikidata.org/wiki/Q190909",
+     "display_name": "Focus (optics)",
+     "level": 2,
+     "score": 0.4433443546295166
+    },
+    {
+     "id": "https://openalex.org/C2522767166",
+     "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+     "display_name": "Data science",
+     "level": 1,
+     "score": 0.3692147135734558
+    },
+    {
+     "id": "https://openalex.org/C115903868",
+     "wikidata": "https://www.wikidata.org/wiki/Q80993",
+     "display_name": "Software engineering",
+     "level": 1,
+     "score": 0.3633763790130615
+    },
+    {
+     "id": "https://openalex.org/C124101348",
+     "wikidata": "https://www.wikidata.org/wiki/Q172491",
+     "display_name": "Data mining",
+     "level": 1,
+     "score": 0.34801149368286133
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.26106759905815125
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.1483287811279297
+    },
+    {
+     "id": "https://openalex.org/C121332964",
+     "wikidata": "https://www.wikidata.org/wiki/Q413",
+     "display_name": "Physics",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C120665830",
+     "wikidata": "https://www.wikidata.org/wiki/Q14620",
+     "display_name": "Optics",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1145/3639478.3643118",
+     "doi": "https://doi.org/10.1145/3639478.3643118",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1145/3639478.3643118",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210203175",
+      "display_name": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "issn_l": "0270-5257",
+      "issn": [
+       "0270-5257",
+       "1558-1225"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [
+       "norway-2"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2024 IEEE/ACM 46th International Conference on Software Engineering: Companion Proceedings",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 9,
+   "referenced_works": [
+    "https://openalex.org/W1996993752",
+    "https://openalex.org/W2034269885",
+    "https://openalex.org/W2064625489",
+    "https://openalex.org/W2094944943",
+    "https://openalex.org/W2109452325",
+    "https://openalex.org/W2144344516",
+    "https://openalex.org/W2898097209",
+    "https://openalex.org/W3097717691",
+    "https://openalex.org/W4285490371"
+   ],
+   "related_works": [
+    "https://openalex.org/W4387686888",
+    "https://openalex.org/W4408316313",
+    "https://openalex.org/W7116890637",
+    "https://openalex.org/W4296534617",
+    "https://openalex.org/W4414819824",
+    "https://openalex.org/W4403427009",
+    "https://openalex.org/W4415405261",
+    "https://openalex.org/W2810820984",
+    "https://openalex.org/W6948372796",
+    "https://openalex.org/W4389988864"
+   ],
+   "abstract_inverted_index": {
+    "Version": [
+     0
+    ],
+    "control": [
+     1
+    ],
+    "system": [
+     2
+    ],
+    "tools": [
+     3,
+     14
+    ],
+    "empower": [
+     4
+    ],
+    "developers": [
+     5,
+     34
+    ],
+    "to": [
+     6,
+     91
+    ],
+    "independently": [
+     7
+    ],
+    "work": [
+     8
+    ],
+    "on": [
+     9,
+     54
+    ],
+    "their": [
+     10
+    ],
+    "development": [
+     11
+    ],
+    "tasks.": [
+     12
+    ],
+    "These": [
+     13
+    ],
+    "also": [
+     15
+    ],
+    "facilitate": [
+     16
+    ],
+    "the": [
+     17,
+     30,
+     86
+    ],
+    "integration": [
+     18,
+     31
+    ],
+    "of": [
+     19,
+     32,
+     39,
+     88,
+     107,
+     129,
+     133
+    ],
+    "changes": [
+     20
+    ],
+    "through": [
+     21
+    ],
+    "merging": [
+     22,
+     61,
+     95
+    ],
+    "operations,": [
+     23
+    ],
+    "and": [
+     24,
+     131
+    ],
+    "report": [
+     25
+    ],
+    "textual": [
+     26,
+     64
+    ],
+    "conflicts.": [
+     27
+    ],
+    "However,": [
+     28
+    ],
+    "during": [
+     29
+    ],
+    "changes,": [
+     33
+    ],
+    "might": [
+     35
+    ],
+    "encounter": [
+     36
+    ],
+    "other": [
+     37
+    ],
+    "types": [
+     38
+    ],
+    "conflicts": [
+     40,
+     65
+    ],
+    "that": [
+     41,
+     84,
+     119
+    ],
+    "are": [
+     42
+    ],
+    "not": [
+     43
+    ],
+    "detected": [
+     44
+    ],
+    "by": [
+     45
+    ],
+    "current": [
+     46
+    ],
+    "merge": [
+     47,
+     113
+    ],
+    "tools.": [
+     48
+    ],
+    "In": [
+     49
+    ],
+    "this": [
+     50,
+     78
+    ],
+    "paper,": [
+     51
+    ],
+    "we": [
+     52,
+     80
+    ],
+    "focus": [
+     53
+    ],
+    "dynamic": [
+     55
+    ],
+    "semantic": [
+     56
+    ],
+    "conflicts,": [
+     57
+    ],
+    "which": [
+     58
+    ],
+    "occur": [
+     59
+    ],
+    "when": [
+     60,
+     94
+    ],
+    "reports": [
+     62
+    ],
+    "no": [
+     63
+    ],
+    "but": [
+     66
+    ],
+    "results": [
+     67,
+     116
+    ],
+    "in": [
+     68
+    ],
+    "undesired": [
+     69
+    ],
+    "interference---causing": [
+     70
+    ],
+    "unexpected": [
+     71
+    ],
+    "program": [
+     72
+    ],
+    "behavior": [
+     73
+    ],
+    "at": [
+     74
+    ],
+    "runtime.": [
+     75
+    ],
+    "To": [
+     76
+    ],
+    "address": [
+     77
+    ],
+    "issue,": [
+     79
+    ],
+    "propose": [
+     81
+    ],
+    "a": [
+     82,
+     105
+    ],
+    "technique": [
+     83,
+     103,
+     121
+    ],
+    "explores": [
+     85
+    ],
+    "use": [
+     87
+    ],
+    "static": [
+     89
+    ],
+    "analysis": [
+     90
+    ],
+    "detect": [
+     92
+    ],
+    "interference": [
+     93,
+     124
+    ],
+    "contributions": [
+     96
+    ],
+    "from": [
+     97,
+     112
+    ],
+    "two": [
+     98
+    ],
+    "developers.": [
+     99
+    ],
+    "We": [
+     100
+    ],
+    "evaluate": [
+     101
+    ],
+    "our": [
+     102,
+     120
+    ],
+    "using": [
+     104
+    ],
+    "dataset": [
+     106
+    ],
+    "99": [
+     108
+    ],
+    "experimental": [
+     109
+    ],
+    "units": [
+     110
+    ],
+    "extracted": [
+     111
+    ],
+    "scenarios.": [
+     114
+    ],
+    "The": [
+     115
+    ],
+    "provide": [
+     117
+    ],
+    "evidence": [
+     118
+    ],
+    "presents": [
+     122
+    ],
+    "significant": [
+     123
+    ],
+    "detection": [
+     125
+    ],
+    "capability": [
+     126
+    ],
+    "(F1": [
+     127
+    ],
+    "Score": [
+     128
+    ],
+    "0.50": [
+     130
+    ],
+    "Accuracy": [
+     132
+    ],
+    "0.60).": [
+     134
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4398239277",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 4
+    }
+   ],
+   "updated_date": "2026-11-22T12:46:00.618207",
+   "created_date": "2024-05-24T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=semantic%20conflicts%20merge%20scenarios%20behavioral%20interference&per-page=3"
+}

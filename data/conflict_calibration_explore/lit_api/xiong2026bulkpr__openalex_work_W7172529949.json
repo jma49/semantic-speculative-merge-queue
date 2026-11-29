@@ -1,0 +1,1926 @@
+{
+ "id": "https://openalex.org/W7172529949",
+ "doi": "https://doi.org/10.48550/arxiv.2608.02685",
+ "title": "BulkPR-Bench: Benchmarking Queue-Level Governance of Interacting Pull Requests",
+ "display_name": "BulkPR-Bench: Benchmarking Queue-Level Governance of Interacting Pull Requests",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-08-03",
+ "ids": {
+  "openalex": "https://openalex.org/W7172529949",
+  "doi": "https://doi.org/10.48550/arxiv.2608.02685",
+  "arxiv": "https://arxiv.org/abs/2608.02685"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "pmh:oai:arXiv.org:2608.02685",
+  "doi": "https://doi.org/10.48550/arxiv.2608.02685",
+  "is_oa": true,
+  "landing_page_url": "https://arxiv.org/abs/2608.02685",
+  "pdf_url": "https://arxiv.org/pdf/2608.02685",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7172529949"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "preprint",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://arxiv.org/pdf/2608.02685",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5144450804",
+    "display_name": "Zetong Xiong",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiong, Zetong",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144434276",
+    "display_name": "Qiao Zhao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhao, Qiao",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144426501",
+    "display_name": "Jun Zhang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhang, Jun",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5153519648",
+    "display_name": "Xueying Lyu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lyu, Xueying",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144398717",
+    "display_name": "Zhi Li",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Li, Zhi",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5125110098",
+    "display_name": "Yixiang Tu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tu, Yixiang",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100929179",
+    "display_name": "Xiaowen Yang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2900-1034",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2900-1034",
+     "https://orcid.org/0000-0003-2508-9884"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang, Xiaowen",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144391503",
+    "display_name": "Yunjie Zhang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhang, Yunjie",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144388810",
+    "display_name": "Yufeng Wang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wang, Yufeng",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144439368",
+    "display_name": "Zhe Zhang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhang, Zhe",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144401623",
+    "display_name": "Kaize Yu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yu, Kaize",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144407604",
+    "display_name": "Hanwen Du",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0486-926X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0486-926X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Du, Hanwen",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5103256809",
+    "display_name": "Zhongkai Sun",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1358-8897",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1358-8897"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sun, Zhongkai",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5125662098",
+    "display_name": "Zhuoxin Liu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Liu, Zhuoxin",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China",
+    "KDD '27 , San Jose , CA , USA 2027"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    },
+    {
+     "raw_affiliation_string": "KDD '27 , San Jose , CA , USA 2027",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144454947",
+    "display_name": "Zekun Lin",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lin, Zekun",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144445692",
+    "display_name": "Jianwen Yang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang, Jianwen",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5081823016",
+    "display_name": "Ruining Chen",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chen, Ruining",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144430315",
+    "display_name": "Ying Zhang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhang, Ying",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144446871",
+    "display_name": "Tingxuan Pan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pan, Tingxuan",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144408050",
+    "display_name": "Ke Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0928-5199",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0928-5199"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chen, Ke",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5144417780",
+    "display_name": "Shubin Han",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Han, Shubin",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5054171919",
+    "display_name": "Chuanhao Sun",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4889-2055",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4889-2055"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sun, Chuanhao",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5037213475",
+    "display_name": "Yehua Yang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98301712",
+     "display_name": "Baidu (China)",
+     "ror": "https://ror.org/03vs3wt56",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang, Yehua",
+   "raw_affiliation_strings": [
+    "Baidu Beijing , China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Baidu Beijing , China",
+     "institution_ids": [
+      "https://openalex.org/I98301712"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": null,
+ "has_fulltext": true,
+ "cited_by_count": 1,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": null,
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": null,
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10260",
+  "display_name": "Software Engineering Research",
+  "score": 0.9624000191688538,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1710",
+   "display_name": "Information Systems"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10260",
+   "display_name": "Software Engineering Research",
+   "score": 0.9624000191688538,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.034699998795986176,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10743",
+   "display_name": "Software Testing and Debugging Techniques",
+   "score": 0.0006000000284984708,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1712",
+    "display_name": "Software"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/ai-coding-agents",
+   "display_name": "coding agents",
+   "score": 0.6230000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/benchmarking",
+   "display_name": "benchmarking",
+   "score": 0.6620000004768372
+  },
+  {
+   "id": "https://openalex.org/keywords/safety-inspection",
+   "display_name": "safety inspection",
+   "score": 0.40400001406669617
+  },
+  {
+   "id": "https://openalex.org/keywords/relation-graph",
+   "display_name": "relation graph",
+   "score": 0.42500001192092896
+  },
+  {
+   "id": "https://openalex.org/keywords/large-language-models",
+   "display_name": "large language models",
+   "score": 0.3889999985694885
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C160145156",
+   "wikidata": "https://www.wikidata.org/wiki/Q778586",
+   "display_name": "Executable",
+   "level": 2,
+   "score": 0.7125999927520752
+  },
+  {
+   "id": "https://openalex.org/C55166926",
+   "wikidata": "https://www.wikidata.org/wiki/Q2892946",
+   "display_name": "Oracle",
+   "level": 2,
+   "score": 0.6633999943733215
+  },
+  {
+   "id": "https://openalex.org/C86251818",
+   "wikidata": "https://www.wikidata.org/wiki/Q816754",
+   "display_name": "Benchmarking",
+   "level": 2,
+   "score": 0.6432999968528748
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6370000243186951
+  },
+  {
+   "id": "https://openalex.org/C197129107",
+   "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+   "display_name": "Merge (version control)",
+   "level": 2,
+   "score": 0.6019999980926514
+  },
+  {
+   "id": "https://openalex.org/C79581498",
+   "wikidata": "https://www.wikidata.org/wiki/Q1367530",
+   "display_name": "Suite",
+   "level": 2,
+   "score": 0.5253999829292297
+  },
+  {
+   "id": "https://openalex.org/C160403385",
+   "wikidata": "https://www.wikidata.org/wiki/Q220543",
+   "display_name": "Queue",
+   "level": 2,
+   "score": 0.5085999965667725
+  },
+  {
+   "id": "https://openalex.org/C185798385",
+   "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+   "display_name": "Benchmark (surveying)",
+   "level": 2,
+   "score": 0.4083000123500824
+  },
+  {
+   "id": "https://openalex.org/C25343380",
+   "wikidata": "https://www.wikidata.org/wiki/Q277521",
+   "display_name": "Relation (database)",
+   "level": 2,
+   "score": 0.36559998989105225
+  },
+  {
+   "id": "https://openalex.org/C39389867",
+   "wikidata": "https://www.wikidata.org/wiki/Q380767",
+   "display_name": "Corporate governance",
+   "level": 2,
+   "score": 0.3384000062942505
+  },
+  {
+   "id": "https://openalex.org/C127705205",
+   "wikidata": "https://www.wikidata.org/wiki/Q5748245",
+   "display_name": "Heuristics",
+   "level": 2,
+   "score": 0.3366999924182892
+  },
+  {
+   "id": "https://openalex.org/C55439883",
+   "wikidata": "https://www.wikidata.org/wiki/Q360812",
+   "display_name": "Correctness",
+   "level": 2,
+   "score": 0.3215999901294708
+  },
+  {
+   "id": "https://openalex.org/C70437156",
+   "wikidata": "https://www.wikidata.org/wiki/Q7228652",
+   "display_name": "Pooling",
+   "level": 2,
+   "score": 0.321399986743927
+  },
+  {
+   "id": "https://openalex.org/C148220186",
+   "wikidata": "https://www.wikidata.org/wiki/Q7111912",
+   "display_name": "Outcome (game theory)",
+   "level": 2,
+   "score": 0.3160000145435333
+  },
+  {
+   "id": "https://openalex.org/C42475967",
+   "wikidata": "https://www.wikidata.org/wiki/Q194292",
+   "display_name": "Operations research",
+   "level": 1,
+   "score": 0.3082999885082245
+  },
+  {
+   "id": "https://openalex.org/C124101348",
+   "wikidata": "https://www.wikidata.org/wiki/Q172491",
+   "display_name": "Data mining",
+   "level": 1,
+   "score": 0.30649998784065247
+  },
+  {
+   "id": "https://openalex.org/C153876917",
+   "wikidata": "https://www.wikidata.org/wiki/Q899704",
+   "display_name": "Traceability",
+   "level": 2,
+   "score": 0.29350000619888306
+  },
+  {
+   "id": "https://openalex.org/C96865113",
+   "wikidata": "https://www.wikidata.org/wiki/Q2946816",
+   "display_name": "Certificate",
+   "level": 2,
+   "score": 0.257999986410141
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.25290000438690186
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "pmh:oai:arXiv.org:2608.02685",
+   "doi": "https://doi.org/10.48550/arxiv.2608.02685",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2608.02685",
+   "pdf_url": "https://arxiv.org/pdf/2608.02685",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:arXiv.org:2608.02685",
+  "doi": "https://doi.org/10.48550/arxiv.2608.02685",
+  "is_oa": true,
+  "landing_page_url": "https://arxiv.org/abs/2608.02685",
+  "pdf_url": "https://arxiv.org/pdf/2608.02685",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W7172529949.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W7172529949.grobid-xml"
+ },
+ "referenced_works_count": 53,
+ "referenced_works": [
+  "https://openalex.org/W1592081868",
+  "https://openalex.org/W1984080818",
+  "https://openalex.org/W2007267771",
+  "https://openalex.org/W2040915209",
+  "https://openalex.org/W2084007633",
+  "https://openalex.org/W2108769867",
+  "https://openalex.org/W2121668868",
+  "https://openalex.org/W2126728600",
+  "https://openalex.org/W2139092060",
+  "https://openalex.org/W2148854374",
+  "https://openalex.org/W2167626029",
+  "https://openalex.org/W2169090130",
+  "https://openalex.org/W2347053969",
+  "https://openalex.org/W2733244695",
+  "https://openalex.org/W2795038878",
+  "https://openalex.org/W2890081359",
+  "https://openalex.org/W2901474647",
+  "https://openalex.org/W2911227954",
+  "https://openalex.org/W3006568433",
+  "https://openalex.org/W3007607785",
+  "https://openalex.org/W3080820911",
+  "https://openalex.org/W3118272412",
+  "https://openalex.org/W3124701440",
+  "https://openalex.org/W3161853930",
+  "https://openalex.org/W3215914541",
+  "https://openalex.org/W4226254681",
+  "https://openalex.org/W4235786747",
+  "https://openalex.org/W4240966066",
+  "https://openalex.org/W4251460506",
+  "https://openalex.org/W4283155630",
+  "https://openalex.org/W4308643152",
+  "https://openalex.org/W4389518805",
+  "https://openalex.org/W4389518953",
+  "https://openalex.org/W4392822190",
+  "https://openalex.org/W4400337927",
+  "https://openalex.org/W4400608520",
+  "https://openalex.org/W4410313682",
+  "https://openalex.org/W4411449940",
+  "https://openalex.org/W4412944213",
+  "https://openalex.org/W4413349716",
+  "https://openalex.org/W4414887410",
+  "https://openalex.org/W4415746174",
+  "https://openalex.org/W7103754783",
+  "https://openalex.org/W7128715130",
+  "https://openalex.org/W7140294178",
+  "https://openalex.org/W7150868353",
+  "https://openalex.org/W7160433137",
+  "https://openalex.org/W7161138927",
+  "https://openalex.org/W7164012646",
+  "https://openalex.org/W7164858004",
+  "https://openalex.org/W7167571499",
+  "https://openalex.org/W7167688715",
+  "https://openalex.org/W7167888896"
+ ],
+ "related_works": [
+  "https://openalex.org/W7171938800",
+  "https://openalex.org/W7213516748",
+  "https://openalex.org/W7223022523",
+  "https://openalex.org/W7220718463",
+  "https://openalex.org/W7166577485",
+  "https://openalex.org/W7168500273",
+  "https://openalex.org/W7171925781",
+  "https://openalex.org/W7171959709",
+  "https://openalex.org/W7126075952",
+  "https://openalex.org/W7221068657"
+ ],
+ "abstract_inverted_index": {
+  "Coding-agent": [
+   0
+  ],
+  "benchmarks": [
+   1
+  ],
+  "increasingly": [
+   2
+  ],
+  "cover": [
+   3
+  ],
+  "long-horizon,": [
+   4
+  ],
+  "end-to-end,": [
+   5
+  ],
+  "and": [
+   6,
+   49,
+   68,
+   128,
+   173,
+   200
+  ],
+  "interactive": [
+   7
+  ],
+  "development,": [
+   8
+  ],
+  "but": [
+   9,
+   33
+  ],
+  "typically": [
+   10
+  ],
+  "retain": [
+   11
+  ],
+  "one": [
+   12,
+   28
+  ],
+  "requested": [
+   13
+  ],
+  "outcome": [
+   14
+  ],
+  "or": [
+   15
+  ],
+  "a": [
+   16,
+   24,
+   31,
+   70,
+   78,
+   190
+  ],
+  "fixed": [
+   17
+  ],
+  "change": [
+   18
+  ],
+  "sequence.": [
+   19
+  ],
+  "Sequential": [
+   20
+  ],
+  "policies": [
+   21
+  ],
+  "can": [
+   22,
+   41
+  ],
+  "process": [
+   23
+  ],
+  "pull-request": [
+   25
+  ],
+  "(PR)": [
+   26
+  ],
+  "queue": [
+   27,
+   191
+  ],
+  "candidate": [
+   29,
+   87
+  ],
+  "at": [
+   30
+  ],
+  "time,": [
+   32
+  ],
+  "when": [
+   34
+  ],
+  "queued": [
+   35
+  ],
+  "PRs": [
+   36,
+   88
+  ],
+  "interact,": [
+   37
+  ],
+  "maximizing": [
+   38
+  ],
+  "safe": [
+   39,
+   72,
+   116,
+   126
+  ],
+  "delivery": [
+   40,
+   127,
+   146
+  ],
+  "require": [
+   42
+  ],
+  "jointly": [
+   43
+  ],
+  "deciding": [
+   44
+  ],
+  "which": [
+   45,
+   60
+  ],
+  "changes": [
+   46
+  ],
+  "to": [
+   47,
+   198
+  ],
+  "merge": [
+   48,
+   137
+  ],
+  "in": [
+   50,
+   59,
+   74
+  ],
+  "what": [
+   51
+  ],
+  "order.": [
+   52
+  ],
+  "We": [
+   53
+  ],
+  "introduce": [
+   54
+  ],
+  "BulkPR-Bench,": [
+   55
+  ],
+  "an": [
+   56,
+   61,
+   109
+  ],
+  "executable": [
+   57,
+   75
+  ],
+  "benchmark": [
+   58
+  ],
+  "agent": [
+   62
+  ],
+  "must": [
+   63
+  ],
+  "recover": [
+   64
+  ],
+  "consequential": [
+   65
+  ],
+  "PR": [
+   66
+  ],
+  "relations": [
+   67,
+   207
+  ],
+  "return": [
+   69
+  ],
+  "large": [
+   71
+  ],
+  "subset": [
+   73
+  ],
+  "order": [
+   76
+  ],
+  "under": [
+   77
+  ],
+  "rolling-release": [
+   79
+  ],
+  "protocol.": [
+   80
+  ],
+  "The": [
+   81
+  ],
+  "suite": [
+   82
+  ],
+  "contains": [
+   83
+  ],
+  "581": [
+   84
+  ],
+  "newly": [
+   85
+  ],
+  "authored": [
+   86
+  ],
+  "on": [
+   89,
+   213
+  ],
+  "frozen": [
+   90
+  ],
+  "snapshots": [
+   91
+  ],
+  "of": [
+   92,
+   147,
+   185
+  ],
+  "18": [
+   93
+  ],
+  "real": [
+   94
+  ],
+  "repositories.": [
+   95
+  ],
+  "Registered": [
+   96
+  ],
+  "state-by-state": [
+   97
+  ],
+  "repository": [
+   98
+  ],
+  "execution,": [
+   99
+  ],
+  "including": [
+   100
+  ],
+  "hidden": [
+   101
+  ],
+  "safety": [
+   102
+  ],
+  "checks,": [
+   103
+  ],
+  "validates": [
+   104
+  ],
+  "the": [
+   105,
+   114,
+   135,
+   148,
+   153,
+   161,
+   167,
+   179,
+   205
+  ],
+  "gold": [
+   106,
+   206
+  ],
+  "relation": [
+   107,
+   132,
+   214
+  ],
+  "graph;": [
+   108
+  ],
+  "exact": [
+   110
+  ],
+  "oracle": [
+   111
+  ],
+  "then": [
+   112
+  ],
+  "computes": [
+   113
+  ],
+  "largest": [
+   115
+  ],
+  "subset.": [
+   117
+  ],
+  "Our": [
+   118
+  ],
+  "primary": [
+   119,
+   155
+  ],
+  "metric,": [
+   120
+  ],
+  "Relational": [
+   121
+  ],
+  "Delivery": [
+   122
+  ],
+  "Score": [
+   123
+  ],
+  "(RDS),": [
+   124
+  ],
+  "scores": [
+   125
+  ],
+  "correct": [
+   129
+  ],
+  "rejection": [
+   130
+  ],
+  "over": [
+   131
+  ],
+  "groups": [
+   133,
+   215
+  ],
+  "from": [
+   134,
+   196
+  ],
+  "realized": [
+   136,
+   149
+  ],
+  "trace;": [
+   138
+  ],
+  "Global": [
+   139
+  ],
+  "Safety-Gated": [
+   140
+  ],
+  "Yield": [
+   141
+  ],
+  "(Global-SGY)": [
+   142
+  ],
+  "separately": [
+   143
+  ],
+  "measures": [
+   144
+  ],
+  "strict": [
+   145
+  ],
+  "whole-queue": [
+   150,
+   223
+  ],
+  "plan.": [
+   151
+  ],
+  "Under": [
+   152
+  ],
+  "buffered": [
+   154
+  ],
+  "protocol": [
+   156
+  ],
+  "with": [
+   157,
+   176,
+   204
+  ],
+  "batch": [
+   158
+  ],
+  "size": [
+   159
+  ],
+  "$K=32$,": [
+   160
+  ],
+  "three": [
+   162
+  ],
+  "highest": [
+   163
+  ],
+  "RDS": [
+   164
+  ],
+  "estimates": [
+   165
+  ],
+  "among": [
+   166
+  ],
+  "six": [
+   168
+  ],
+  "models": [
+   169
+  ],
+  "are": [
+   170
+  ],
+  "66.6%,": [
+   171
+  ],
+  "62.0%,": [
+   172
+  ],
+  "57.9%,": [
+   174
+  ],
+  "compared": [
+   175
+  ],
+  "53.1%": [
+   177
+  ],
+  "for": [
+   178
+  ],
+  "strongest": [
+   180
+  ],
+  "sequential": [
+   181
+  ],
+  "baseline.": [
+   182
+  ],
+  "Only": [
+   183
+  ],
+  "8": [
+   184
+  ],
+  "324": [
+   186
+  ],
+  "model": [
+   187
+  ],
+  "runs": [
+   188,
+   202
+  ],
+  "complete": [
+   189
+  ],
+  "exactly.": [
+   192
+  ],
+  "Critical-relation": [
+   193
+  ],
+  "recall": [
+   194
+  ],
+  "ranges": [
+   195
+  ],
+  "35.2%": [
+   197
+  ],
+  "57.7%,": [
+   199
+  ],
+  "diagnostic": [
+   201
+  ],
+  "supplied": [
+   203
+  ],
+  "show": [
+   208
+  ],
+  "substantial": [
+   209
+  ],
+  "remaining": [
+   210
+  ],
+  "headroom.": [
+   211
+  ],
+  "Gains": [
+   212
+  ],
+  "therefore": [
+   216
+  ],
+  "do": [
+   217
+  ],
+  "not": [
+   218
+  ],
+  "yet": [
+   219
+  ],
+  "translate": [
+   220
+  ],
+  "into": [
+   221
+  ],
+  "dependable": [
+   222
+  ],
+  "governance.": [
+   224
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7172529949",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-24T14:10:38.155754",
+ "created_date": "2026-08-06T00:00:00"
+}

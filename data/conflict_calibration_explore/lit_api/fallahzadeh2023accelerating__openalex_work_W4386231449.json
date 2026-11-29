@@ -1,0 +1,1319 @@
+{
+ "id": "https://openalex.org/W4386231449",
+ "doi": "https://doi.org/10.1145/3611643.3616255",
+ "title": "Accelerating Continuous Integration with Parallel Batch Testing",
+ "display_name": "Accelerating Continuous Integration with Parallel Batch Testing",
+ "alternate_titles": [],
+ "publication_year": 2023,
+ "publication_date": "2023-11-30",
+ "ids": {
+  "openalex": "https://openalex.org/W4386231449",
+  "doi": "https://doi.org/10.1145/3611643.3616255",
+  "arxiv": "https://arxiv.org/abs/2308.13129"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1145/3611643.3616255",
+  "doi": "https://doi.org/10.1145/3611643.3616255",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3611643.3616255",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616255",
+  "source": {
+   "id": "https://openalex.org/S4363608883",
+   "display_name": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4389162688",
+   "display_name": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4386231449",
+  "https://openalex.org/W4389162688"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "crossref",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616255",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5058196688",
+    "display_name": "Emad Fallahzadeh",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-5024-4868",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-5024-4868"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60158472",
+     "display_name": "Concordia University",
+     "ror": "https://ror.org/0420zvk78",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Emad Fallahzadeh",
+   "raw_affiliation_strings": [
+    "Concordia University, Montreal, Canada"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0005-5024-4868",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Concordia University, Montreal, Canada",
+     "institution_ids": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5077997651",
+    "display_name": "Amir Hossein Bavand",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4913-6729",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4913-6729"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60158472",
+     "display_name": "Concordia University",
+     "ror": "https://ror.org/0420zvk78",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Amir Hossein Bavand",
+   "raw_affiliation_strings": [
+    "Concordia University, Montreal, Canada"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-4913-6729",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Concordia University, Montreal, Canada",
+     "institution_ids": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5020289098",
+    "display_name": "Peter C. Rigby",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1137-4297",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1137-4297"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60158472",
+     "display_name": "Concordia University",
+     "ror": "https://ror.org/0420zvk78",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Peter C. Rigby",
+   "raw_affiliation_strings": [
+    "Concordia University, Montreal, Canada"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-1137-4297",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Concordia University, Montreal, Canada",
+     "institution_ids": [
+      "https://openalex.org/I60158472"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I60158472"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 2.0876,
+ "has_fulltext": true,
+ "cited_by_count": 16,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.89393047,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 86,
+  "max": 98
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "55",
+  "last_page": "67"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10743",
+  "display_name": "Software Testing and Debugging Techniques",
+  "score": 0.8955000042915344,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1712",
+   "display_name": "Software"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10743",
+   "display_name": "Software Testing and Debugging Techniques",
+   "score": 0.8955000042915344,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1712",
+    "display_name": "Software"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.09790000319480896,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12127",
+   "display_name": "Software System Performance and Reliability",
+   "score": 0.002899999963119626,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/continuous-integration",
+   "display_name": "continuous integration",
+   "score": 0.9959999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/parallel-testing",
+   "display_name": "parallel testing",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/feedback-timing",
+   "display_name": "feedback timing",
+   "score": 0.8709999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/test-optimization",
+   "display_name": "test optimization",
+   "score": 0.4790000021457672
+  },
+  {
+   "id": "https://openalex.org/keywords/chrome",
+   "display_name": "Chrome",
+   "score": 0.3659999966621399
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.8409276008605957
+  },
+  {
+   "id": "https://openalex.org/C111335779",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454686",
+   "display_name": "Reduction (mathematics)",
+   "level": 2,
+   "score": 0.6944153904914856
+  },
+  {
+   "id": "https://openalex.org/C160403385",
+   "wikidata": "https://www.wikidata.org/wiki/Q220543",
+   "display_name": "Queue",
+   "level": 2,
+   "score": 0.5602103471755981
+  },
+  {
+   "id": "https://openalex.org/C161821725",
+   "wikidata": "https://www.wikidata.org/wiki/Q917415",
+   "display_name": "Regression testing",
+   "level": 5,
+   "score": 0.48077529668807983
+  },
+  {
+   "id": "https://openalex.org/C182365436",
+   "wikidata": "https://www.wikidata.org/wiki/Q50701",
+   "display_name": "Variable (mathematics)",
+   "level": 2,
+   "score": 0.47309353947639465
+  },
+  {
+   "id": "https://openalex.org/C128942645",
+   "wikidata": "https://www.wikidata.org/wiki/Q1568346",
+   "display_name": "Test case",
+   "level": 3,
+   "score": 0.45985159277915955
+  },
+  {
+   "id": "https://openalex.org/C2777267654",
+   "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+   "display_name": "Test (biology)",
+   "level": 2,
+   "score": 0.43740314245224
+  },
+  {
+   "id": "https://openalex.org/C2989134064",
+   "wikidata": "https://www.wikidata.org/wiki/Q288510",
+   "display_name": "Execution time",
+   "level": 2,
+   "score": 0.43710771203041077
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.37362921237945557
+  },
+  {
+   "id": "https://openalex.org/C173608175",
+   "wikidata": "https://www.wikidata.org/wiki/Q232661",
+   "display_name": "Parallel computing",
+   "level": 1,
+   "score": 0.3658626079559326
+  },
+  {
+   "id": "https://openalex.org/C79403827",
+   "wikidata": "https://www.wikidata.org/wiki/Q3988",
+   "display_name": "Real-time computing",
+   "level": 1,
+   "score": 0.36044156551361084
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.17825078964233398
+  },
+  {
+   "id": "https://openalex.org/C529173508",
+   "wikidata": "https://www.wikidata.org/wiki/Q638608",
+   "display_name": "Software development",
+   "level": 3,
+   "score": 0.16405373811721802
+  },
+  {
+   "id": "https://openalex.org/C199360897",
+   "wikidata": "https://www.wikidata.org/wiki/Q9143",
+   "display_name": "Programming language",
+   "level": 1,
+   "score": 0.14032724499702454
+  },
+  {
+   "id": "https://openalex.org/C119857082",
+   "wikidata": "https://www.wikidata.org/wiki/Q2539",
+   "display_name": "Machine learning",
+   "level": 1,
+   "score": 0.09666591882705688
+  },
+  {
+   "id": "https://openalex.org/C152877465",
+   "wikidata": "https://www.wikidata.org/wiki/Q208042",
+   "display_name": "Regression analysis",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C151730666",
+   "wikidata": "https://www.wikidata.org/wiki/Q7205",
+   "display_name": "Paleontology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C134306372",
+   "wikidata": "https://www.wikidata.org/wiki/Q7754",
+   "display_name": "Mathematical analysis",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C186846655",
+   "wikidata": "https://www.wikidata.org/wiki/Q3398377",
+   "display_name": "Software construction",
+   "level": 4,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1145/3611643.3616255",
+   "doi": "https://doi.org/10.1145/3611643.3616255",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1145/3611643.3616255",
+   "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616255",
+   "source": {
+    "id": "https://openalex.org/S4363608883",
+    "display_name": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319798",
+    "host_organization_name": "Association for Computing Machinery",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319798"
+    ],
+    "host_organization_lineage_names": [
+     "Association for Computing Machinery"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+   "raw_type": "proceedings-article"
+  },
+  {
+   "id": "pmh:oai:arXiv.org:2308.13129",
+   "doi": "https://doi.org/10.48550/arxiv.2308.13129",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2308.13129",
+   "pdf_url": "https://arxiv.org/pdf/2308.13129",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1145/3611643.3616255",
+  "doi": "https://doi.org/10.1145/3611643.3616255",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3611643.3616255",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616255",
+  "source": {
+   "id": "https://openalex.org/S4363608883",
+   "display_name": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+  "raw_type": "proceedings-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G606287896",
+   "display_name": "Mining Software Test Histories to Identify Flaky Tests and Model Commit Failure Risk",
+   "funder_award_id": "rgpin-2020-06807",
+   "funder_id": "https://openalex.org/F4320334593",
+   "funder_display_name": "Natural Sciences and Engineering Research Council of Canada"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321588",
+   "display_name": "Concordia University",
+   "ror": "https://ror.org/0420zvk78"
+  },
+  {
+   "id": "https://openalex.org/F4320334593",
+   "display_name": "Natural Sciences and Engineering Research Council of Canada",
+   "ror": "https://ror.org/01h531d29"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4386231449.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4386231449.grobid-xml"
+ },
+ "referenced_works_count": 63,
+ "referenced_works": [
+  "https://openalex.org/W1975680434",
+  "https://openalex.org/W1991292921",
+  "https://openalex.org/W1999673860",
+  "https://openalex.org/W2040923543",
+  "https://openalex.org/W2095354281",
+  "https://openalex.org/W2098185971",
+  "https://openalex.org/W2100502494",
+  "https://openalex.org/W2104942599",
+  "https://openalex.org/W2110068396",
+  "https://openalex.org/W2119773488",
+  "https://openalex.org/W2143470595",
+  "https://openalex.org/W2145386371",
+  "https://openalex.org/W2153342620",
+  "https://openalex.org/W2155024733",
+  "https://openalex.org/W2161538570",
+  "https://openalex.org/W2162045655",
+  "https://openalex.org/W2306253114",
+  "https://openalex.org/W2548179123",
+  "https://openalex.org/W2589663975",
+  "https://openalex.org/W2726948491",
+  "https://openalex.org/W2767352876",
+  "https://openalex.org/W2772064075",
+  "https://openalex.org/W2777228436",
+  "https://openalex.org/W2792622352",
+  "https://openalex.org/W2807786268",
+  "https://openalex.org/W2886643449",
+  "https://openalex.org/W2897352130",
+  "https://openalex.org/W2900453375",
+  "https://openalex.org/W2914489208",
+  "https://openalex.org/W2951170114",
+  "https://openalex.org/W2955364532",
+  "https://openalex.org/W2967325635",
+  "https://openalex.org/W3001461005",
+  "https://openalex.org/W3014285936",
+  "https://openalex.org/W3015929788",
+  "https://openalex.org/W3037748528",
+  "https://openalex.org/W3046288982",
+  "https://openalex.org/W3080853733",
+  "https://openalex.org/W3091592993",
+  "https://openalex.org/W3095252018",
+  "https://openalex.org/W3118614203",
+  "https://openalex.org/W3124882526",
+  "https://openalex.org/W3152301934",
+  "https://openalex.org/W3162465489",
+  "https://openalex.org/W3173964521",
+  "https://openalex.org/W3205588511",
+  "https://openalex.org/W3216109844",
+  "https://openalex.org/W3216180498",
+  "https://openalex.org/W4205200396",
+  "https://openalex.org/W4212861581",
+  "https://openalex.org/W4220838790",
+  "https://openalex.org/W4224238089",
+  "https://openalex.org/W4229023035",
+  "https://openalex.org/W4243127898",
+  "https://openalex.org/W4245116308",
+  "https://openalex.org/W4283071959",
+  "https://openalex.org/W4283080616",
+  "https://openalex.org/W4285251253",
+  "https://openalex.org/W4285734659",
+  "https://openalex.org/W4287832329",
+  "https://openalex.org/W4293083731",
+  "https://openalex.org/W4311349067",
+  "https://openalex.org/W4317381205"
+ ],
+ "related_works": [
+  "https://openalex.org/W7001293159",
+  "https://openalex.org/W7064051221",
+  "https://openalex.org/W4404860113",
+  "https://openalex.org/W3152301934",
+  "https://openalex.org/W2767352876",
+  "https://openalex.org/W3195404945",
+  "https://openalex.org/W3216180498",
+  "https://openalex.org/W7043718895",
+  "https://openalex.org/W3201977969",
+  "https://openalex.org/W2967325635"
+ ],
+ "abstract_inverted_index": {
+  "Continuous": [
+   0
+  ],
+  "integration": [
+   1
+  ],
+  "at": [
+   2
+  ],
+  "scale": [
+   3
+  ],
+  "is": [
+   4,
+   27,
+   265
+  ],
+  "costly": [
+   5
+  ],
+  "but": [
+   6,
+   31
+  ],
+  "essential": [
+   7
+  ],
+  "to": [
+   8,
+   21,
+   57,
+   94,
+   128,
+   165,
+   169,
+   184,
+   196,
+   207,
+   221,
+   232,
+   241,
+   251
+  ],
+  "software": [
+   9
+  ],
+  "development.": [
+   10
+  ],
+  "Various": [
+   11
+  ],
+  "test": [
+   12,
+   16,
+   44,
+   100,
+   115,
+   141,
+   148,
+   154
+  ],
+  "optimization": [
+   13
+  ],
+  "techniques": [
+   14
+  ],
+  "including": [
+   15
+  ],
+  "selection": [
+   17
+  ],
+  "and": [
+   18,
+   46,
+   63,
+   72,
+   112,
+   125,
+   132,
+   176,
+   200,
+   225,
+   239
+  ],
+  "prioritization": [
+   19
+  ],
+  "aim": [
+   20
+  ],
+  "reduce": [
+   22,
+   242
+  ],
+  "the": [
+   23,
+   59,
+   81,
+   85,
+   152,
+   171,
+   189,
+   211,
+   214,
+   243,
+   253
+  ],
+  "cost.": [
+   24
+  ],
+  "Test": [
+   25
+  ],
+  "batching": [
+   26,
+   45
+  ],
+  "an": [
+   28
+  ],
+  "effective": [
+   29
+  ],
+  "alternative,": [
+   30
+  ],
+  "overlooked": [
+   32
+  ],
+  "technique.": [
+   33
+  ],
+  "This": [
+   34
+  ],
+  "study": [
+   35,
+   58
+  ],
+  "evaluates": [
+   36
+  ],
+  "parallelization\u2019s": [
+   37
+  ],
+  "effect": [
+   38
+  ],
+  "by": [
+   39
+  ],
+  "adjusting": [
+   40
+  ],
+  "machine": [
+   41,
+   64
+  ],
+  "count": [
+   42,
+   65
+  ],
+  "for": [
+   43,
+   268
+  ],
+  "introduces": [
+   47
+  ],
+  "two": [
+   48
+  ],
+  "novel": [
+   49
+  ],
+  "approaches.": [
+   50
+  ],
+  "We": [
+   51,
+   69,
+   87,
+   234
+  ],
+  "establish": [
+   52
+  ],
+  "TestAll": [
+   53
+  ],
+  "as": [
+   54,
+   146
+  ],
+  "a": [
+   55,
+   96,
+   137,
+   158,
+   178
+  ],
+  "baseline": [
+   56
+  ],
+  "impact": [
+   60,
+   139,
+   261
+  ],
+  "of": [
+   61,
+   140,
+   161,
+   182,
+   205,
+   213,
+   230
+  ],
+  "parallelism": [
+   62
+  ],
+  "on": [
+   66,
+   80,
+   143,
+   262
+  ],
+  "feedback": [
+   67,
+   121,
+   144,
+   174,
+   192,
+   217,
+   263
+  ],
+  "time.": [
+   68
+  ],
+  "re-evaluate": [
+   70
+  ],
+  "ConstantBatching": [
+   71
+  ],
+  "introduce": [
+   73
+  ],
+  "DynamicBatching,": [
+   74
+  ],
+  "which": [
+   75
+  ],
+  "adapts": [
+   76
+  ],
+  "batch": [
+   77,
+   97,
+   159
+  ],
+  "size": [
+   78,
+   160
+  ],
+  "based": [
+   79
+  ],
+  "remaining": [
+   82
+  ],
+  "changes": [
+   83
+  ],
+  "in": [
+   84
+  ],
+  "queue.": [
+   86,
+   155
+  ],
+  "also": [
+   88,
+   266
+  ],
+  "propose": [
+   89
+  ],
+  "TestCaseBatching,": [
+   90
+  ],
+  "enabling": [
+   91
+  ],
+  "new": [
+   92
+  ],
+  "builds": [
+   93
+  ],
+  "join": [
+   95
+  ],
+  "before": [
+   98
+  ],
+  "full": [
+   99
+  ],
+  "execution,": [
+   101
+  ],
+  "thus": [
+   102
+  ],
+  "speeding": [
+   103
+  ],
+  "up": [
+   104,
+   164,
+   183,
+   195,
+   206,
+   220,
+   231
+  ],
+  "continuous": [
+   105
+  ],
+  "integration.": [
+   106
+  ],
+  "Our": [
+   107
+  ],
+  "evaluations": [
+   108
+  ],
+  "utilize": [
+   109
+  ],
+  "Ericsson\u2019s": [
+   110
+  ],
+  "results": [
+   111,
+   135
+  ],
+  "276": [
+   113
+  ],
+  "million": [
+   114
+  ],
+  "outcomes": [
+   116
+  ],
+  "from": [
+   117
+  ],
+  "open-source": [
+   118
+  ],
+  "Chrome,": [
+   119
+  ],
+  "assessing": [
+   120
+  ],
+  "time,": [
+   122,
+   145
+  ],
+  "execution": [
+   123,
+   180,
+   203,
+   228
+  ],
+  "reduction,": [
+   124
+  ],
+  "providing": [
+   126
+  ],
+  "access": [
+   127
+  ],
+  "Chrome": [
+   129
+  ],
+  "project": [
+   130
+  ],
+  "scripts": [
+   131
+  ],
+  "data.": [
+   133
+  ],
+  "The": [
+   134
+  ],
+  "reveal": [
+   136
+  ],
+  "non-linear": [
+   138
+  ],
+  "parallelization": [
+   142
+  ],
+  "each": [
+   147
+  ],
+  "delay": [
+   149
+  ],
+  "compounds": [
+   150
+  ],
+  "across": [
+   151
+  ],
+  "entire": [
+   153
+  ],
+  "ConstantBatching,": [
+   156
+  ],
+  "with": [
+   157,
+   194,
+   219
+  ],
+  "4,": [
+   162
+  ],
+  "utilizes": [
+   163
+  ],
+  "72%": [
+   166
+  ],
+  "fewer": [
+   167,
+   198,
+   223
+  ],
+  "machines": [
+   168,
+   199,
+   224,
+   246,
+   258
+  ],
+  "maintain": [
+   170
+  ],
+  "actual": [
+   172,
+   190,
+   215
+  ],
+  "average": [
+   173,
+   191,
+   216
+  ],
+  "time": [
+   175,
+   193,
+   218,
+   264
+  ],
+  "provides": [
+   177
+  ],
+  "constant": [
+   179
+  ],
+  "reduction": [
+   181,
+   204,
+   229
+  ],
+  "75%.": [
+   185
+  ],
+  "Similarly,": [
+   186
+  ],
+  "DynamicBatching": [
+   187,
+   238
+  ],
+  "maintains": [
+   188
+  ],
+  "91%": [
+   197
+  ],
+  "exhibits": [
+   201
+  ],
+  "variable": [
+   202,
+   227
+  ],
+  "99%.": [
+   208
+  ],
+  "TestCaseBatching": [
+   209,
+   240
+  ],
+  "holds": [
+   210
+  ],
+  "line": [
+   212
+  ],
+  "81%": [
+   222
+  ],
+  "demonstrates": [
+   226
+  ],
+  "67%.": [
+   233
+  ],
+  "recommend": [
+   235
+  ],
+  "practitioners": [
+   236
+  ],
+  "use": [
+   237
+  ],
+  "required": [
+   244
+  ],
+  "testing": [
+   245
+  ],
+  "efficiently.": [
+   247
+  ],
+  "Analyzing": [
+   248
+  ],
+  "historical": [
+   249
+  ],
+  "data": [
+   250
+  ],
+  "find": [
+   252
+  ],
+  "threshold": [
+   254
+  ],
+  "where": [
+   255
+  ],
+  "adding": [
+   256
+  ],
+  "more": [
+   257
+  ],
+  "has": [
+   259
+  ],
+  "minimal": [
+   260
+  ],
+  "crucial": [
+   267
+  ],
+  "resource-effective": [
+   269
+  ],
+  "testing.": [
+   270
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386231449",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-24T14:10:38.155754",
+ "created_date": "2023-08-29T00:00:00"
+}

@@ -1,0 +1,707 @@
+{
+ "pr": 64910,
+ "pr_head": "52ec0a598f63b95b1c661423c56cf1e4d63c70f5",
+ "queue_parent": "565a5ec6b94ac7890996e6031355555a71fc9a0f",
+ "merge_base": "538671d3cc2dc1fa292dbb00185d3cdbef9aa73b",
+ "merge_base_date": "2026-10-21T00:25:46Z",
+ "ahead_by": 79,
+ "files": [
+  ".dprint.jsonc",
+  ".editorconfig",
+  ".git-blame-ignore-revs",
+  ".gitattributes",
+  ".github/copilot-instructions.md",
+  ".github/pull_request_template.md",
+  ".github/skills/compiler-and-fourslash-tests/SKILL.md",
+  ".github/skills/mcfly/SKILL.md",
+  ".github/skills/security-report-check/SKILL.md",
+  ".github/workflows/ci.yml",
+  ".github/workflows/codeql.yml",
+  ".github/workflows/scorecard.yml",
+  ".gitignore",
+  ".vscode/settings.template.json",
+  ".vscode/tasks.json",
+  "CONTRIBUTING.md",
+  "Herebyfile.mjs",
+  "LICENSE.txt",
+  "NOTICE.txt",
+  "README.md",
+  "package-lock.json",
+  "package.json",
+  "packages/typescript-wasip1-wasm/README.md",
+  "packages/typescript-wasip1-wasm/package.json",
+  "packages/typescript-wasip1-wasm/src/index.ts",
+  "packages/typescript-wasip1-wasm/tsconfig.json",
+  "packages/typescript/README.md",
+  "packages/typescript/enums/caseSensitivity.d.ts",
+  "packages/typescript/enums/caseSensitivity.js",
+  "packages/typescript/enums/characterCodes.d.ts",
+  "packages/typescript/enums/characterCodes.js",
+  "packages/typescript/enums/checkFlags.d.ts",
+  "packages/typescript/enums/checkFlags.js",
+  "packages/typescript/enums/commentDirectiveType.d.ts",
+  "packages/typescript/enums/commentDirectiveType.js",
+  "packages/typescript/enums/completionItemKind.d.ts",
+  "packages/typescript/enums/completionItemKind.js",
+  "packages/typescript/enums/diagnosticCategory.d.ts",
+  "packages/typescript/enums/diagnosticCategory.js",
+  "packages/typescript/enums/diagnosticDirectivePolicy.d.ts",
+  "packages/typescript/enums/diagnosticDirectivePolicy.js",
+  "packages/typescript/enums/elementFlags.d.ts",
+  "packages/typescript/enums/elementFlags.js",
+  "packages/typescript/enums/emitOnly.d.ts",
+  "packages/typescript/enums/emitOnly.js",
+  "packages/typescript/enums/indexKind.d.ts",
+  "packages/typescript/enums/indexKind.js",
+  "packages/typescript/enums/internalSymbolName.d.ts",
+  "packages/typescript/enums/internalSymbolName.js",
+  "packages/typescript/enums/jsDeclarationKind.d.ts",
+  "packages/typescript/enums/jsDeclarationKind.js",
+  "packages/typescript/enums/jsxEmit.d.ts",
+  "packages/typescript/enums/jsxEmit.js",
+  "packages/typescript/enums/languageVariant.d.ts",
+  "packages/typescript/enums/languageVariant.js",
+  "packages/typescript/enums/modifierFlags.d.ts",
+  "packages/typescript/enums/modifierFlags.js",
+  "packages/typescript/enums/moduleDetectionKind.d.ts",
+  "packages/typescript/enums/moduleDetectionKind.js",
+  "packages/typescript/enums/moduleKind.d.ts",
+  "packages/typescript/enums/moduleKind.js",
+  "packages/typescript/enums/moduleResolutionKind.d.ts",
+  "packages/typescript/enums/moduleResolutionKind.js",
+  "packages/typescript/enums/newLineKind.d.ts",
+  "packages/typescript/enums/newLineKind.js",
+  "packages/typescript/enums/nodeBuilderFlags.d.ts",
+  "packages/typescript/enums/nodeBuilderFlags.js",
+  "packages/typescript/enums/nodeFlags.d.ts",
+  "packages/typescript/enums/nodeFlags.js",
+  "packages/typescript/enums/objectFlags.d.ts",
+  "packages/typescript/enums/objectFlags.js",
+  "packages/typescript/enums/outerExpressionKinds.d.ts",
+  "packages/typescript/enums/outerExpressionKinds.js",
+  "packages/typescript/enums/regularExpressionFlags.d.ts",
+  "packages/typescript/enums/regularExpressionFlags.js",
+  "packages/typescript/enums/scriptKind.d.ts",
+  "packages/typescript/enums/scriptKind.js",
+  "packages/typescript/enums/scriptTarget.d.ts",
+  "packages/typescript/enums/scriptTarget.js",
+  "packages/typescript/enums/signatureFlags.d.ts",
+  "packages/typescript/enums/signatureFlags.js",
+  "packages/typescript/enums/signatureKind.d.ts",
+  "packages/typescript/enums/signatureKind.js",
+  "packages/typescript/enums/spanMapFeature.d.ts",
+  "packages/typescript/enums/spanMapFeature.js",
+  "packages/typescript/enums/spanMapFidelity.d.ts",
+  "packages/typescript/enums/spanMapFidelity.js",
+  "packages/typescript/enums/spanMapKind.d.ts",
+  "packages/typescript/enums/spanMapKind.js",
+  "packages/typescript/enums/symbolFlags.d.ts",
+  "packages/typescript/enums/symbolFlags.js",
+  "packages/typescript/enums/symbolOwnerKind.d.ts",
+  "packages/typescript/enums/symbolOwnerKind.js",
+  "packages/typescript/enums/syntaxKind.d.ts",
+  "packages/typescript/enums/syntaxKind.js",
+  "packages/typescript/enums/tokenFlags.d.ts",
+  "packages/typescript/enums/tokenFlags.js",
+  "packages/typescript/enums/typeFlags.d.ts",
+  "packages/typescript/enums/typeFlags.js",
+  "packages/typescript/enums/typeFormatFlags.d.ts",
+  "packages/typescript/enums/typeFormatFlags.js",
+  "packages/typescript/enums/typePredicateKind.d.ts",
+  "packages/typescript/enums/typePredicateKind.js",
+  "packages/typescript/lib/getExePath.d.ts",
+  "packages/typescript/lib/getExePath.js",
+  "packages/typescript/lib/tsc.js",
+  "packages/typescript/lib/version.cjs",
+  "packages/typescript/lib/version.d.cts",
+  "packages/typescript/package.json",
+  "packages/typescript/schemas/jsconfig.schema.json",
+  "packages/typescript/schemas/tsconfig.schema.json",
+  "packages/typescript/scripts/generate.ts",
+  "packages/typescript/scripts/generateSync.ts",
+  "packages/typescript/src/api/async/api.ts",
+  "packages/typescript/src/api/async/client.ts",
+  "packages/typescript/src/api/async/jsonrpc.ts",
+  "packages/typescript/src/api/async/transport.ts",
+  "packages/typescript/src/api/async/transportClient.ts",
+  "packages/typescript/src/api/async/types.ts",
+  "packages/typescript/src/api/compilerOptions.generated.ts",
+  "packages/typescript/src/api/diagnosticFormatter.ts",
+  "packages/typescript/src/api/fs.ts",
+  "packages/typescript/src/api/fsCallbacks.ts",
+  "packages/typescript/src/api/node/encoder.generated.ts",
+  "packages/typescript/src/api/node/encoder.ts",
+  "packages/typescript/src/api/node/msgpack.ts",
+  "packages/typescript/src/api/node/node.generated.ts",
+  "packages/typescript/src/api/node/node.infrastructure.ts",
+  "packages/typescript/src/api/node/node.ts",
+  "packages/typescript/src/api/node/protocol.generated.ts",
+  "packages/typescript/src/api/node/protocol.ts",
+  "packages/typescript/src/api/node/wtf8.ts",
+  "packages/typescript/src/api/nodeProcess.ts",
+  "packages/typescript/src/api/options.ts",
+  "packages/typescript/src/api/path.ts",
+  "packages/typescript/src/api/prepareCompilerOptions.generated.ts",
+  "packages/typescript/src/api/proto.generated.ts",
+  "packages/typescript/src/api/proto.ts",
+  "packages/typescript/src/api/sourceFileCache.ts",
+  "packages/typescript/src/api/sync/api.ts",
+  "packages/typescript/src/api/sync/client.ts",
+  "packages/typescript/src/api/sync/generatorSupport.ts",
+  "packages/typescript/src/api/sync/transport.ts",
+  "packages/typescript/src/api/sync/transportClient.ts",
+  "packages/typescript/src/api/sync/types.ts",
+  "packages/typescript/src/api/syncChannel.ts",
+  "packages/typescript/src/api/timing.ts",
+  "packages/typescript/src/api/timingDump.ts",
+  "packages/typescript/src/api/typedPaths.ts",
+  "packages/typescript/src/api/userPreferences.generated.ts",
+  "packages/typescript/src/ast/ast.generated.ts",
+  "packages/typescript/src/ast/ast.ts",
+  "packages/typescript/src/ast/astnav.ts",
+  "packages/typescript/src/ast/clone.ts",
+  "packages/typescript/src/ast/factory.generated.ts",
+  "packages/typescript/src/ast/index.ts",
+  "packages/typescript/src/ast/is.generated.ts",
+  "packages/typescript/src/ast/is.ts",
+  "packages/typescript/src/ast/jsdoc.ts",
+  "packages/typescript/src/ast/modifiers.ts",
+  "packages/typescript/src/ast/scanner.ts",
+  "packages/typescript/src/ast/spanMap.ts",
+  "packages/typescript/src/ast/utils.ts",
+  "packages/typescript/src/ast/visitor.generated.ts",
+  "packages/typescript/src/ast/visitor.ts",
+  "packages/typescript/src/internal/utils.ts",
+  "packages/typescript/src/vscode/extensionApi.ts",
+  "packages/typescript/src/vscode/moduleLoader.ts",
+  "packages/typescript/src/vscode/protocol.generated.ts",
+  "packages/typescript/src/wasm/index.ts",
+  "packages/typescript/src/wasm/transport.ts",
+  "packages/typescript/src/wasm/wasi.ts",
+  "packages/typescript/test/api-comparison.bench.ts",
+  "packages/typescript/test/api.bench.ts",
+  "packages/typescript/test/async/api.bench.ts",
+  "packages/typescript/test/async/api.test.ts",
+  "packages/typescript/test/async/api.testUtils.ts",
+  "packages/typescript/test/async/astnav.test.ts",
+  "packages/typescript/test/async/transport.test.ts",
+  "packages/typescript/test/browser/smoke.test.ts",
+  "packages/typescript/test/diagnosticFormatter.test.ts",
+  "packages/typescript/test/encoder.test.ts",
+  "packages/typescript/test/generators/api.bench.ts",
+  "packages/typescript/test/nodelist.bench.ts",
+  "packages/typescript/test/path.test.ts",
+  "packages/typescript/test/proto.test.ts",
+  "packages/typescript/test/scanner.test.ts",
+  "packages/typescript/test/spanMap.test.ts",
+  "packages/typescript/test/sync/api-generators.test.ts",
+  "packages/typescript/test/sync/api.bench.ts",
+  "packages/typescript/test/sync/api.test.ts",
+  "packages/typescript/test/sync/api.testUtils.ts",
+  "packages/typescript/test/sync/ast.bench.ts",
+  "packages/typescript/test/sync/ast.test.ts",
+  "packages/typescript/test/sync/astnav.test.ts",
+  "packages/typescript/test/sync/shutdown.test.ts",
+  "packages/typescript/test/sync/transport.test.ts",
+  "packages/typescript/test/sync/wasm.test.ts",
+  "packages/typescript/test/testUtils.ts",
+  "packages/typescript/test/timingDump.test.ts",
+  "packages/typescript/test/types.d.ts",
+  "packages/typescript/test/version.test.ts",
+  "packages/typescript/test/wasm.ts",
+  "packages/typescript/test/wtf8.test.ts",
+  "packages/vscode-typescript-nightly/LICENSE",
+  "packages/vscode-typescript/LICENSE",
+  "packages/vscode-typescript/package.json",
+  "packages/vscode-typescript/src/activeJsTsEditorTracker.ts",
+  "packages/vscode-typescript/src/client.ts",
+  "packages/vscode-typescript/src/commands.ts",
+  "packages/vscode-typescript/src/configurationMiddleware.ts",
+  "packages/vscode-typescript/src/contentMapperContributions.ts",
+  "packages/vscode-typescript/src/experimentationService.ts",
+  "packages/vscode-typescript/src/extension.ts",
+  "packages/vscode-typescript/src/extension.web.ts",
+  "packages/vscode-typescript/src/extensionIds.ts",
+  "packages/vscode-typescript/src/languageFeatures/documentHighlight.ts",
+  "packages/vscode-typescript/src/languageFeatures/hover.ts",
+  "packages/vscode-typescript/src/languageFeatures/onAutoInsert.ts",
+  "packages/vscode-typescript/src/languageFeatures/sourceDefinition.ts",
+  "packages/vscode-typescript/src/languageFeatures/util/dependentRegistration.ts",
+  "packages/vscode-typescript/src/lspMiddleware.ts",
+  "packages/vscode-typescript/src/managedFileContext.ts",
+  "packages/vscode-typescript/src/projectStatus.ts",
+  "packages/vscode-typescript/src/session.ts",
+  "packages/vscode-typescript/src/settings.ts",
+  "packages/vscode-typescript/src/statusBar.ts",
+  "packages/vscode-typescript/src/telemetryReporting.ts",
+  "packages/vscode-typescript/src/tsdkPackage.ts",
+  "packages/vscode-typescript/src/util.ts",
+  "packages/vscode-typescript/src/vscode.proposed.editorHoverVerbosityLevel.d.ts",
+  "packages/vscode-typescript/src/vscode.proposed.multiDocumentHighlightProvider.d.ts",
+  "packages/vscode-typescript/src/webMountPoint.ts",
+  "packages/vscode-typescript/src/workspaceSymbolMiddleware.ts",
+  "packages/vscode-typescript/test/contentMapperContributions.test.ts",
+  "packages/vscode-typescript/test/index.test.ts",
+  "packages/vscode-typescript/test/lspMiddleware.test.ts",
+  "packages/vscode-typescript/test/tsdkPackage.test.ts",
+  "packages/vscode-typescript/test/webMountPoint.test.ts",
+  "tools/LICENSE",
+  "tools/cmd/import-localization/main.go",
+  "tools/cmd/import-localization/main_test.go",
+  "tools/customlint/diagnosticargs.go",
+  "tools/customlint/plugin.go",
+  "tools/customlint/protectedfield.go",
+  "tools/customlint/testdata/diagnosticargs/diagnosticargs.go",
+  "tools/customlint/testdata/diagnosticargs/diagnosticargs.go.golden",
+  "tools/customlint/testdata/internal/diagnostics/diagnostics.go",
+  "tools/customlint/testdata/internal/diagnostics/diagnostics.go.golden",
+  "tools/customlint/testdata/protectedfield/consumer/consumer.go",
+  "tools/customlint/testdata/protectedfield/consumer/consumer.go.golden",
+  "tools/customlint/testdata/protectedfield/record/record.go",
+  "tools/customlint/testdata/protectedfield/record/record.go.golden",
+  "tools/customlint/testdata/unsafesafety/dotimport.go",
+  "tools/customlint/testdata/unsafesafety/dotimport.go.golden",
+  "tools/customlint/testdata/unsafesafety/unsafesafety.go",
+  "tools/customlint/testdata/unsafesafety/unsafesafety.go.golden",
+  "tools/customlint/unsafesafety.go",
+  "tools/pipelines/typescript-build.yml",
+  "tools/scripts/configure-release.mjs",
+  "tools/scripts/gen/cache.mts",
+  "tools/scripts/gen/cache.test.mts",
+  "tools/scripts/gen/extensionLocalization.mts",
+  "tools/scripts/gen/generatedFile.mts",
+  "tools/scripts/gen/generatedFile.test.mts",
+  "tools/scripts/gen/lspTypeScript.test.mts",
+  "tools/scripts/gen/tsconfig.json",
+  "tools/scripts/gen/utils.mts",
+  "tools/scripts/link-hooks.mjs",
+  "tools/scripts/lsp/fetchModel.mts",
+  "tools/scripts/lsp/generate.mts",
+  "tools/scripts/lsp/generateTypeScript.mts",
+  "tools/scripts/lsp/typeScript.mts",
+  "tools/scripts/post-vsts-artifact-comment.mjs",
+  "tools/scripts/tsc/ast.json",
+  "tools/scripts/tsc/generate-encoder.ts",
+  "tools/scripts/tsc/generate-enums.ts",
+  "tools/scripts/tsc/generate-go-ast.ts",
+  "tools/scripts/tsc/generate-options.ts",
+  "tools/scripts/tsc/generate-ts-ast.ts",
+  "tools/scripts/tsc/generate.ts",
+  "tools/scripts/tsc/options-model.ts",
+  "tools/scripts/tsc/options-schema.ts",
+  "tools/scripts/tsc/options.test.ts",
+  "tools/scripts/tsc/options.ts",
+  "tools/scripts/tsc/schema.ts",
+  "tools/scripts/tsc/tsconfig.json",
+  "tools/scripts/wasm/go-wasip1-exec.mts",
+  "tools/scripts/wasm/tsconfig.json",
+  "tsc/LICENSE",
+  "tsc/cmd/tsc/api.go",
+  "tsc/cmd/tsc/default.pgo",
+  "tsc/cmd/tsc/lsp.go",
+  "tsc/cmd/tsc/main.go",
+  "tsc/cmd/tsc/platform.go",
+  "tsc/cmd/tsc/platform_wasip1.go",
+  "tsc/cmd/tsc/sys.go",
+  "tsc/cmd/tsc/wasmapi_wasip1.go",
+  "tsc/internal/api/encoder/decoder.go",
+  "tsc/internal/api/encoder/decoder_generated.go"
+ ],
+ "commits": [
+  {
+   "sha": "b8657191f1ccf97f333923867a98f3435db3c66d",
+   "date": "2026-10-21T18:40:33Z",
+   "msg": "Restore index signature details in property hovers (#64586)"
+  },
+  {
+   "sha": "98add1bbed1c814e97457587c2da407dc3f78330",
+   "date": "2026-10-21T18:47:46Z",
+   "msg": "fix: avoid repeated root scans in no-op builds (#64898)"
+  },
+  {
+   "sha": "fe95f01c99bd3d7f39643f36d6b7852bdb9aaf2b",
+   "date": "2026-10-22T18:03:14Z",
+   "msg": "Add copilot instructions to avoid excessive change summaries (#64926)"
+  },
+  {
+   "sha": "a91e93821feafd081641f9f5d161eba626d0b2ce",
+   "date": "2026-10-22T19:08:38Z",
+   "msg": "Reload cached files for `Created` watch events (#64909)"
+  },
+  {
+   "sha": "8d9b6da99ea7d4a8e7d906dd2532456dfe14e24f",
+   "date": "2026-10-23T19:35:05Z",
+   "msg": "Lazy member resolution for class and interface types (#64915)"
+  },
+  {
+   "sha": "8a62bbe746909624b69b6e671026b454da2f02cf",
+   "date": "2026-10-24T16:26:34Z",
+   "msg": "Don't resolve mapped type members to find their signatures (#64873)"
+  },
+  {
+   "sha": "49e69830214c55a8cc361aa3c4e7412d0afd02fe",
+   "date": "2026-10-26T16:08:24Z",
+   "msg": "Preserve non-module errors for imports without attributes (#64884)"
+  },
+  {
+   "sha": "1f82f368b668585fd94bc0fd4512d90c438c2bbb",
+   "date": "2026-10-27T16:18:00Z",
+   "msg": "Only pre-size the printer buffer when printing a whole file (#64972)"
+  },
+  {
+   "sha": "ab8f7140088efc49f8bea22f00f43ae87b885b20",
+   "date": "2026-10-27T17:29:15Z",
+   "msg": "Report implicit any errors in function type binding patterns during checking (#64856)"
+  },
+  {
+   "sha": "4163ca172fdbd8190f57099cdd54d5bdd3eabedd",
+   "date": "2026-10-27T20:13:14Z",
+   "msg": " Fix auto-import not offering unsaved exports after auto-imports were computed (#64960)"
+  },
+  {
+   "sha": "34285337bd4cdb9df4d382400381b8105ee455b2",
+   "date": "2026-10-27T21:19:54Z",
+   "msg": "Optimized insertion-ordered symbol tables (#64979)"
+  },
+  {
+   "sha": "1b3e3f465d7d860e60974b2961b3d32c2c98a889",
+   "date": "2026-10-27T21:20:56Z",
+   "msg": "Fix crash in formatter on comment lookalikes in JSX closing tags (#64644)"
+  },
+  {
+   "sha": "df33c6a9de84fcbf53541b43f945e943006d83d9",
+   "date": "2026-10-27T22:05:59Z",
+   "msg": "Qualify merged namespace references in import-equals emit (#64976)"
+  },
+  {
+   "sha": "46b80be4dc34f10d0c8c086edaaa4f1efb86a241",
+   "date": "2026-10-27T22:20:12Z",
+   "msg": "Update localization files (#64826)"
+  },
+  {
+   "sha": "b6a965883b8e357d89b4574c134b4f971bb70253",
+   "date": "2026-10-27T22:22:42Z",
+   "msg": "Skip non-public members when resolving reverse-mapped types (#64594)"
+  },
+  {
+   "sha": "615d415931e3d5ab1865862d572235a2e236a70e",
+   "date": "2026-10-27T23:49:28Z",
+   "msg": "Count intersection property names with a plain map and slice (#64876)"
+  },
+  {
+   "sha": "97aedd3b75e8e18a3cf2786ffbdb2e6c88aea23f",
+   "date": "2026-10-28T01:10:11Z",
+   "msg": "Speed up union subset checks by scanning sorted constituents (#64964)"
+  },
+  {
+   "sha": "4a4b24d5dc96d148641ec6a39c4f5bbf023cbb2f",
+   "date": "2026-10-28T06:58:04Z",
+   "msg": "Run code generation on build (#64400)"
+  },
+  {
+   "sha": "c58faddd97051725bb27ee5e22da2d4cc3e0ec15",
+   "date": "2026-10-28T17:41:46Z",
+   "msg": "Add createFileSystemFromSnapshot(oldSnapshot, extraFSLayer) (#64679)"
+  },
+  {
+   "sha": "f25ef1c35dc2d88bc8d22075e3c084c3173471a5",
+   "date": "2026-10-28T17:45:54Z",
+   "msg": "Restore behavior of getImmediateAliasedSymbol (#64867)"
+  },
+  {
+   "sha": "050fb369ee1f65acb3230edccacb9543df7bfccf",
+   "date": "2026-10-28T20:06:00Z",
+   "msg": "Fix broken augmentExportEquals2 test fixture (#64748)"
+  },
+  {
+   "sha": "cc8253043e2f032464a1a21fadf7560a58f8a83b",
+   "date": "2026-10-28T21:33:14Z",
+   "msg": "Add a regression test for narrowing NoInfer union constituents of non-generic aliases (#64969)"
+  },
+  {
+   "sha": "25f823dc198a00744b458a7bc6984359f0dd7cac",
+   "date": "2026-10-28T21:37:48Z",
+   "msg": "Add a default PGO profile for the compiler (#64986)"
+  },
+  {
+   "sha": "bdec15a7b3a4a82a076f93344fb6011d6ba309c3",
+   "date": "2026-10-29T06:05:12Z",
+   "msg": "Fix hang in signature help due to loop in findPrecedingMatchingToken (#65006)"
+  },
+  {
+   "sha": "e5ae01b9ef9e5254f04807cb9e9a771a91a04dc9",
+   "date": "2026-10-29T15:41:01Z",
+   "msg": "Report an error for class declarations in statement position (#65005)"
+  },
+  {
+   "sha": "2567eb91732a262b9321abb2985f481df32a0c03",
+   "date": "2026-10-29T15:43:54Z",
+   "msg": "Clarify error when content mapper extension ends in a built-in extension (#64921)"
+  },
+  {
+   "sha": "b7cac4f9512e771ef8cee6692c3582f546607a81",
+   "date": "2026-10-29T18:25:22Z",
+   "msg": "Bump the github-actions group across 1 directory with 4 updates (#64858)"
+  },
+  {
+   "sha": "96cbb3af6c84ad1ca27c15e13556634b3e33502d",
+   "date": "2026-10-29T19:31:03Z",
+   "msg": "fix: keep JSON.parse reviver optional in es2026 (#65012)"
+  },
+  {
+   "sha": "b59ba46580a54ae0762c1f7a2d4288968fe63c58",
+   "date": "2026-10-29T19:44:51Z",
+   "msg": "Reuse token lookup visitor across AST descent (#64928)"
+  },
+  {
+   "sha": "996ab71760ec39ab03b989591ad09d291d2758ef",
+   "date": "2026-10-29T19:54:46Z",
+   "msg": "Release unused LSP configured projects during idle cleanup (#64603)"
+  },
+  {
+   "sha": "dd8aad0232fb7ee3af77b62581d1d5c293b3ea25",
+   "date": "2026-10-29T20:52:56Z",
+   "msg": "Lint writes to protected record kind fields (#64791)"
+  },
+  {
+   "sha": "0b0aeb31e416c280bcbef7d7734aa21e7d999cdd",
+   "date": "2026-10-29T23:25:28Z",
+   "msg": "Add wasip1 support, enabling CLI, API, browser, sync/async (#64174)"
+  },
+  {
+   "sha": "c13270d5fc85c9e9546aa9e3befd4974ededf39b",
+   "date": "2026-10-30T13:35:21Z",
+   "msg": "Add extra tests for various uncovered parts of the code (#64907)"
+  },
+  {
+   "sha": "cb5f3462563e8441f6903259773177b8da4b6b46",
+   "date": "2026-10-30T14:21:30Z",
+   "msg": "Size new arena chunks from the previous chunk's capacity (#65031)"
+  },
+  {
+   "sha": "3ed3a7d93320764f6bfe11d6e689d14cb73c8493",
+   "date": "2026-10-30T14:36:40Z",
+   "msg": "Share complete union and intersection property cache entries (#64789)"
+  },
+  {
+   "sha": "c7d9c73e94a2341320e9a1b281e85df4bdab152d",
+   "date": "2026-10-30T14:42:58Z",
+   "msg": "Speed up short-lived checker caches (#64871)"
+  },
+  {
+   "sha": "b2cfccf25228f86f3affef2c8877a036fb3db95d",
+   "date": "2026-10-30T15:09:29Z",
+   "msg": "Update localization files (#65050)"
+  },
+  {
+   "sha": "02ae10dee1a4fddeb718b0d296638fd1cc5f0e0f",
+   "date": "2026-10-30T15:10:22Z",
+   "msg": "Report overflow when ReadDirectoryChangesW returns zero bytes (#65027)"
+  },
+  {
+   "sha": "f2c93ea86827b43ef310a296418909b6d781ee4f",
+   "date": "2026-10-30T15:10:51Z",
+   "msg": "Add lint rule requiring SAFETY comments on unsafe operations (#65024)"
+  },
+  {
+   "sha": "0ccce9dcf276e22de45e75670d76cae04bc620f6",
+   "date": "2026-10-30T18:59:03Z",
+   "msg": "Reject non-access targets early when matching access references (#65045)"
+  },
+  {
+   "sha": "af1575cf2ee95cd87735f7ec83a50141dbe6339d",
+   "date": "2026-10-30T19:07:45Z",
+   "msg": "Compare names before symbols when matching flow references (#64868)"
+  },
+  {
+   "sha": "292e4f208fd54c4c520bcee36ca0241140fab901",
+   "date": "2026-10-30T19:08:17Z",
+   "msg": "Store merged symbols in a paged symbol link store (#64869)"
+  },
+  {
+   "sha": "60cab4b37a1e2fdb0e41fc2f9c606a60b1965184",
+   "date": "2026-10-30T19:42:17Z",
+   "msg": "Align inlay hints with trailing tuple arguments (#64410)"
+  },
+  {
+   "sha": "1f6d8e331c4fd3f5f41049c29fb0861595b4aa8c",
+   "date": "2026-10-30T20:38:07Z",
+   "msg": "Speedup keywords lookup with a perfect hash table in GetIdentifierToken (#64992)"
+  },
+  {
+   "sha": "9fa923a8446b2f4b141b2e255802b70e0de41d6c",
+   "date": "2026-10-30T21:17:46Z",
+   "msg": "fix(65053): cover protected optional property completion (#65055)"
+  },
+  {
+   "sha": "9973e1c8b56be659acf92d6dde43538866b35d14",
+   "date": "2026-10-30T21:46:18Z",
+   "msg": "Parenthesize new-expression callees when needed (#65060)"
+  },
+  {
+   "sha": "f995d487a1f3d0f07b0d52efd7203c2e59992b9c",
+   "date": "2026-10-30T22:05:52Z",
+   "msg": "Emit the files of each checker in a deterministic order (#64922)"
+  },
+  {
+   "sha": "6161772c1370bdd4a82f808e6823bd755eb1870d",
+   "date": "2026-10-30T22:12:03Z",
+   "msg": "Avoid allocating a bool for cached computed names (#65067)"
+  },
+  {
+   "sha": "6f5304d8936229bfdb4fcddfa41cff400fb741ee",
+   "date": "2026-11-02T12:05:25Z",
+   "msg": "Avoid exponential base type search in hasBaseType (#64737)"
+  },
+  {
+   "sha": "e4b2d9af2fe098367dc2101f420835f8c0d3a048",
+   "date": "2026-11-02T18:59:08Z",
+   "msg": "fix(65076): treat literal U+FFFD as a real rune in regex classes (#65080)"
+  },
+  {
+   "sha": "f71e70d4f1a8929872cb317d2cf6bf7f51482585",
+   "date": "2026-11-02T19:05:19Z",
+   "msg": "Reuse programs across edits to files with synthetic imports (#65104)"
+  },
+  {
+   "sha": "059d4c0349270ad14b696aa1ec74b215eb7c3d84",
+   "date": "2026-11-02T19:07:14Z",
+   "msg": "Allow accessing named declared members during a type's resolution (#65059)"
+  },
+  {
+   "sha": "4e5836fb6c093d96a3dfe21e5507fe4860ae7345",
+   "date": "2026-11-02T20:08:50Z",
+   "msg": "Fill the config cycle into the TS18000 circularity message (#65091)"
+  },
+  {
+   "sha": "ba6c27b2f455bdab2f46444f827ed7ba15ef615a",
+   "date": "2026-11-02T20:44:00Z",
+   "msg": " Fix compiler option invalidation in incremental builds (#64712)"
+  },
+  {
+   "sha": "988d468c21c867641ccfba3e309a092106a3987e",
+   "date": "2026-11-02T21:32:18Z",
+   "msg": "Lint missing diagnostic formatting arguments (#65103)"
+  },
+  {
+   "sha": "622d4f779368e3d8cc721b329f8d1fb9066b528c",
+   "date": "2026-11-02T22:02:36Z",
+   "msg": "Hide Windows console windows for API subprocesses (#65102)"
+  },
+  {
+   "sha": "e8bd19f8b4ca6ec609dc4d9ef2383955949248f0",
+   "date": "2026-11-02T23:20:10Z",
+   "msg": "Preserve list and paths options in cached build info (#65116)"
+  },
+  {
+   "sha": "df2049ceb07db4867973e6a456035a9ad962efcc",
+   "date": "2026-11-03T00:19:16Z",
+   "msg": "Add note on readability for filename directives. (#65119)"
+  },
+  {
+   "sha": "042e0fb9574980bd67964165df295e629f834fe3",
+   "date": "2026-11-03T00:32:44Z",
+   "msg": "Make auto-import fix ranking a consistent order (#65117)"
+  },
+  {
+   "sha": "cf567eb6707f8337bac4b57d83b072c307272aa3",
+   "date": "2026-11-03T17:00:03Z",
+   "msg": "Compute signatures of dependent files in parallel on incremental rebuilds (#64659)"
+  },
+  {
+   "sha": "1b86397ef5651ec53c36e3e60409f8d86c24e004",
+   "date": "2026-11-03T17:53:03Z",
+   "msg": "Fix AST optionality (#65063)"
+  },
+  {
+   "sha": "2d7625744f33c6e0a3c943004d563052f52a2cce",
+   "date": "2026-11-03T17:53:08Z",
+   "msg": "Compute CommonJSModuleIndicator in the parser (#65073)"
+  },
+  {
+   "sha": "6df5e729f907439a84a452054052fa189547ea0f",
+   "date": "2026-11-03T17:59:55Z",
+   "msg": "Fix call hierarchy file node paths (#64108)"
+  },
+  {
+   "sha": "f0accfdfe02cb199b0f6c8ccab68e3419f33862a",
+   "date": "2026-11-03T18:04:47Z",
+   "msg": "Use SymbolTables instead of maps for member layouts (#65093)"
+  },
+  {
+   "sha": "adbf95d2b3a3cca32465dc761e18eef654f8ecdd",
+   "date": "2026-11-03T18:54:32Z",
+   "msg": "Reject malformed API string table offsets (#65285)"
+  },
+  {
+   "sha": "9286e1733771ca1496d0c4bf8a77aa50501f1ae6",
+   "date": "2026-11-03T19:26:53Z",
+   "msg": "Fix inline JSDoc links in optional type positions (#64732)"
+  },
+  {
+   "sha": "ce22b000c6c74465c5408227c888bb871225c629",
+   "date": "2026-11-03T19:27:49Z",
+   "msg": "Erase types in preserved const enum initializers (#65279)"
+  },
+  {
+   "sha": "fcf9a048aff03620686bb1974c9d3b8544fdb84a",
+   "date": "2026-11-03T20:01:27Z",
+   "msg": "Report strict-mode errors for class names eval and arguments (#64682)"
+  },
+  {
+   "sha": "bc4b3037a731fe32a7a562ba041a73061890a5fa",
+   "date": "2026-11-03T20:31:59Z",
+   "msg": "erase decorated abstract properties under experimentalDecorators with define semantics (#64982)"
+  },
+  {
+   "sha": "e3d38775689caae56080cc74d6c77949aeb91dfb",
+   "date": "2026-11-03T20:51:42Z",
+   "msg": "Make index signature declarations without a type annotation an implicit any, not a grammar error (#65283)"
+  },
+  {
+   "sha": "86b1f67e627e164568e50aff08bd5ac49645b1bf",
+   "date": "2026-11-03T21:11:16Z",
+   "msg": "Retain configured projects for API-opened files on closeProjects (#65160)"
+  },
+  {
+   "sha": "9aaf14873ad3e123faa253c5ce486cab2500a3a5",
+   "date": "2026-11-03T21:25:57Z",
+   "msg": "Remove unused parameters from recursive functions (#65129)"
+  },
+  {
+   "sha": "b5f1effdc23781f8ff8b0e3b9f0f1dd760a176cd",
+   "date": "2026-11-03T22:13:38Z",
+   "msg": "Add `--disableDynamicImportExtensionRewriting` (#65289)"
+  },
+  {
+   "sha": "ce8b744a00ec47dc5d0e76d19423cc0a3084916d",
+   "date": "2026-11-03T22:30:53Z",
+   "msg": "Resolve relative content mapper packages, always resolve from the config that declares the mapper (#65105)"
+  },
+  {
+   "sha": "e2bc2bcb838e60fd44c02f0b224b8201a4d7ff5b",
+   "date": "2026-11-03T23:36:17Z",
+   "msg": "Preserve single evaluation of wrapped compound assignment targets (#65297)"
+  },
+  {
+   "sha": "b8cc69cf11c16a6619fca778d1bb292b5431d9c7",
+   "date": "2026-11-04T16:21:28Z",
+   "msg": "Respect parameter-initializer scope for body function declarations (#65299)"
+  },
+  {
+   "sha": "ead7bceebb0c069e9fd4b0a46a1972c910946810",
+   "date": "2026-11-04T16:30:05Z",
+   "msg": "Flip files from CRLF to LF (#64046)"
+  },
+  {
+   "sha": "03e86dfd7593fdf1756af3cf987530b14f2df180",
+   "date": "2026-11-04T17:50:26Z",
+   "msg": "Add CRLF to LF conversion to .git-blame-ignore-revs (#65320)"
+  },
+  {
+   "sha": "565a5ec6b94ac7890996e6031355555a71fc9a0f",
+   "date": "2026-11-04T18:16:25Z",
+   "msg": "Check ASCII identifier bytes with a lookup table (#64989)"
+  }
+ ]
+}

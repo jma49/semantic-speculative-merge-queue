@@ -1,0 +1,3645 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 5521609,
+  "db_response_time_ms": 851,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (Predictive test selection) in the title, abstract, or full text",
+   "x_new_oql": "get works with (Predictive test selection) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "Predictive test selection",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:Predictive test selection&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2897352130",
+   "doi": "https://doi.org/10.1109/icse-seip.2019.00018",
+   "title": "Predictive Test Selection",
+   "display_name": "Predictive Test Selection",
+   "alternate_titles": [],
+   "relevance_score": 190.43864,
+   "publication_year": 2019,
+   "publication_date": "2019-05-01",
+   "ids": {
+    "openalex": "https://openalex.org/W2897352130",
+    "doi": "https://doi.org/10.1109/icse-seip.2019.00018",
+    "mag": "2897352130",
+    "arxiv": "https://arxiv.org/abs/1810.05286"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/icse-seip.2019.00018",
+    "doi": "https://doi.org/10.1109/icse-seip.2019.00018",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/icse-seip.2019.00018",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407089274",
+     "display_name": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4233376690",
+     "display_name": "2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+     "relationship": "volume",
+     "link_type": "volume"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2897352130",
+    "https://openalex.org/W4233376690"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "arxiv",
+    "crossref",
+    "datacite"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://arxiv.org/pdf/1810.05286",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5001038577",
+      "display_name": "Mateusz Machalica",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114444",
+       "display_name": "Meta (United States)",
+       "ror": "https://ror.org/01zbnvs85",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Mateusz Machalica",
+     "raw_affiliation_strings": [
+      "Facebook, Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Facebook, Inc",
+       "institution_ids": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5036644369",
+      "display_name": "Alex Samylkin",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114444",
+       "display_name": "Meta (United States)",
+       "ror": "https://ror.org/01zbnvs85",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Alex Samylkin",
+     "raw_affiliation_strings": [
+      "Facebook, Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Facebook, Inc",
+       "institution_ids": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5081476741",
+      "display_name": "Meredith Porth",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114444",
+       "display_name": "Meta (United States)",
+       "ror": "https://ror.org/01zbnvs85",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Meredith Porth",
+     "raw_affiliation_strings": [
+      "Facebook, Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Facebook, Inc",
+       "institution_ids": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5101965118",
+      "display_name": "Satish Chandra",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2546-9000",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2546-9000"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114444",
+       "display_name": "Meta (United States)",
+       "ror": "https://ror.org/01zbnvs85",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Satish Chandra",
+     "raw_affiliation_strings": [
+      "Facebook, Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Facebook, Inc",
+       "institution_ids": [
+        "https://openalex.org/I4210114444"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I4210114444"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 10.2834,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 189,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.99083642,
+    "is_in_top_1_percent": true,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 97,
+    "max": 100
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "91",
+    "last_page": "100"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10743",
+    "display_name": "Software Testing and Debugging Techniques",
+    "score": 0.9984999895095825,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1712",
+     "display_name": "Software"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.0007999999797903001,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.00039999998989515007,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.9929999709129333
+    },
+    {
+     "id": "https://openalex.org/keywords/test-suite-minimization",
+     "display_name": "test suite reduction",
+     "score": 0.5640000104904175
+    },
+    {
+     "id": "https://openalex.org/keywords/test-flakiness",
+     "display_name": "test flakiness",
+     "score": 0.7310000061988831
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7243766188621521
+    },
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.6433457136154175
+    },
+    {
+     "id": "https://openalex.org/C81917197",
+     "wikidata": "https://www.wikidata.org/wiki/Q628760",
+     "display_name": "Selection (genetic algorithm)",
+     "level": 2,
+     "score": 0.6163023114204407
+    },
+    {
+     "id": "https://openalex.org/C188598960",
+     "wikidata": "https://www.wikidata.org/wiki/Q7705805",
+     "display_name": "Test strategy",
+     "level": 3,
+     "score": 0.5999429821968079
+    },
+    {
+     "id": "https://openalex.org/C2776760102",
+     "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+     "display_name": "Code (set theory)",
+     "level": 3,
+     "score": 0.48226529359817505
+    },
+    {
+     "id": "https://openalex.org/C26517878",
+     "wikidata": "https://www.wikidata.org/wiki/Q228039",
+     "display_name": "Key (lock)",
+     "level": 2,
+     "score": 0.44686099886894226
+    },
+    {
+     "id": "https://openalex.org/C107683887",
+     "wikidata": "https://www.wikidata.org/wiki/Q782466",
+     "display_name": "Integration testing",
+     "level": 3,
+     "score": 0.4150456190109253
+    },
+    {
+     "id": "https://openalex.org/C2778348673",
+     "wikidata": "https://www.wikidata.org/wiki/Q739302",
+     "display_name": "Production (economics)",
+     "level": 2,
+     "score": 0.4138796329498291
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.40665557980537415
+    },
+    {
+     "id": "https://openalex.org/C200601418",
+     "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+     "display_name": "Reliability engineering",
+     "level": 1,
+     "score": 0.35022300481796265
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.14428985118865967
+    },
+    {
+     "id": "https://openalex.org/C177264268",
+     "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+     "display_name": "Set (abstract data type)",
+     "level": 2,
+     "score": 0.13604888319969177
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.08346101641654968
+    },
+    {
+     "id": "https://openalex.org/C38652104",
+     "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+     "display_name": "Computer security",
+     "level": 1,
+     "score": 0.08334892988204956
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.08273574709892273
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C151730666",
+     "wikidata": "https://www.wikidata.org/wiki/Q7205",
+     "display_name": "Paleontology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C139719470",
+     "wikidata": "https://www.wikidata.org/wiki/Q39680",
+     "display_name": "Macroeconomics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C162324750",
+     "wikidata": "https://www.wikidata.org/wiki/Q8134",
+     "display_name": "Economics",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "doi:10.1109/icse-seip.2019.00018",
+     "doi": "https://doi.org/10.1109/icse-seip.2019.00018",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/icse-seip.2019.00018",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407089274",
+      "display_name": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+     "raw_type": "proceedings-article"
+    },
+    {
+     "id": "pmh:oai:arXiv.org:1810.05286",
+     "doi": "https://doi.org/10.48550/arxiv.1810.05286",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/1810.05286",
+     "pdf_url": "https://arxiv.org/pdf/1810.05286",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    {
+     "id": "mag:2897352130",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://arxiv.org/pdf/1810.05286",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "arXiv (Cornell University)",
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:arXiv.org:1810.05286",
+    "doi": "https://doi.org/10.48550/arxiv.1810.05286",
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/1810.05286",
+    "pdf_url": "https://arxiv.org/pdf/1810.05286",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4402554005",
+     "host_organization_name": "arXiv",
+     "host_organization_lineage": [
+      "https://openalex.org/I4402554005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2897352130.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2897352130.grobid-xml"
+   },
+   "referenced_works_count": 15,
+   "referenced_works": [
+    "https://openalex.org/W1985896931",
+    "https://openalex.org/W2020538887",
+    "https://openalex.org/W2026926213",
+    "https://openalex.org/W2079027980",
+    "https://openalex.org/W2295598076",
+    "https://openalex.org/W2469513535",
+    "https://openalex.org/W2547954490",
+    "https://openalex.org/W2591823109",
+    "https://openalex.org/W2740675210",
+    "https://openalex.org/W2767555494",
+    "https://openalex.org/W2794497357",
+    "https://openalex.org/W2794756405",
+    "https://openalex.org/W2809559400",
+    "https://openalex.org/W2955364532",
+    "https://openalex.org/W2998216295"
+   ],
+   "related_works": [
+    "https://openalex.org/W3180921142",
+    "https://openalex.org/W4378364616",
+    "https://openalex.org/W4415746344",
+    "https://openalex.org/W7017944964",
+    "https://openalex.org/W3195580096",
+    "https://openalex.org/W2960104866",
+    "https://openalex.org/W4226137778",
+    "https://openalex.org/W2775333261",
+    "https://openalex.org/W3022903372",
+    "https://openalex.org/W6912289503"
+   ],
+   "abstract_inverted_index": {
+    "Change-based": [
+     0
+    ],
+    "testing": [
+     1,
+     93
+    ],
+    "is": [
+     2,
+     67
+    ],
+    "a": [
+     3,
+     12,
+     19,
+     42,
+     50,
+     70,
+     97
+    ],
+    "key": [
+     4
+    ],
+    "component": [
+     5
+    ],
+    "of": [
+     6,
+     15,
+     22,
+     52,
+     73,
+     92,
+     99,
+     106,
+     113,
+     132
+    ],
+    "continuous": [
+     7,
+     62
+    ],
+    "integration": [
+     8,
+     63
+    ],
+    "at": [
+     9
+    ],
+    "Facebook.": [
+     10
+    ],
+    "However,": [
+     11
+    ],
+    "large": [
+     13,
+     71
+    ],
+    "number": [
+     14
+    ],
+    "tests": [
+     16,
+     36,
+     53
+    ],
+    "coupled": [
+     17
+    ],
+    "with": [
+     18
+    ],
+    "high": [
+     20
+    ],
+    "rate": [
+     21
+    ],
+    "changes": [
+     23,
+     95,
+     115
+    ],
+    "committed": [
+     24
+    ],
+    "to": [
+     25,
+     32,
+     54,
+     60,
+     120
+    ],
+    "our": [
+     26
+    ],
+    "monolithic": [
+     27
+    ],
+    "repository": [
+     28
+    ],
+    "make": [
+     29
+    ],
+    "it": [
+     30
+    ],
+    "infeasible": [
+     31
+    ],
+    "run": [
+     33
+    ],
+    "all": [
+     34
+    ],
+    "potentially-impacted": [
+     35
+    ],
+    "on": [
+     37
+    ],
+    "each": [
+     38,
+     57
+    ],
+    "change.": [
+     39
+    ],
+    "We": [
+     40
+    ],
+    "propose": [
+     41
+    ],
+    "new": [
+     43
+    ],
+    "predictive": [
+     44
+    ],
+    "test": [
+     45,
+     75,
+     108,
+     133,
+     138
+    ],
+    "selection": [
+     46
+    ],
+    "strategy": [
+     47,
+     66,
+     86
+    ],
+    "which": [
+     48
+    ],
+    "selects": [
+     49
+    ],
+    "subset": [
+     51
+    ],
+    "exercise": [
+     55
+    ],
+    "for": [
+     56,
+     129
+    ],
+    "change": [
+     58
+    ],
+    "submitted": [
+     59
+    ],
+    "the": [
+     61,
+     85,
+     88,
+     130
+    ],
+    "system.": [
+     64
+    ],
+    "The": [
+     65,
+     122
+    ],
+    "learned": [
+     68
+    ],
+    "from": [
+     69
+    ],
+    "dataset": [
+     72
+    ],
+    "historical": [
+     74
+    ],
+    "outcomes": [
+     76
+    ],
+    "using": [
+     77
+    ],
+    "basic": [
+     78
+    ],
+    "machine": [
+     79
+    ],
+    "learning": [
+     80
+    ],
+    "techniques.": [
+     81
+    ],
+    "Deployed": [
+     82
+    ],
+    "in": [
+     83
+    ],
+    "production,": [
+     84
+    ],
+    "reduces": [
+     87
+    ],
+    "total": [
+     89
+    ],
+    "infrastructure": [
+     90
+    ],
+    "cost": [
+     91
+    ],
+    "code": [
+     94
+    ],
+    "by": [
+     96
+    ],
+    "factor": [
+     98
+    ],
+    "two,": [
+     100
+    ],
+    "while": [
+     101
+    ],
+    "guaranteeing": [
+     102
+    ],
+    "that": [
+     103
+    ],
+    "over": [
+     104,
+     111
+    ],
+    "95%": [
+     105
+    ],
+    "individual": [
+     107
+    ],
+    "failures": [
+     109
+    ],
+    "and": [
+     110
+    ],
+    "99.9%": [
+     112
+    ],
+    "faulty": [
+     114
+    ],
+    "are": [
+     116
+    ],
+    "still": [
+     117
+    ],
+    "reported": [
+     118
+    ],
+    "back": [
+     119
+    ],
+    "developers.": [
+     121
+    ],
+    "method": [
+     123
+    ],
+    "we": [
+     124
+    ],
+    "present": [
+     125
+    ],
+    "here": [
+     126
+    ],
+    "also": [
+     127,
+     135
+    ],
+    "accounts": [
+     128
+    ],
+    "non-determinism": [
+     131
+    ],
+    "outcomes,": [
+     134
+    ],
+    "known": [
+     136
+    ],
+    "as": [
+     137
+    ],
+    "flakiness.": [
+     139
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2897352130",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 48
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 26
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 23
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 26
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 30
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 24
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 6
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 6
+    }
+   ],
+   "updated_date": "2026-11-28T09:27:14.034486",
+   "created_date": "2018-10-26T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2132821877",
+   "doi": "https://doi.org/10.1002/ajmg.1320540303",
+   "title": "Self\u2010selection in predictive testing for Huntington's disease",
+   "display_name": "Self\u2010selection in predictive testing for Huntington's disease",
+   "alternate_titles": [],
+   "relevance_score": 80.033295,
+   "publication_year": 1994,
+   "publication_date": "1994-09-15",
+   "ids": {
+    "openalex": "https://openalex.org/W2132821877",
+    "doi": "https://doi.org/10.1002/ajmg.1320540303",
+    "mag": "2132821877",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/7810574"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1002/ajmg.1320540303",
+    "doi": "https://doi.org/10.1002/ajmg.1320540303",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/ajmg.1320540303",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210224978",
+     "display_name": "American Journal of Medical Genetics",
+     "issn_l": "0148-7299",
+     "issn": [
+      "0148-7299",
+      "1096-8628"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "American Journal of Medical Genetics",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2132821877"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref",
+    "pubmed"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5055938537",
+      "display_name": "Ann\u2010Marie Codori",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I145311948",
+       "display_name": "Johns Hopkins University",
+       "ror": "https://ror.org/00za53h95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I145311948"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I2799853436",
+       "display_name": "Johns Hopkins Medicine",
+       "ror": "https://ror.org/037zgn354",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210150714",
+       "display_name": "Johns Hopkins Hospital",
+       "ror": "https://ror.org/05cb1k848",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Ann\u2010Marie Codori",
+     "raw_affiliation_strings": [
+      "Department of Psychiatry and Behavioral Sciences, Johns Hopkins University School of Medicine, Johns Hopkins Hospital, Baltimore, Maryland 21287-7218"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Psychiatry and Behavioral Sciences, Johns Hopkins University School of Medicine, Johns Hopkins Hospital, Baltimore, Maryland 21287-7218",
+       "institution_ids": [
+        "https://openalex.org/I145311948",
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5033337308",
+      "display_name": "Rebecca Hanson",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I145311948",
+       "display_name": "Johns Hopkins University",
+       "ror": "https://ror.org/00za53h95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I145311948"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I2799853436",
+       "display_name": "Johns Hopkins Medicine",
+       "ror": "https://ror.org/037zgn354",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210150714",
+       "display_name": "Johns Hopkins Hospital",
+       "ror": "https://ror.org/05cb1k848",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Rebecca Hanson",
+     "raw_affiliation_strings": [
+      "Department of Psychiatry and Behavioral Sciences, The Johns Hopkins University School of Medicine, The Johns Hopkins Hospital, Baltimore, Maryland"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Psychiatry and Behavioral Sciences, The Johns Hopkins University School of Medicine, The Johns Hopkins Hospital, Baltimore, Maryland",
+       "institution_ids": [
+        "https://openalex.org/I145311948",
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5072399797",
+      "display_name": "Jason Brandt",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7381-6244",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7381-6244"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I145311948",
+       "display_name": "Johns Hopkins University",
+       "ror": "https://ror.org/00za53h95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I145311948"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I2799853436",
+       "display_name": "Johns Hopkins Medicine",
+       "ror": "https://ror.org/037zgn354",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210150714",
+       "display_name": "Johns Hopkins Hospital",
+       "ror": "https://ror.org/05cb1k848",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jason Brandt",
+     "raw_affiliation_strings": [
+      "Department of Psychiatry and Behavioral Sciences, The Johns Hopkins University School of Medicine, The Johns Hopkins Hospital, Baltimore, Maryland"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Psychiatry and Behavioral Sciences, The Johns Hopkins University School of Medicine, The Johns Hopkins Hospital, Baltimore, Maryland",
+       "institution_ids": [
+        "https://openalex.org/I145311948",
+        "https://openalex.org/I2799853436",
+        "https://openalex.org/I4210150714"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5055938537"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I145311948",
+    "https://openalex.org/I2799853436",
+    "https://openalex.org/I4210150714"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 2.4158,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 141,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.9014759,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 86,
+    "max": 98
+   },
+   "biblio": {
+    "volume": "54",
+    "issue": "3",
+    "first_page": "167",
+    "last_page": "173"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10949",
+    "display_name": "Genetic Neurodegenerative Diseases",
+    "score": 0.9848999977111816,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2804",
+     "display_name": "Cellular and Molecular Neuroscience"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/28",
+     "display_name": "Neuroscience"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10949",
+     "display_name": "Genetic Neurodegenerative Diseases",
+     "score": 0.9848999977111816,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2804",
+      "display_name": "Cellular and Molecular Neuroscience"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/28",
+      "display_name": "Neuroscience"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13275",
+     "display_name": "Medical and Health Sciences Research",
+     "score": 0.0017999999690800905,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3308",
+      "display_name": "Law"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10582",
+     "display_name": "Ethics in Clinical Research",
+     "score": 0.00139999995008111,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/huntington-s-disease",
+     "display_name": "Huntington's disease",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/genetic-testing",
+     "display_name": "genetic testing",
+     "score": 0.6759999990463257
+    },
+    {
+     "id": "https://openalex.org/keywords/predictive-testing",
+     "display_name": "predictive testing",
+     "score": 0.7519999742507935
+    },
+    {
+     "id": "https://openalex.org/keywords/self-selection",
+     "display_name": "self-selection",
+     "score": 0.8999999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/psychological-responses",
+     "display_name": "psychological reactions",
+     "score": 0.6930000185966492
+    },
+    {
+     "id": "https://openalex.org/keywords/emotional-coping",
+     "display_name": "emotional coping",
+     "score": 0.5059999823570251
+    },
+    {
+     "id": "https://openalex.org/keywords/genetic-risk-disclosure",
+     "display_name": "genetic risk disclosure",
+     "score": 0.6510000228881836
+    },
+    {
+     "id": "https://openalex.org/keywords/informed-consent",
+     "display_name": "informed consent",
+     "score": 0.375
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C134534832",
+     "wikidata": "https://www.wikidata.org/wiki/Q285223",
+     "display_name": "Predictive testing",
+     "level": 3,
+     "score": 0.7163984179496765
+    },
+    {
+     "id": "https://openalex.org/C2779134260",
+     "wikidata": "https://www.wikidata.org/wiki/Q12136",
+     "display_name": "Disease",
+     "level": 2,
+     "score": 0.6778450012207031
+    },
+    {
+     "id": "https://openalex.org/C2780673598",
+     "wikidata": "https://www.wikidata.org/wiki/Q285223",
+     "display_name": "Genetic testing",
+     "level": 2,
+     "score": 0.6347817182540894
+    },
+    {
+     "id": "https://openalex.org/C81917197",
+     "wikidata": "https://www.wikidata.org/wiki/Q628760",
+     "display_name": "Selection (genetic algorithm)",
+     "level": 2,
+     "score": 0.5168081521987915
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.4976556599140167
+    },
+    {
+     "id": "https://openalex.org/C70410870",
+     "wikidata": "https://www.wikidata.org/wiki/Q199906",
+     "display_name": "Clinical psychology",
+     "level": 1,
+     "score": 0.4304007887840271
+    },
+    {
+     "id": "https://openalex.org/C80227256",
+     "wikidata": "https://www.wikidata.org/wiki/Q1124169",
+     "display_name": "Genetic counseling",
+     "level": 2,
+     "score": 0.4263013005256653
+    },
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.4102737307548523
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.385400652885437
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.3843640685081482
+    },
+    {
+     "id": "https://openalex.org/C142724271",
+     "wikidata": "https://www.wikidata.org/wiki/Q7208",
+     "display_name": "Pathology",
+     "level": 1,
+     "score": 0.10087385773658752
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C126322002",
+     "wikidata": "https://www.wikidata.org/wiki/Q11180",
+     "display_name": "Internal medicine",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C151730666",
+     "wikidata": "https://www.wikidata.org/wiki/Q7205",
+     "display_name": "Paleontology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C54355233",
+     "wikidata": "https://www.wikidata.org/wiki/Q7162",
+     "display_name": "Genetics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [
+    {
+     "descriptor_ui": "D000328",
+     "descriptor_name": "Adult",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D000704",
+     "descriptor_name": "Analysis of Variance",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D005260",
+     "descriptor_name": "Female",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D005820",
+     "descriptor_name": "Genetic Testing",
+     "qualifier_ui": "Q000523",
+     "qualifier_name": "psychology",
+     "is_major_topic": true
+    },
+    {
+     "descriptor_ui": "D006801",
+     "descriptor_name": "Humans",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D006816",
+     "descriptor_name": "Huntington Disease",
+     "qualifier_ui": "Q000235",
+     "qualifier_name": "genetics",
+     "is_major_topic": true
+    },
+    {
+     "descriptor_ui": "D006816",
+     "descriptor_name": "Huntington Disease",
+     "qualifier_ui": "Q000523",
+     "qualifier_name": "psychology",
+     "is_major_topic": true
+    },
+    {
+     "descriptor_ui": "D008297",
+     "descriptor_name": "Male",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D008875",
+     "descriptor_name": "Middle Aged",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D011237",
+     "descriptor_name": "Predictive Value of Tests",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D011581",
+     "descriptor_name": "Psychological Tests",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D011795",
+     "descriptor_name": "Surveys and Questionnaires",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D012307",
+     "descriptor_name": "Risk Factors",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    },
+    {
+     "descriptor_ui": "D030881",
+     "descriptor_name": "Disclosure",
+     "qualifier_ui": null,
+     "qualifier_name": null,
+     "is_major_topic": false
+    }
+   ],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "doi:10.1002/ajmg.1320540303",
+     "doi": "https://doi.org/10.1002/ajmg.1320540303",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1002/ajmg.1320540303",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210224978",
+      "display_name": "American Journal of Medical Genetics",
+      "issn_l": "0148-7299",
+      "issn": [
+       "0148-7299",
+       "1096-8628"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "cwts-core",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "American Journal of Medical Genetics",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:7810574",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/7810574",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "American journal of medical genetics",
+     "raw_type": "Journal Article"
+    },
+    {
+     "id": "pmh:oai:repository.library.georgetown.edu:10822/526880",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://hdl.handle.net/10822/526880",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402467",
+      "display_name": "DigitalGeorgetown (Georgetown University Library)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4210145449",
+      "host_organization_name": "Center for Security and Emerging Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210145449"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "143910",
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [
+    {
+     "score": 0.9537000060081482,
+     "id": "https://metadata.un.org/sdg/3",
+     "display_name": "Good health and well-being"
+    }
+   ],
+   "study_designs": [
+    {
+     "id": "https://openalex.org/study-designs/observational-study",
+     "display_name": "Observational Study"
+    }
+   ],
+   "awards": [
+    {
+     "id": "https://openalex.org/G1456073749",
+     "display_name": "PRESYMPTOMATIC DNA TESTING FOR HUNTINGTONS DISEASE",
+     "funder_award_id": "R01MH046034",
+     "funder_id": "https://openalex.org/F4320337346",
+     "funder_display_name": "National Institute of Mental Health"
+    },
+    {
+     "id": "https://openalex.org/G2137558941",
+     "display_name": null,
+     "funder_award_id": "NS16375",
+     "funder_id": "https://openalex.org/F4320337359",
+     "funder_display_name": "National Institute of Neurological Disorders and Stroke"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320337346",
+     "display_name": "National Institute of Mental Health",
+     "ror": "https://ror.org/04xeg9z08"
+    },
+    {
+     "id": "https://openalex.org/F4320337359",
+     "display_name": "National Institute of Neurological Disorders and Stroke",
+     "ror": "https://ror.org/01s5ya894"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 45,
+   "referenced_works": [
+    "https://openalex.org/W237141987",
+    "https://openalex.org/W1856883449",
+    "https://openalex.org/W1953919449",
+    "https://openalex.org/W1970108086",
+    "https://openalex.org/W1976660319",
+    "https://openalex.org/W1980706507",
+    "https://openalex.org/W1982161324",
+    "https://openalex.org/W1985353896",
+    "https://openalex.org/W1986342670",
+    "https://openalex.org/W2000313457",
+    "https://openalex.org/W2000559212",
+    "https://openalex.org/W2006800661",
+    "https://openalex.org/W2012872347",
+    "https://openalex.org/W2016992973",
+    "https://openalex.org/W2019288377",
+    "https://openalex.org/W2025604103",
+    "https://openalex.org/W2035591500",
+    "https://openalex.org/W2057470661",
+    "https://openalex.org/W2062542648",
+    "https://openalex.org/W2065157876",
+    "https://openalex.org/W2068707760",
+    "https://openalex.org/W2076094520",
+    "https://openalex.org/W2077777774",
+    "https://openalex.org/W2081980340",
+    "https://openalex.org/W2082201848",
+    "https://openalex.org/W2104439540",
+    "https://openalex.org/W2114265172",
+    "https://openalex.org/W2114999674",
+    "https://openalex.org/W2115723104",
+    "https://openalex.org/W2117306860",
+    "https://openalex.org/W2119123380",
+    "https://openalex.org/W2121642311",
+    "https://openalex.org/W2123146946",
+    "https://openalex.org/W2132717709",
+    "https://openalex.org/W2152334927",
+    "https://openalex.org/W2170963612",
+    "https://openalex.org/W2242995343",
+    "https://openalex.org/W2319077694",
+    "https://openalex.org/W2402520724",
+    "https://openalex.org/W2407639131",
+    "https://openalex.org/W2427501341",
+    "https://openalex.org/W2462335796",
+    "https://openalex.org/W2500394570",
+    "https://openalex.org/W4237257411",
+    "https://openalex.org/W4249315256"
+   ],
+   "related_works": [
+    "https://openalex.org/W117885193",
+    "https://openalex.org/W3011071809",
+    "https://openalex.org/W4249860279",
+    "https://openalex.org/W2068707760",
+    "https://openalex.org/W2119123380",
+    "https://openalex.org/W1989296618",
+    "https://openalex.org/W2136260979",
+    "https://openalex.org/W2062542648",
+    "https://openalex.org/W2151385583",
+    "https://openalex.org/W4229677579"
+   ],
+   "abstract_inverted_index": {
+    "Several": [
+     0
+    ],
+    "studies": [
+     1
+    ],
+    "have": [
+     2,
+     18,
+     207
+    ],
+    "reported": [
+     3
+    ],
+    "favorable": [
+     4,
+     166,
+     221
+    ],
+    "psychological": [
+     5,
+     42
+    ],
+    "reactions": [
+     6,
+     43,
+     222
+    ],
+    "to": [
+     7,
+     36,
+     55,
+     83,
+     154,
+     168,
+     197,
+     203,
+     223,
+     236
+    ],
+    "predictive": [
+     8
+    ],
+    "testing": [
+     9,
+     30,
+     70,
+     91,
+     225,
+     229
+    ],
+    "for": [
+     10,
+     165
+    ],
+    "Huntington's": [
+     11
+    ],
+    "disease": [
+     12,
+     183
+    ],
+    "(HD).": [
+     13
+    ],
+    "However,": [
+     14
+    ],
+    "few": [
+     15
+    ],
+    "at-risk": [
+     16,
+     27,
+     62
+    ],
+    "persons": [
+     17,
+     49,
+     63,
+     73,
+     80,
+     89,
+     125,
+     161
+    ],
+    "been": [
+     19,
+     76,
+     113
+    ],
+    "tested,": [
+     20
+    ],
+    "and": [
+     21,
+     71,
+     139,
+     243
+    ],
+    "there": [
+     22
+    ],
+    "is": [
+     23,
+     234
+    ],
+    "evidence": [
+     24
+    ],
+    "that": [
+     25,
+     158,
+     176,
+     218
+    ],
+    "some": [
+     26,
+     93,
+     146
+    ],
+    "people": [
+     28,
+     188,
+     192
+    ],
+    "avoid": [
+     29
+    ],
+    "because": [
+     31,
+     115
+    ],
+    "they": [
+     32,
+     52,
+     116
+    ],
+    "fear": [
+     33
+    ],
+    "being": [
+     34
+    ],
+    "unable": [
+     35
+    ],
+    "cope": [
+     37
+    ],
+    "with": [
+     38,
+     120,
+     135,
+     238
+    ],
+    "the": [
+     39,
+     99,
+     108,
+     127,
+     141,
+     159,
+     219,
+     241,
+     249
+    ],
+    "information.": [
+     40
+    ],
+    "Favorable": [
+     41
+    ],
+    "may": [
+     44
+    ],
+    "result": [
+     45
+    ],
+    "from": [
+     46
+    ],
+    "self-selection": [
+     47
+    ],
+    "of": [
+     48,
+     107,
+     172,
+     240,
+     245
+    ],
+    "who": [
+     50,
+     64,
+     74,
+     143,
+     193
+    ],
+    "believe": [
+     51
+    ],
+    "are": [
+     53,
+     162
+    ],
+    "better-equipped": [
+     54
+    ],
+    "handle": [
+     56
+    ],
+    "\"bad": [
+     57
+    ],
+    "news.\"": [
+     58
+    ],
+    "We": [
+     59,
+     156,
+     212
+    ],
+    "surveyed": [
+     60
+    ],
+    "32": [
+     61
+    ],
+    "had": [
+     65,
+     75,
+     111,
+     130,
+     144
+    ],
+    "considered,": [
+     66
+    ],
+    "but": [
+     67
+    ],
+    "not": [
+     68,
+     82,
+     112,
+     150,
+     187,
+     195
+    ],
+    "chosen,": [
+     69
+    ],
+    "66": [
+     72
+    ],
+    "previously": [
+     77
+    ],
+    "tested.": [
+     78
+    ],
+    "Twelve": [
+     79
+    ],
+    "decided": [
+     81
+    ],
+    "be": [
+     84,
+     198,
+     201,
+     214
+    ],
+    "tested": [
+     85,
+     114,
+     199
+    ],
+    "(No": [
+     86
+    ],
+    "group);": [
+     87
+    ],
+    "20": [
+     88
+    ],
+    "postponed": [
+     90
+    ],
+    "until": [
+     92
+    ],
+    "later": [
+     94
+    ],
+    "date": [
+     95
+    ],
+    "(Maybe": [
+     96
+    ],
+    "group).": [
+     97
+    ],
+    "Of": [
+     98
+    ],
+    "two": [
+     100
+    ],
+    "untested": [
+     101
+    ],
+    "groups,": [
+     102
+    ],
+    "a": [
+     103,
+     177
+    ],
+    "significantly": [
+     104
+    ],
+    "greater": [
+     105
+    ],
+    "number": [
+     106
+    ],
+    "No": [
+     109
+    ],
+    "group": [
+     110,
+     129
+    ],
+    "anticipated": [
+     117,
+     133,
+     145
+    ],
+    "problems": [
+     118,
+     134
+    ],
+    "associated": [
+     119
+    ],
+    "their": [
+     121,
+     136,
+     152
+    ],
+    "emotional": [
+     122,
+     137
+    ],
+    "reactions.": [
+     123
+    ],
+    "The": [
+     124
+    ],
+    "in": [
+     126
+    ],
+    "Tested": [
+     128,
+     160
+    ],
+    "less": [
+     131
+    ],
+    "often": [
+     132
+    ],
+    "reactions;": [
+     138
+    ],
+    "among": [
+     140
+    ],
+    "minority": [
+     142,
+     179
+    ],
+    "problems,": [
+     147
+    ],
+    "most": [
+     148
+    ],
+    "did": [
+     149
+    ],
+    "question": [
+     151
+    ],
+    "ability": [
+     153
+    ],
+    "cope.": [
+     155
+    ],
+    "conclude": [
+     157
+    ],
+    "psychologically": [
+     163
+    ],
+    "selected": [
+     164
+    ],
+    "responses": [
+     167
+    ],
+    "genetic": [
+     169,
+     182
+    ],
+    "testing.": [
+     170
+    ],
+    "Surveys": [
+     171
+    ],
+    "health": [
+     173
+    ],
+    "professionals": [
+     174
+    ],
+    "suggest": [
+     175
+    ],
+    "sizable": [
+     178
+    ],
+    "would": [
+     180,
+     194
+    ],
+    "disclose": [
+     181
+    ],
+    "risk": [
+     184
+    ],
+    "whether": [
+     185
+    ],
+    "or": [
+     186,
+     206
+    ],
+    "want": [
+     189
+    ],
+    "it.": [
+     190
+    ],
+    "Thus,": [
+     191
+    ],
+    "choose": [
+     196
+    ],
+    "might": [
+     200
+    ],
+    "persuaded": [
+     202
+    ],
+    "do": [
+     204
+    ],
+    "so,": [
+     205
+    ],
+    "results": [
+     208
+    ],
+    "thrust": [
+     209
+    ],
+    "upon": [
+     210
+    ],
+    "them.": [
+     211
+    ],
+    "should": [
+     213
+    ],
+    "wary": [
+     215
+    ],
+    "about": [
+     216
+    ],
+    "assuming": [
+     217
+    ],
+    "generally": [
+     220
+    ],
+    "HD": [
+     224
+    ],
+    "will": [
+     226
+    ],
+    "continue": [
+     227
+    ],
+    "when": [
+     228
+    ],
+    "becomes": [
+     230
+    ],
+    "more": [
+     231
+    ],
+    "widespread,": [
+     232
+    ],
+    "as": [
+     233
+    ],
+    "likely": [
+     235
+    ],
+    "happen": [
+     237
+    ],
+    "simplification": [
+     239
+    ],
+    "technology": [
+     242
+    ],
+    "acceptance": [
+     244
+    ],
+    "these": [
+     246
+    ],
+    "tests": [
+     247
+    ],
+    "by": [
+     248
+    ],
+    "medical": [
+     250
+    ],
+    "community.": [
+     251
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2132821877",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2017,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2016,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2015,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2014,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2013,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2012,
+     "cited_by_count": 3
+    }
+   ],
+   "updated_date": "2026-11-28T09:27:14.034486",
+   "created_date": "2016-06-24T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2147084679",
+   "doi": "https://doi.org/10.1002/qsar.200510161",
+   "title": "On Selection of Training and Test Sets for the Development of Predictive QSAR models",
+   "display_name": "On Selection of Training and Test Sets for the Development of Predictive QSAR models",
+   "alternate_titles": [],
+   "relevance_score": 71.04653,
+   "publication_year": 2006,
+   "publication_date": "2006-03-01",
+   "ids": {
+    "openalex": "https://openalex.org/W2147084679",
+    "doi": "https://doi.org/10.1002/qsar.200510161",
+    "mag": "2147084679"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1002/qsar.200510161",
+    "doi": "https://doi.org/10.1002/qsar.200510161",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/qsar.200510161",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S109728397",
+     "display_name": "QSAR & Combinatorial Science",
+     "issn_l": "1611-020X",
+     "issn": [
+      "1611-020X",
+      "1611-0218"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "QSAR &amp; Combinatorial Science",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2147084679"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "J.\u2005Thomas Leonard",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I170979836",
+       "display_name": "Jadavpur University",
+       "ror": "https://ror.org/02af4h012",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I170979836"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "J.\u2005Thomas Leonard",
+     "raw_affiliation_strings": [
+      "Drug Theoretics & Cheminformatics Lab, Division of Medicinal & Pharmaceutical Chemistry, Department of Pharmaceutical Technology, Jadavpur University, Kolkata 700 032, India, URL: http://www.geocities.com/kunalroy_in, Tel: +91-33-28670786"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Drug Theoretics & Cheminformatics Lab, Division of Medicinal & Pharmaceutical Chemistry, Department of Pharmaceutical Technology, Jadavpur University, Kolkata 700 032, India, URL: http://www.geocities.com/kunalroy_in, Tel: +91-33-28670786",
+       "institution_ids": [
+        "https://openalex.org/I170979836"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5087029647",
+      "display_name": "Kunal Roy",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-4486-8074",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4486-8074"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I170979836",
+       "display_name": "Jadavpur University",
+       "ror": "https://ror.org/02af4h012",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I170979836"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Kunal Roy",
+     "raw_affiliation_strings": [
+      "Drug Theoretics & Cheminformatics Lab, Division of Medicinal & Pharmaceutical Chemistry, Department of Pharmaceutical Technology, Jadavpur University, Kolkata 700 032, India, URL: http://www.geocities.com/kunalroy_in, Tel: +91-33-28670786"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Drug Theoretics & Cheminformatics Lab, Division of Medicinal & Pharmaceutical Chemistry, Department of Pharmaceutical Technology, Jadavpur University, Kolkata 700 032, India, URL: http://www.geocities.com/kunalroy_in, Tel: +91-33-28670786",
+       "institution_ids": [
+        "https://openalex.org/I170979836"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5087029647"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I170979836"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 6.7985,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 273,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.98752998,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 87,
+    "max": 100
+   },
+   "biblio": {
+    "volume": "25",
+    "issue": "3",
+    "first_page": "235",
+    "last_page": "251"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10211",
+    "display_name": "Computational Drug Discovery Methods",
+    "score": 0.9990000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3002",
+     "display_name": "Drug Discovery"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/30",
+     "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10211",
+     "display_name": "Computational Drug Discovery Methods",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3002",
+      "display_name": "Drug Discovery"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/30",
+      "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11948",
+     "display_name": "Machine Learning in Materials Science",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2505",
+      "display_name": "Materials Chemistry"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/25",
+      "display_name": "Materials Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10640",
+     "display_name": "Spectroscopy and Chemometric Analyses",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1602",
+      "display_name": "Analytical Chemistry"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/16",
+      "display_name": "Chemistry"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/qsar-model-validation",
+     "display_name": "QSAR model validation",
+     "score": 0.875
+    },
+    {
+     "id": "https://openalex.org/keywords/k-means-clustering",
+     "display_name": "K-means clustering",
+     "score": 0.8209999799728394
+    },
+    {
+     "id": "https://openalex.org/keywords/factor-scores",
+     "display_name": "factor scores",
+     "score": 0.8259999752044678
+    },
+    {
+     "id": "https://openalex.org/keywords/descriptor-space",
+     "display_name": "descriptor space",
+     "score": 0.8550000190734863
+    },
+    {
+     "id": "https://openalex.org/keywords/internal-and-external-validation",
+     "display_name": "internal and external validation",
+     "score": 0.8140000104904175
+    },
+    {
+     "id": "https://openalex.org/keywords/predictive-qsar-models",
+     "display_name": "predictive QSAR models",
+     "score": 0.8019999861717224
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C164126121",
+     "wikidata": "https://www.wikidata.org/wiki/Q766383",
+     "display_name": "Quantitative structure\u2013activity relationship",
+     "level": 2,
+     "score": 0.8189511299133301
+    },
+    {
+     "id": "https://openalex.org/C2779545769",
+     "wikidata": "https://www.wikidata.org/wiki/Q5135364",
+     "display_name": "Closeness",
+     "level": 2,
+     "score": 0.6764888167381287
+    },
+    {
+     "id": "https://openalex.org/C169903167",
+     "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+     "display_name": "Test set",
+     "level": 2,
+     "score": 0.6221347451210022
+    },
+    {
+     "id": "https://openalex.org/C177264268",
+     "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+     "display_name": "Set (abstract data type)",
+     "level": 2,
+     "score": 0.6182365417480469
+    },
+    {
+     "id": "https://openalex.org/C60798267",
+     "wikidata": "https://www.wikidata.org/wiki/Q1226939",
+     "display_name": "Division (mathematics)",
+     "level": 2,
+     "score": 0.5411597490310669
+    },
+    {
+     "id": "https://openalex.org/C81917197",
+     "wikidata": "https://www.wikidata.org/wiki/Q628760",
+     "display_name": "Selection (genetic algorithm)",
+     "level": 2,
+     "score": 0.5165480971336365
+    },
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.49181345105171204
+    },
+    {
+     "id": "https://openalex.org/C51632099",
+     "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+     "display_name": "Training set",
+     "level": 2,
+     "score": 0.4827286899089813
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.445436954498291
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.44484007358551025
+    },
+    {
+     "id": "https://openalex.org/C33923547",
+     "wikidata": "https://www.wikidata.org/wiki/Q395",
+     "display_name": "Mathematics",
+     "level": 0,
+     "score": 0.44399991631507874
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.42288511991500854
+    },
+    {
+     "id": "https://openalex.org/C16910744",
+     "wikidata": "https://www.wikidata.org/wiki/Q7705759",
+     "display_name": "Test data",
+     "level": 2,
+     "score": 0.41341355443000793
+    },
+    {
+     "id": "https://openalex.org/C124101348",
+     "wikidata": "https://www.wikidata.org/wiki/Q172491",
+     "display_name": "Data mining",
+     "level": 1,
+     "score": 0.3925260305404663
+    },
+    {
+     "id": "https://openalex.org/C18903297",
+     "wikidata": "https://www.wikidata.org/wiki/Q7150",
+     "display_name": "Ecology",
+     "level": 1,
+     "score": 0.07628145813941956
+    },
+    {
+     "id": "https://openalex.org/C134306372",
+     "wikidata": "https://www.wikidata.org/wiki/Q7754",
+     "display_name": "Mathematical analysis",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C94375191",
+     "wikidata": "https://www.wikidata.org/wiki/Q11205",
+     "display_name": "Arithmetic",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1002/qsar.200510161",
+     "doi": "https://doi.org/10.1002/qsar.200510161",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1002/qsar.200510161",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S109728397",
+      "display_name": "QSAR & Combinatorial Science",
+      "issn_l": "1611-020X",
+      "issn": [
+       "1611-020X",
+       "1611-0218"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "cwts-core"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "QSAR &amp; Combinatorial Science",
+     "raw_type": "journal-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 24,
+   "referenced_works": [
+    "https://openalex.org/W87882273",
+    "https://openalex.org/W582668607",
+    "https://openalex.org/W1531310768",
+    "https://openalex.org/W1967716230",
+    "https://openalex.org/W1985699832",
+    "https://openalex.org/W1986434893",
+    "https://openalex.org/W2011262748",
+    "https://openalex.org/W2015928143",
+    "https://openalex.org/W2024944699",
+    "https://openalex.org/W2048312836",
+    "https://openalex.org/W2052226480",
+    "https://openalex.org/W2052915561",
+    "https://openalex.org/W2055280453",
+    "https://openalex.org/W2067599110",
+    "https://openalex.org/W2086190989",
+    "https://openalex.org/W2087661061",
+    "https://openalex.org/W2089511307",
+    "https://openalex.org/W2126963804",
+    "https://openalex.org/W2138525748",
+    "https://openalex.org/W2139315699",
+    "https://openalex.org/W2180364919",
+    "https://openalex.org/W2201106676",
+    "https://openalex.org/W2432526971",
+    "https://openalex.org/W2766040292"
+   ],
+   "related_works": [
+    "https://openalex.org/W1995487044",
+    "https://openalex.org/W2999197824",
+    "https://openalex.org/W1571439140",
+    "https://openalex.org/W2770812923",
+    "https://openalex.org/W1996851544",
+    "https://openalex.org/W1996656176",
+    "https://openalex.org/W2014059083",
+    "https://openalex.org/W2085890279",
+    "https://openalex.org/W55878058",
+    "https://openalex.org/W1988337892"
+   ],
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     184
+    ],
+    "development": [
+     1
+    ],
+    "of": [
+     2,
+     22,
+     32,
+     60,
+     93,
+     98,
+     101,
+     137,
+     140,
+     153,
+     164,
+     168,
+     175,
+     186,
+     214,
+     224,
+     237,
+     243,
+     253,
+     265,
+     267
+    ],
+    "predictive": [
+     3,
+     86,
+     277
+    ],
+    "QSAR": [
+     4,
+     33,
+     196,
+     210,
+     278
+    ],
+    "models": [
+     5,
+     34,
+     87
+    ],
+    "depends": [
+     6
+    ],
+    "not": [
+     7,
+     89
+    ],
+    "only": [
+     8
+    ],
+    "on": [
+     9,
+     15,
+     47,
+     161,
+     190,
+     234
+    ],
+    "the": [
+     10,
+     16,
+     20,
+     30,
+     57,
+     61,
+     71,
+     83,
+     94,
+     102,
+     141,
+     146,
+     151,
+     162,
+     165,
+     169,
+     176,
+     180,
+     191,
+     212,
+     215,
+     222,
+     225,
+     229,
+     235,
+     241,
+     244
+    ],
+    "statistical": [
+     11
+    ],
+    "method": [
+     12,
+     264
+    ],
+    "but": [
+     13
+    ],
+    "also": [
+     14
+    ],
+    "algorithm": [
+     17
+    ],
+    "used": [
+     18,
+     260
+    ],
+    "for": [
+     19,
+     35,
+     56,
+     240,
+     275
+    ],
+    "selection": [
+     21,
+     152
+    ],
+    "training": [
+     23,
+     72,
+     106,
+     128,
+     154,
+     177,
+     226,
+     245,
+     254,
+     271
+    ],
+    "and": [
+     24,
+     44,
+     73,
+     107,
+     116,
+     129,
+     155,
+     246,
+     255,
+     272
+    ],
+    "test": [
+     25,
+     74,
+     108,
+     130,
+     156,
+     170,
+     216,
+     247,
+     273
+    ],
+    "sets.": [
+     26
+    ],
+    "Here,": [
+     27
+    ],
+    "we": [
+     28,
+     249
+    ],
+    "describe": [
+     29
+    ],
+    "validation": [
+     31,
+     118,
+     123
+    ],
+    "three": [
+     36
+    ],
+    "data": [
+     37,
+     53,
+     103,
+     268
+    ],
+    "sets": [
+     38,
+     75,
+     104,
+     131,
+     157,
+     257,
+     274
+    ],
+    "with": [
+     39
+    ],
+    "different": [
+     40
+    ],
+    "sizes": [
+     41
+    ],
+    "(n=35,": [
+     42
+    ],
+    "56": [
+     43
+    ],
+    "87)": [
+     45
+    ],
+    "based": [
+     46,
+     134,
+     160,
+     189
+    ],
+    "random": [
+     48,
+     79,
+     99
+    ],
+    "division,": [
+     49
+    ],
+    "sorted": [
+     50
+    ],
+    "biological": [
+     51,
+     67,
+     147
+    ],
+    "activity": [
+     52,
+     68,
+     148
+    ],
+    "andK\u2010means": [
+     54
+    ],
+    "clusters": [
+     55,
+     136
+    ],
+    "factor": [
+     58,
+     138
+    ],
+    "scores": [
+     59,
+     139
+    ],
+    "original": [
+     62
+    ],
+    "variable": [
+     63
+    ],
+    "matrix": [
+     64
+    ],
+    "along": [
+     65,
+     144
+    ],
+    "with/without": [
+     66,
+     145
+    ],
+    "values.": [
+     69,
+     149
+    ],
+    "When": [
+     70
+    ],
+    "were": [
+     76,
+     88,
+     125,
+     132
+    ],
+    "generated": [
+     77
+    ],
+    "by": [
+     78,
+     82
+    ],
+    "division": [
+     80,
+     100,
+     242,
+     252,
+     266
+    ],
+    "or": [
+     81
+    ],
+    "activity\u2010range": [
+     84
+    ],
+    "algorithm,": [
+     85
+    ],
+    "obtained": [
+     90,
+     126
+    ],
+    "in": [
+     91,
+     179,
+     228
+    ],
+    "most": [
+     92
+    ],
+    "cases.": [
+     95
+    ],
+    "In": [
+     96
+    ],
+    "case": [
+     97
+    ],
+    "into": [
+     105,
+     270
+    ],
+    "sets,": [
+     109,
+     248
+    ],
+    "there": [
+     110
+    ],
+    "is": [
+     111,
+     188
+    ],
+    "no": [
+     112
+    ],
+    "correlation": [
+     113
+    ],
+    "between": [
+     114
+    ],
+    "internal": [
+     115
+    ],
+    "external": [
+     117,
+     122
+    ],
+    "statistics.": [
+     119
+    ],
+    "However,": [
+     120
+    ],
+    "good": [
+     121
+    ],
+    "statistics": [
+     124
+    ],
+    "when": [
+     127
+    ],
+    "selected": [
+     133
+    ],
+    "onK\u2010means": [
+     135
+    ],
+    "descriptor": [
+     142,
+     182,
+     231
+    ],
+    "space": [
+     143
+    ],
+    "So,": [
+     150
+    ],
+    "should": [
+     158
+    ],
+    "be": [
+     159,
+     219,
+     259
+    ],
+    "proximity": [
+     163
+    ],
+    "representative": [
+     166,
+     173
+    ],
+    "points": [
+     167,
+     174,
+     213,
+     223
+    ],
+    "set": [
+     171,
+     178,
+     217,
+     227,
+     269
+    ],
+    "to": [
+     172,
+     207,
+     221
+    ],
+    "multidimensional": [
+     181,
+     230
+    ],
+    "space.": [
+     183,
+     232
+    ],
+    "concept": [
+     185
+    ],
+    "closeness": [
+     187
+    ],
+    "general": [
+     192
+    ],
+    "assumption": [
+     193
+    ],
+    "underlying": [
+     194
+    ],
+    "all": [
+     195
+    ],
+    "theories:": [
+     197
+    ],
+    "similar": [
+     198,
+     201
+    ],
+    "compounds": [
+     199
+    ],
+    "have": [
+     200
+    ],
+    "activities.": [
+     202
+    ],
+    "Thus,": [
+     203
+    ],
+    "if": [
+     204
+    ],
+    "one": [
+     205
+    ],
+    "wishes": [
+     206
+    ],
+    "validate": [
+     208
+    ],
+    "a": [
+     209,
+     262
+    ],
+    "model,": [
+     211
+    ],
+    "must": [
+     218
+    ],
+    "close": [
+     220
+    ],
+    "Based": [
+     233
+    ],
+    "results": [
+     236
+    ],
+    "several": [
+     238
+    ],
+    "methods": [
+     239
+    ],
+    "propose": [
+     250
+    ],
+    "thatK\u2010means\u2010cluster\u2010based": [
+     251
+    ],
+    "prediction": [
+     256
+    ],
+    "can": [
+     258
+    ],
+    "as": [
+     261
+    ],
+    "reliable": [
+     263
+    ],
+    "developing": [
+     276
+    ],
+    "models.": [
+     279
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2147084679",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 12
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 9
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 13
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 16
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 15
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 14
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 18
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 11
+    },
+    {
+     "year": 2018,
+     "cited_by_count": 11
+    },
+    {
+     "year": 2017,
+     "cited_by_count": 12
+    },
+    {
+     "year": 2016,
+     "cited_by_count": 9
+    },
+    {
+     "year": 2015,
+     "cited_by_count": 14
+    },
+    {
+     "year": 2014,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2013,
+     "cited_by_count": 17
+    },
+    {
+     "year": 2012,
+     "cited_by_count": 17
+    }
+   ],
+   "updated_date": "2026-11-28T09:27:14.034486",
+   "created_date": "2016-06-24T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=Predictive%20test%20selection&per-page=3"
+}

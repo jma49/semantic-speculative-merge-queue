@@ -1,0 +1,3025 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 555005,
+  "db_response_time_ms": 465,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (Understanding \"and\" improving regression test selection in continuous integration) in the title, abstract, or full text",
+   "x_new_oql": "get works with (Understanding \"and\" improving regression test selection in continuous integration) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "Understanding and improving regression test selection in continuous integration",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:Understanding and improving regression test selection in continuous integration&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W3006447419",
+   "doi": "https://doi.org/10.1109/issre.2019.00031",
+   "title": "Understanding and Improving Regression Test Selection in Continuous Integration",
+   "display_name": "Understanding and Improving Regression Test Selection in Continuous Integration",
+   "alternate_titles": [],
+   "relevance_score": 331.13522,
+   "publication_year": 2019,
+   "publication_date": "2019-10-01",
+   "ids": {
+    "openalex": "https://openalex.org/W3006447419",
+    "doi": "https://doi.org/10.1109/issre.2019.00031",
+    "mag": "3006447419"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/issre.2019.00031",
+    "doi": "https://doi.org/10.1109/issre.2019.00031",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/issre.2019.00031",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210220341",
+     "display_name": "Proceedings/Proceedings - International Symposium on Software Reliability Engineering",
+     "issn_l": "1071-9458",
+     "issn": [
+      "1071-9458",
+      "2332-6549"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2019 IEEE 30th International Symposium on Software Reliability Engineering (ISSRE)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4245624096",
+     "display_name": "2019 IEEE 30th International Symposium on Software Reliability Engineering (ISSRE)",
+     "relationship": "volume",
+     "link_type": "volume"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W3006447419",
+    "https://openalex.org/W4245624096"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5081483504",
+      "display_name": "August Shi",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8239-3124",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8239-3124"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "ror": "https://ror.org/047426m28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "August Shi",
+     "raw_affiliation_strings": [
+      "University of Illinois at Urbana-Champaign",
+      "Department of Computer Science, University of Illinois at Urbana-Champaign, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Illinois at Urbana-Champaign",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Illinois at Urbana-Champaign, USA",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071707575",
+      "display_name": "Peiyuan Zhao",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "ror": "https://ror.org/047426m28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Peiyuan Zhao",
+     "raw_affiliation_strings": [
+      "University of Illinois at Urbana-Champaign",
+      "Department of Computer Science, University of Illinois at Urbana-Champaign, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Illinois at Urbana-Champaign",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Illinois at Urbana-Champaign, USA",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5081289583",
+      "display_name": "Darko Marinov",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5023-3492",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5023-3492"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "ror": "https://ror.org/047426m28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Darko Marinov",
+     "raw_affiliation_strings": [
+      "University of Illinois at Urbana-Champaign",
+      "Department of Computer Science, University of Illinois at Urbana-Champaign, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Illinois at Urbana-Champaign",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Illinois at Urbana-Champaign, USA",
+       "institution_ids": [
+        "https://openalex.org/I157725225"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I157725225"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 3.4524,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 67,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.93585494,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 92,
+    "max": 99
+   },
+   "biblio": {
+    "volume": "2019",
+    "issue": null,
+    "first_page": "228",
+    "last_page": "238"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10743",
+    "display_name": "Software Testing and Debugging Techniques",
+    "score": 0.9990000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1712",
+     "display_name": "Software"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.00039999998989515007,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.0003000000142492354,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/regression-test-selection",
+     "display_name": "regression test selection",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.9819999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/travis-ci",
+     "display_name": "Travis CI",
+     "score": 0.7870000004768372
+    },
+    {
+     "id": "https://openalex.org/keywords/test-failure-analysis",
+     "display_name": "test failure analysis",
+     "score": 0.49300000071525574
+    },
+    {
+     "id": "https://openalex.org/keywords/flaky-tests",
+     "display_name": "flaky tests",
+     "score": 0.9089999794960022
+    },
+    {
+     "id": "https://openalex.org/keywords/test-cost-reduction",
+     "display_name": "test cost reduction",
+     "score": 0.5529999732971191
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C161821725",
+     "wikidata": "https://www.wikidata.org/wiki/Q917415",
+     "display_name": "Regression testing",
+     "level": 5,
+     "score": 0.8957750797271729
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7306411266326904
+    },
+    {
+     "id": "https://openalex.org/C168065819",
+     "wikidata": "https://www.wikidata.org/wiki/Q845566",
+     "display_name": "Debugging",
+     "level": 2,
+     "score": 0.6037415266036987
+    },
+    {
+     "id": "https://openalex.org/C2779960059",
+     "wikidata": "https://www.wikidata.org/wiki/Q7113681",
+     "display_name": "Overhead (engineering)",
+     "level": 2,
+     "score": 0.5967133641242981
+    },
+    {
+     "id": "https://openalex.org/C200601418",
+     "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+     "display_name": "Reliability engineering",
+     "level": 1,
+     "score": 0.47975075244903564
+    },
+    {
+     "id": "https://openalex.org/C83546350",
+     "wikidata": "https://www.wikidata.org/wiki/Q1139051",
+     "display_name": "Regression",
+     "level": 2,
+     "score": 0.4476880729198456
+    },
+    {
+     "id": "https://openalex.org/C162443782",
+     "wikidata": "https://www.wikidata.org/wiki/Q1066228",
+     "display_name": "White-box testing",
+     "level": 5,
+     "score": 0.4273565709590912
+    },
+    {
+     "id": "https://openalex.org/C128942645",
+     "wikidata": "https://www.wikidata.org/wiki/Q1568346",
+     "display_name": "Test case",
+     "level": 3,
+     "score": 0.4258652329444885
+    },
+    {
+     "id": "https://openalex.org/C79974875",
+     "wikidata": "https://www.wikidata.org/wiki/Q483639",
+     "display_name": "Cloud computing",
+     "level": 2,
+     "score": 0.4241359531879425
+    },
+    {
+     "id": "https://openalex.org/C152877465",
+     "wikidata": "https://www.wikidata.org/wiki/Q208042",
+     "display_name": "Regression analysis",
+     "level": 2,
+     "score": 0.4222419559955597
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.3361450433731079
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.27978944778442383
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.17258545756340027
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.1677745282649994
+    },
+    {
+     "id": "https://openalex.org/C105795698",
+     "wikidata": "https://www.wikidata.org/wiki/Q12483",
+     "display_name": "Statistics",
+     "level": 1,
+     "score": 0.14748644828796387
+    },
+    {
+     "id": "https://openalex.org/C149091818",
+     "wikidata": "https://www.wikidata.org/wiki/Q2429814",
+     "display_name": "Software system",
+     "level": 3,
+     "score": 0.11544042825698853
+    },
+    {
+     "id": "https://openalex.org/C33923547",
+     "wikidata": "https://www.wikidata.org/wiki/Q395",
+     "display_name": "Mathematics",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C186846655",
+     "wikidata": "https://www.wikidata.org/wiki/Q3398377",
+     "display_name": "Software construction",
+     "level": 4,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "doi:10.1109/issre.2019.00031",
+     "doi": "https://doi.org/10.1109/issre.2019.00031",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/issre.2019.00031",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210220341",
+      "display_name": "Proceedings/Proceedings - International Symposium on Software Reliability Engineering",
+      "issn_l": "1071-9458",
+      "issn": [
+       "1071-9458",
+       "2332-6549"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2019 IEEE 30th International Symposium on Software Reliability Engineering (ISSRE)",
+     "raw_type": "proceedings-article"
+    },
+    {
+     "id": "mag:3041918695",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202002271557200497",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306512817",
+      "display_name": "IEEE Conference Proceedings",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "IEEE Conference Proceedings",
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 34,
+   "referenced_works": [
+    "https://openalex.org/W1970017388",
+    "https://openalex.org/W1978546859",
+    "https://openalex.org/W1985896931",
+    "https://openalex.org/W1991292921",
+    "https://openalex.org/W1995935241",
+    "https://openalex.org/W2014515160",
+    "https://openalex.org/W2020538887",
+    "https://openalex.org/W2026926213",
+    "https://openalex.org/W2088546249",
+    "https://openalex.org/W2115787393",
+    "https://openalex.org/W2144600533",
+    "https://openalex.org/W2150198410",
+    "https://openalex.org/W2347053969",
+    "https://openalex.org/W2512423865",
+    "https://openalex.org/W2547954490",
+    "https://openalex.org/W2590575400",
+    "https://openalex.org/W2591823109",
+    "https://openalex.org/W2703757306",
+    "https://openalex.org/W2740295334",
+    "https://openalex.org/W2740813876",
+    "https://openalex.org/W2741220297",
+    "https://openalex.org/W2767787791",
+    "https://openalex.org/W2768067395",
+    "https://openalex.org/W2794497357",
+    "https://openalex.org/W2794756405",
+    "https://openalex.org/W2901360723",
+    "https://openalex.org/W2901387825",
+    "https://openalex.org/W2901668404",
+    "https://openalex.org/W3144106047",
+    "https://openalex.org/W4235261662",
+    "https://openalex.org/W4245116308",
+    "https://openalex.org/W4254430216",
+    "https://openalex.org/W4394045010",
+    "https://openalex.org/W6799023542"
+   ],
+   "related_works": [
+    "https://openalex.org/W2911551244",
+    "https://openalex.org/W2901668404",
+    "https://openalex.org/W3177739655",
+    "https://openalex.org/W2794497357",
+    "https://openalex.org/W2793824205",
+    "https://openalex.org/W1991292921",
+    "https://openalex.org/W4403536335",
+    "https://openalex.org/W2560589728",
+    "https://openalex.org/W3164887505",
+    "https://openalex.org/W4283071959"
+   ],
+   "abstract_inverted_index": {
+    "Developers": [
+     0
+    ],
+    "rely": [
+     1
+    ],
+    "on": [
+     2,
+     102
+    ],
+    "regression": [
+     3,
+     16,
+     19,
+     36
+    ],
+    "testing": [
+     4,
+     20,
+     37,
+     114
+    ],
+    "in": [
+     5,
+     73,
+     140,
+     148,
+     190,
+     217
+    ],
+    "their": [
+     6,
+     55
+    ],
+    "continuous": [
+     7
+    ],
+    "integration": [
+     8
+    ],
+    "(CI)": [
+     9
+    ],
+    "environment": [
+     10
+    ],
+    "to": [
+     11,
+     117,
+     144,
+     170,
+     200
+    ],
+    "find": [
+     12,
+     107,
+     164
+    ],
+    "changes": [
+     13
+    ],
+    "that": [
+     14,
+     43,
+     88,
+     108,
+     165,
+     209
+    ],
+    "introduce": [
+     15
+    ],
+    "faults.": [
+     17
+    ],
+    "While": [
+     18
+    ],
+    "is": [
+     21,
+     134
+    ],
+    "widely": [
+     22
+    ],
+    "practiced,": [
+     23
+    ],
+    "it": [
+     24
+    ],
+    "can": [
+     25,
+     168,
+     211
+    ],
+    "be": [
+     26,
+     212
+    ],
+    "costly.": [
+     27
+    ],
+    "Regression": [
+     28
+    ],
+    "test": [
+     29,
+     156,
+     175,
+     181,
+     234
+    ],
+    "selection": [
+     30
+    ],
+    "(RTS)": [
+     31
+    ],
+    "reduces": [
+     32
+    ],
+    "the": [
+     33,
+     41,
+     47,
+     92,
+     100,
+     109,
+     123,
+     145,
+     201,
+     215,
+     218
+    ],
+    "cost": [
+     34
+    ],
+    "of": [
+     35,
+     91,
+     125
+    ],
+    "by": [
+     38,
+     46,
+     232
+    ],
+    "not": [
+     39,
+     135,
+     198,
+     223
+    ],
+    "running": [
+     40,
+     118
+    ],
+    "tests": [
+     42,
+     120
+    ],
+    "are": [
+     44,
+     177
+    ],
+    "unaffected": [
+     45
+    ],
+    "changes.": [
+     48,
+     204
+    ],
+    "Industry": [
+     49
+    ],
+    "has": [
+     50
+    ],
+    "adopted": [
+     51
+    ],
+    "module-level": [
+     52
+    ],
+    "RTS": [
+     53,
+     71,
+     86,
+     95,
+     110,
+     132,
+     166,
+     185,
+     210,
+     222
+    ],
+    "for": [
+     54,
+     127,
+     214
+    ],
+    "CI": [
+     56,
+     76,
+     151,
+     219
+    ],
+    "environment,": [
+     57,
+     77,
+     220
+    ],
+    "while": [
+     58
+    ],
+    "researchers": [
+     59
+    ],
+    "have": [
+     60
+    ],
+    "proposed": [
+     61
+    ],
+    "class-level": [
+     62,
+     70,
+     94
+    ],
+    "RTS.": [
+     63
+    ],
+    "In": [
+     64
+    ],
+    "this": [
+     65
+    ],
+    "paper,": [
+     66
+    ],
+    "we": [
+     67,
+     154,
+     163
+    ],
+    "compare": [
+     68
+    ],
+    "module-and": [
+     69,
+     93
+    ],
+    "techniques": [
+     72,
+     101,
+     111,
+     167,
+     186
+    ],
+    "a": [
+     74,
+     84,
+     128,
+     149
+    ],
+    "cloud-based": [
+     75,
+     150
+    ],
+    "Travis.": [
+     78
+    ],
+    "We": [
+     79,
+     97,
+     106
+    ],
+    "also": [
+     80,
+     228
+    ],
+    "develop": [
+     81
+    ],
+    "and": [
+     82,
+     161,
+     221
+    ],
+    "evaluate": [
+     83,
+     98
+    ],
+    "hybrid": [
+     85
+    ],
+    "technique": [
+     87
+    ],
+    "combines": [
+     89
+    ],
+    "aspects": [
+     90
+    ],
+    "techniques.": [
+     96
+    ],
+    "all": [
+     99,
+     119,
+     179
+    ],
+    "real": [
+     103
+    ],
+    "Travis": [
+     104
+    ],
+    "builds.": [
+     105
+    ],
+    "do": [
+     112
+    ],
+    "save": [
+     113
+    ],
+    "time": [
+     115,
+     126,
+     195,
+     226
+    ],
+    "compared": [
+     116
+    ],
+    "(RetestAll),": [
+     121
+    ],
+    "but": [
+     122,
+     227
+    ],
+    "percentage": [
+     124
+    ],
+    "full": [
+     129
+    ],
+    "build": [
+     130
+    ],
+    "using": [
+     131
+    ],
+    "(76.0%)": [
+     133
+    ],
+    "as": [
+     136,
+     138
+    ],
+    "low": [
+     137
+    ],
+    "found": [
+     139
+    ],
+    "previous": [
+     141
+    ],
+    "work,": [
+     142
+    ],
+    "due": [
+     143
+    ],
+    "extra": [
+     146
+    ],
+    "overhead": [
+     147
+    ],
+    "environment.": [
+     152
+    ],
+    "Moreover,": [
+     153
+    ],
+    "inspect": [
+     155
+    ],
+    "failures": [
+     157,
+     176,
+     197
+    ],
+    "from": [
+     158
+    ],
+    "RetestAll": [
+     159
+    ],
+    "builds,": [
+     160
+    ],
+    "although": [
+     162
+    ],
+    "miss": [
+     169
+    ],
+    "select": [
+     171
+    ],
+    "failed": [
+     172
+    ],
+    "tests,": [
+     173
+    ],
+    "these": [
+     174
+    ],
+    "almost": [
+     178
+    ],
+    "flaky": [
+     180,
+     233
+    ],
+    "failures.": [
+     182,
+     235
+    ],
+    "As": [
+     183
+    ],
+    "such,": [
+     184
+    ],
+    "provide": [
+     187
+    ],
+    "additional": [
+     188
+    ],
+    "value": [
+     189
+    ],
+    "helping": [
+     191
+    ],
+    "developers": [
+     192,
+     216,
+     231
+    ],
+    "avoid": [
+     193
+    ],
+    "wasting": [
+     194
+    ],
+    "debugging": [
+     196
+    ],
+    "related": [
+     199
+    ],
+    "recent": [
+     202
+    ],
+    "code": [
+     203
+    ],
+    "Overall,": [
+     205
+    ],
+    "our": [
+     206
+    ],
+    "results": [
+     207
+    ],
+    "show": [
+     208
+    ],
+    "beneficial": [
+     213
+    ],
+    "only": [
+     224
+    ],
+    "saves": [
+     225
+    ],
+    "avoids": [
+     229
+    ],
+    "misleading": [
+     230
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3006447419",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 12
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 9
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 8
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 16
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 9
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 7
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-11-25T09:40:18.809321",
+   "created_date": "2020-02-24T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4394045010",
+   "doi": "https://doi.org/10.5281/zenodo.3268233",
+   "title": "Dataset for Understanding and Improving Regression Test Selection in Continuous Integration",
+   "display_name": "Dataset for Understanding and Improving Regression Test Selection in Continuous Integration",
+   "alternate_titles": [],
+   "relevance_score": 293.3964,
+   "publication_year": 2019,
+   "publication_date": "2019-07-04",
+   "ids": {
+    "openalex": "https://openalex.org/W4394045010",
+    "doi": "https://doi.org/10.5281/zenodo.3268233"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:figshare.com:article/8797331",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://figshare.com/articles/Dataset_for_Understanding_and_Improving_Regression_Test_Selection_in_Continuous_Integration/8797331",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4377196282",
+     "display_name": "Figshare",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4210132348",
+     "host_organization_name": "Figshare (United Kingdom)",
+     "host_organization_lineage": [
+      "https://openalex.org/I4210132348"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Dataset"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4394045010"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "dataset",
+   "is_traditional": false,
+   "indexed_in": [
+    "datacite"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://figshare.com/articles/Dataset_for_Understanding_and_Improving_Regression_Test_Selection_in_Continuous_Integration/8797331",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Anonymous",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Anonymous",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 1,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10743",
+    "display_name": "Software Testing and Debugging Techniques",
+    "score": 0.9961000084877014,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1712",
+     "display_name": "Software"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.9961000084877014,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.002199999988079071,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.0013000000035390258,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/regression-test-selection",
+     "display_name": "regression test selection",
+     "score": 0.9950000047683716
+    },
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.9810000061988831
+    },
+    {
+     "id": "https://openalex.org/keywords/travis-ci",
+     "display_name": "Travis CI",
+     "score": 0.6880000233650208
+    },
+    {
+     "id": "https://openalex.org/keywords/test-suite-size-reduction",
+     "display_name": "test suite size reduction",
+     "score": 0.4300000071525574
+    },
+    {
+     "id": "https://openalex.org/keywords/software-testing",
+     "display_name": "software testing",
+     "score": 0.5299999713897705
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C161821725",
+     "wikidata": "https://www.wikidata.org/wiki/Q917415",
+     "display_name": "Regression testing",
+     "level": 5,
+     "score": 0.693535327911377
+    },
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.6036550998687744
+    },
+    {
+     "id": "https://openalex.org/C81917197",
+     "wikidata": "https://www.wikidata.org/wiki/Q628760",
+     "display_name": "Selection (genetic algorithm)",
+     "level": 2,
+     "score": 0.5829524993896484
+    },
+    {
+     "id": "https://openalex.org/C83546350",
+     "wikidata": "https://www.wikidata.org/wiki/Q1139051",
+     "display_name": "Regression",
+     "level": 2,
+     "score": 0.5011775493621826
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.43504953384399414
+    },
+    {
+     "id": "https://openalex.org/C105795698",
+     "wikidata": "https://www.wikidata.org/wiki/Q12483",
+     "display_name": "Statistics",
+     "level": 1,
+     "score": 0.38437581062316895
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.3399643898010254
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.33077472448349
+    },
+    {
+     "id": "https://openalex.org/C33923547",
+     "wikidata": "https://www.wikidata.org/wiki/Q395",
+     "display_name": "Mathematics",
+     "level": 0,
+     "score": 0.22355815768241882
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.15315702557563782
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.09644249081611633
+    },
+    {
+     "id": "https://openalex.org/C151730666",
+     "wikidata": "https://www.wikidata.org/wiki/Q7205",
+     "display_name": "Paleontology",
+     "level": 1,
+     "score": 0.07071885466575623
+    },
+    {
+     "id": "https://openalex.org/C186846655",
+     "wikidata": "https://www.wikidata.org/wiki/Q3398377",
+     "display_name": "Software construction",
+     "level": 4,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C149091818",
+     "wikidata": "https://www.wikidata.org/wiki/Q2429814",
+     "display_name": "Software system",
+     "level": 3,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 4,
+   "locations": [
+    {
+     "id": "pmh:oai:figshare.com:article/8797331",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://figshare.com/articles/Dataset_for_Understanding_and_Improving_Regression_Test_Selection_in_Continuous_Integration/8797331",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4377196282",
+      "display_name": "Figshare",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4210132348",
+      "host_organization_name": "Figshare (United Kingdom)",
+      "host_organization_lineage": [
+       "https://openalex.org/I4210132348"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Dataset"
+    },
+    {
+     "id": "pmh:oai:zenodo.org:3268234",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://zenodo.org/record/3268234",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400562",
+      "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I67311998",
+      "host_organization_name": "European Organization for Nuclear Research",
+      "host_organization_lineage": [
+       "https://openalex.org/I67311998"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "dataset"
+    },
+    {
+     "id": "doi:10.5281/zenodo.3268233",
+     "doi": "https://doi.org/10.5281/zenodo.3268233",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5281/zenodo.3268233",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400562",
+      "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I67311998",
+      "host_organization_name": "European Organization for Nuclear Research",
+      "host_organization_lineage": [
+       "https://openalex.org/I67311998"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Dataset"
+    },
+    {
+     "id": "doi:10.5281/zenodo.3268234",
+     "doi": "https://doi.org/10.5281/zenodo.3268234",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5281/zenodo.3268234",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400562",
+      "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I67311998",
+      "host_organization_name": "European Organization for Nuclear Research",
+      "host_organization_lineage": [
+       "https://openalex.org/I67311998"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Dataset"
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:figshare.com:article/8797331",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://figshare.com/articles/Dataset_for_Understanding_and_Improving_Regression_Test_Selection_in_Continuous_Integration/8797331",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4377196282",
+     "display_name": "Figshare",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4210132348",
+     "host_organization_name": "Figshare (United Kingdom)",
+     "host_organization_lineage": [
+      "https://openalex.org/I4210132348"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Dataset"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W4393783787",
+    "https://openalex.org/W3006447419",
+    "https://openalex.org/W3177739655",
+    "https://openalex.org/W4393793975",
+    "https://openalex.org/W7222927396",
+    "https://openalex.org/W2911551244",
+    "https://openalex.org/W4393642115",
+    "https://openalex.org/W7134023250",
+    "https://openalex.org/W4308643155",
+    "https://openalex.org/W4393471258"
+   ],
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "is": [
+     1
+    ],
+    "the": [
+     2,
+     5,
+     20
+    ],
+    "dataset": [
+     3,
+     17
+    ],
+    "for": [
+     4
+    ],
+    "paper": [
+     6
+    ],
+    "\"Understanding": [
+     7
+    ],
+    "and": [
+     8
+    ],
+    "Improving": [
+     9
+    ],
+    "Regression": [
+     10
+    ],
+    "Test": [
+     11
+    ],
+    "Selection": [
+     12
+    ],
+    "in": [
+     13
+    ],
+    "Continuous": [
+     14
+    ],
+    "Integration\".": [
+     15
+    ],
+    "The": [
+     16
+    ],
+    "consists": [
+     18
+    ],
+    "of": [
+     19,
+     35
+    ],
+    "logs": [
+     21
+    ],
+    "collected": [
+     22
+    ],
+    "from": [
+     23
+    ],
+    "running": [
+     24
+    ],
+    "RTS": [
+     25
+    ],
+    "tools": [
+     26
+    ],
+    "on": [
+     27
+    ],
+    "Travis": [
+     28
+    ],
+    "CI": [
+     29
+    ],
+    "along": [
+     30
+    ],
+    "with": [
+     31
+    ],
+    "a": [
+     32
+    ],
+    "CSV": [
+     33
+    ],
+    "summary": [
+     34
+    ],
+    "those": [
+     36
+    ],
+    "results.": [
+     37
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4394045010",
+   "counts_by_year": [
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-14T11:04:58.165337",
+   "created_date": "2024-04-07T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4311349067",
+   "doi": "https://doi.org/10.1145/3576038",
+   "title": "HybridCISave: A Combined Build and Test Selection Approach in Continuous Integration",
+   "display_name": "HybridCISave: A Combined Build and Test Selection Approach in Continuous Integration",
+   "alternate_titles": [],
+   "relevance_score": 40.305847,
+   "publication_year": 2023,
+   "publication_date": "2023-05-26",
+   "ids": {
+    "openalex": "https://openalex.org/W4311349067",
+    "doi": "https://doi.org/10.1145/3576038"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1145/3576038",
+    "doi": "https://doi.org/10.1145/3576038",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3576038",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3576038",
+    "source": {
+     "id": "https://openalex.org/S142627899",
+     "display_name": "ACM Transactions on Software Engineering and Methodology",
+     "issn_l": "1049-331X",
+     "issn": [
+      "1049-331X",
+      "1557-7392"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "ccf-a",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACM Transactions on Software Engineering and Methodology",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4311349067"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3576038",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031200648",
+      "display_name": "Xianhao Jin",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8536-1523",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8536-1523"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I859038795",
+       "display_name": "Virginia Tech",
+       "ror": "https://ror.org/02smfhw86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I859038795"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Xianhao Jin",
+     "raw_affiliation_strings": [
+      "Virginia Tech"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-8536-1523",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Virginia Tech",
+       "institution_ids": [
+        "https://openalex.org/I859038795"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5039701716",
+      "display_name": "Francisco Servant",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-6493-9389",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6493-9389"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I82767444",
+       "display_name": "Universidad de M\u00e1laga",
+       "ror": "https://ror.org/036b2ww28",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I82767444"
+       ]
+      }
+     ],
+     "countries": [
+      "ES"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Francisco Servant",
+     "raw_affiliation_strings": [
+      "Universidad de M\u00e1laga"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-6493-9389",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidad de M\u00e1laga",
+       "institution_ids": [
+        "https://openalex.org/I82767444"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 5.2968,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 32,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.959876,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 86,
+    "max": 99
+   },
+   "biblio": {
+    "volume": "32",
+    "issue": "4",
+    "first_page": "1",
+    "last_page": "39"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10743",
+    "display_name": "Software Testing and Debugging Techniques",
+    "score": 0.513700008392334,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1712",
+     "display_name": "Software"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10743",
+     "display_name": "Software Testing and Debugging Techniques",
+     "score": 0.513700008392334,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.2919999957084656,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.18440000712871552,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.9869999885559082
+    },
+    {
+     "id": "https://openalex.org/keywords/test-case-selection",
+     "display_name": "test selection",
+     "score": 0.9909999966621399
+    },
+    {
+     "id": "https://openalex.org/keywords/cost-reduction",
+     "display_name": "cost reduction",
+     "score": 0.593999981880188
+    },
+    {
+     "id": "https://openalex.org/keywords/ensemble-forecasting",
+     "display_name": "ensemble forecasting",
+     "score": 0.6039999723434448
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.8017902374267578
+    },
+    {
+     "id": "https://openalex.org/C2776654903",
+     "wikidata": "https://www.wikidata.org/wiki/Q2601463",
+     "display_name": "SAFER",
+     "level": 2,
+     "score": 0.6917015314102173
+    },
+    {
+     "id": "https://openalex.org/C81917197",
+     "wikidata": "https://www.wikidata.org/wiki/Q628760",
+     "display_name": "Selection (genetic algorithm)",
+     "level": 2,
+     "score": 0.5702217221260071
+    },
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.469509094953537
+    },
+    {
+     "id": "https://openalex.org/C200601418",
+     "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+     "display_name": "Reliability engineering",
+     "level": 1,
+     "score": 0.46910223364830017
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.436161607503891
+    },
+    {
+     "id": "https://openalex.org/C112930515",
+     "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+     "display_name": "Risk analysis (engineering)",
+     "level": 1,
+     "score": 0.4241589903831482
+    },
+    {
+     "id": "https://openalex.org/C42475967",
+     "wikidata": "https://www.wikidata.org/wiki/Q194292",
+     "display_name": "Operations research",
+     "level": 1,
+     "score": 0.3402147889137268
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.1739794909954071
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.09077656269073486
+    },
+    {
+     "id": "https://openalex.org/C38652104",
+     "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+     "display_name": "Computer security",
+     "level": 1,
+     "score": 0.09031030535697937
+    },
+    {
+     "id": "https://openalex.org/C151730666",
+     "wikidata": "https://www.wikidata.org/wiki/Q7205",
+     "display_name": "Paleontology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 4,
+   "locations": [
+    {
+     "id": "doi:10.1145/3576038",
+     "doi": "https://doi.org/10.1145/3576038",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3576038",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3576038",
+     "source": {
+      "id": "https://openalex.org/S142627899",
+      "display_name": "ACM Transactions on Software Engineering and Methodology",
+      "issn_l": "1049-331X",
+      "issn": [
+       "1049-331X",
+       "1557-7392"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "ccf-a",
+       "cwts-core",
+       "dongbi-a",
+       "jufo-3",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ACM Transactions on Software Engineering and Methodology",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:riuma.uma.es:10630/34857",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://hdl.handle.net/10630/34857",
+     "pdf_url": "https://riuma.uma.es/xmlui/bitstream/10630/34857/7/2023-TOSEM-3-self-archival1.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306401385",
+      "display_name": "Repositorio Institucional de la Universidad de M\u00e1laga (University of M\u00e1laga)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I82767444",
+      "host_organization_name": "Universidad de M\u00e1laga",
+      "host_organization_lineage": [
+       "https://openalex.org/I82767444"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "journal article"
+    },
+    {
+     "id": "pmh:oai:vtechworks.lib.vt.edu:10919/113407",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10919/113407",
+     "pdf_url": "https://vtechworks.lib.vt.edu/bitstreams/bc470d2e-b04e-4954-91e2-ead7f2583508/download",
+     "source": {
+      "id": "https://openalex.org/S4306400248",
+      "display_name": "VTechWorks (Virginia Tech)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I859038795",
+      "host_organization_name": "Virginia Tech",
+      "host_organization_lineage": [
+       "https://openalex.org/I859038795"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Article - Refereed"
+    },
+    {
+     "id": "pmh:oai:zenodo.org:13859435",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://zenodo.org/records/13859435",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400562",
+      "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I67311998",
+      "host_organization_name": "European Organization for Nuclear Research",
+      "host_organization_lineage": [
+       "https://openalex.org/I67311998"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.1145/3576038",
+    "doi": "https://doi.org/10.1145/3576038",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3576038",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3576038",
+    "source": {
+     "id": "https://openalex.org/S142627899",
+     "display_name": "ACM Transactions on Software Engineering and Methodology",
+     "issn_l": "1049-331X",
+     "issn": [
+      "1049-331X",
+      "1557-7392"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "ccf-a",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACM Transactions on Software Engineering and Methodology",
+    "raw_type": "journal-article"
+   },
+   "sustainable_development_goals": [
+    {
+     "score": 0.5378999710083008,
+     "id": "https://metadata.un.org/sdg/9",
+     "display_name": "Industry, innovation and infrastructure"
+    }
+   ],
+   "study_designs": [],
+   "awards": [
+    {
+     "id": "https://openalex.org/G2493943555",
+     "display_name": null,
+     "funder_award_id": "C01INVESDIST",
+     "funder_id": "https://openalex.org/F4320324496",
+     "funder_display_name": "Universidad Rey Juan Carlos"
+    },
+    {
+     "id": "https://openalex.org/G4862290596",
+     "display_name": "CAREER: Autonomous Targeted Software Veri\ufb01cation",
+     "funder_award_id": "2046403",
+     "funder_id": "https://openalex.org/F4320306076",
+     "funder_display_name": "National Science Foundation"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320306076",
+     "display_name": "National Science Foundation",
+     "ror": "https://ror.org/021nxhr62"
+    },
+    {
+     "id": "https://openalex.org/F4320324496",
+     "display_name": "Universidad Rey Juan Carlos",
+     "ror": "https://ror.org/01v5cv687"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4311349067.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4311349067.grobid-xml"
+   },
+   "referenced_works_count": 123,
+   "referenced_works": [
+    "https://openalex.org/W14428130",
+    "https://openalex.org/W1563389685",
+    "https://openalex.org/W1564363189",
+    "https://openalex.org/W1619336345",
+    "https://openalex.org/W1965854491",
+    "https://openalex.org/W1971972080",
+    "https://openalex.org/W1985896931",
+    "https://openalex.org/W1991292921",
+    "https://openalex.org/W1999673860",
+    "https://openalex.org/W2014515160",
+    "https://openalex.org/W2020538887",
+    "https://openalex.org/W2029500775",
+    "https://openalex.org/W2032330383",
+    "https://openalex.org/W2040915209",
+    "https://openalex.org/W2048499643",
+    "https://openalex.org/W2062749801",
+    "https://openalex.org/W2086346901",
+    "https://openalex.org/W2090888940",
+    "https://openalex.org/W2095354281",
+    "https://openalex.org/W2099858487",
+    "https://openalex.org/W2100502494",
+    "https://openalex.org/W2101234009",
+    "https://openalex.org/W2110068396",
+    "https://openalex.org/W2117162841",
+    "https://openalex.org/W2119773488",
+    "https://openalex.org/W2136780906",
+    "https://openalex.org/W2145386371",
+    "https://openalex.org/W2153342620",
+    "https://openalex.org/W2161538570",
+    "https://openalex.org/W2169719505",
+    "https://openalex.org/W2170771779",
+    "https://openalex.org/W2295692699",
+    "https://openalex.org/W2347053969",
+    "https://openalex.org/W2546542678",
+    "https://openalex.org/W2589663975",
+    "https://openalex.org/W2590575400",
+    "https://openalex.org/W2591823109",
+    "https://openalex.org/W2602816287",
+    "https://openalex.org/W2617861423",
+    "https://openalex.org/W2646484260",
+    "https://openalex.org/W2726948491",
+    "https://openalex.org/W2727425510",
+    "https://openalex.org/W2731080479",
+    "https://openalex.org/W2732522303",
+    "https://openalex.org/W2733238345",
+    "https://openalex.org/W2733244695",
+    "https://openalex.org/W2734275647",
+    "https://openalex.org/W2734631700",
+    "https://openalex.org/W2740295334",
+    "https://openalex.org/W2745000922",
+    "https://openalex.org/W2767766464",
+    "https://openalex.org/W2768067395",
+    "https://openalex.org/W2770290320",
+    "https://openalex.org/W2772064075",
+    "https://openalex.org/W2794497357",
+    "https://openalex.org/W2794756405",
+    "https://openalex.org/W2795223920",
+    "https://openalex.org/W2795249023",
+    "https://openalex.org/W2796689293",
+    "https://openalex.org/W2798183573",
+    "https://openalex.org/W2801925705",
+    "https://openalex.org/W2803395207",
+    "https://openalex.org/W2807786268",
+    "https://openalex.org/W2809559400",
+    "https://openalex.org/W2809660809",
+    "https://openalex.org/W2838839473",
+    "https://openalex.org/W2888303318",
+    "https://openalex.org/W2897352130",
+    "https://openalex.org/W2914489208",
+    "https://openalex.org/W2915313724",
+    "https://openalex.org/W2920526824",
+    "https://openalex.org/W2955362501",
+    "https://openalex.org/W2955940099",
+    "https://openalex.org/W2956011586",
+    "https://openalex.org/W2963031084",
+    "https://openalex.org/W2964076502",
+    "https://openalex.org/W2966985943",
+    "https://openalex.org/W2967457710",
+    "https://openalex.org/W2968282090",
+    "https://openalex.org/W2968339949",
+    "https://openalex.org/W2973296283",
+    "https://openalex.org/W2997591727",
+    "https://openalex.org/W2999135213",
+    "https://openalex.org/W3000554390",
+    "https://openalex.org/W3001461005",
+    "https://openalex.org/W3006447419",
+    "https://openalex.org/W3040168066",
+    "https://openalex.org/W3091592993",
+    "https://openalex.org/W3118614203",
+    "https://openalex.org/W3120235480",
+    "https://openalex.org/W3124882526",
+    "https://openalex.org/W3134221463",
+    "https://openalex.org/W3135317066",
+    "https://openalex.org/W3135775819",
+    "https://openalex.org/W3141667617",
+    "https://openalex.org/W3152301934",
+    "https://openalex.org/W3160065821",
+    "https://openalex.org/W3162427238",
+    "https://openalex.org/W3162465489",
+    "https://openalex.org/W3162992753",
+    "https://openalex.org/W3169232704",
+    "https://openalex.org/W3176989815",
+    "https://openalex.org/W3177739655",
+    "https://openalex.org/W3180921142",
+    "https://openalex.org/W3194372650",
+    "https://openalex.org/W3210114756",
+    "https://openalex.org/W3216109844",
+    "https://openalex.org/W3216180498",
+    "https://openalex.org/W4205420848",
+    "https://openalex.org/W4205443408",
+    "https://openalex.org/W4211228332",
+    "https://openalex.org/W4220732624",
+    "https://openalex.org/W4220838790",
+    "https://openalex.org/W4233654496",
+    "https://openalex.org/W4245116308",
+    "https://openalex.org/W4283071959",
+    "https://openalex.org/W4284673788",
+    "https://openalex.org/W4284676680",
+    "https://openalex.org/W4286530316",
+    "https://openalex.org/W4312804187",
+    "https://openalex.org/W4393726612",
+    "https://openalex.org/W4394542891",
+    "https://openalex.org/W7098022239"
+   ],
+   "related_works": [
+    "https://openalex.org/W3194372650",
+    "https://openalex.org/W4220838790",
+    "https://openalex.org/W3091592993",
+    "https://openalex.org/W4376606898",
+    "https://openalex.org/W3162465489",
+    "https://openalex.org/W3162427238",
+    "https://openalex.org/W3022903372",
+    "https://openalex.org/W2801925705",
+    "https://openalex.org/W2968071008",
+    "https://openalex.org/W2979003680"
+   ],
+   "abstract_inverted_index": {
+    "Continuous": [
+     0
+    ],
+    "Integration": [
+     1
+    ],
+    "(CI)": [
+     2
+    ],
+    "is": [
+     3,
+     13
+    ],
+    "a": [
+     4,
+     15,
+     60,
+     134
+    ],
+    "popular": [
+     5
+    ],
+    "practice": [
+     6
+    ],
+    "in": [
+     7,
+     24,
+     33,
+     109,
+     172
+    ],
+    "modern": [
+     8
+    ],
+    "software": [
+     9
+    ],
+    "engineering.": [
+     10
+    ],
+    "Unfortunately,": [
+     11
+    ],
+    "it": [
+     12,
+     130,
+     157,
+     195
+    ],
+    "also": [
+     14,
+     167
+    ],
+    "high-cost": [
+     16
+    ],
+    "practice\u2014Google": [
+     17
+    ],
+    "and": [
+     18,
+     78,
+     91,
+     103,
+     154,
+     174,
+     180,
+     187
+    ],
+    "Mozilla": [
+     19
+    ],
+    "estimate": [
+     20
+    ],
+    "their": [
+     21
+    ],
+    "CI": [
+     22
+    ],
+    "systems": [
+     23
+    ],
+    "millions": [
+     25
+    ],
+    "of": [
+     26,
+     70,
+     94,
+     122
+    ],
+    "dollars.": [
+     27
+    ],
+    "To": [
+     28,
+     81,
+     114
+    ],
+    "reduce": [
+     29
+    ],
+    "the": [
+     30,
+     68,
+     107,
+     120,
+     146,
+     163
+    ],
+    "computational": [
+     31
+    ],
+    "cost": [
+     32,
+     76,
+     84,
+     160,
+     185
+    ],
+    "CI,": [
+     34
+    ],
+    "researchers": [
+     35
+    ],
+    "developed": [
+     36
+    ],
+    "approaches": [
+     37
+    ],
+    "to": [
+     38,
+     47,
+     53,
+     65,
+     73,
+     89,
+     101,
+     112,
+     125,
+     132
+    ],
+    "selectively": [
+     39
+    ],
+    "execute": [
+     40
+    ],
+    "builds": [
+     41,
+     97,
+     182
+    ],
+    "or": [
+     42,
+     136
+    ],
+    "tests": [
+     43,
+     108
+    ],
+    "that": [
+     44,
+     98,
+     156,
+     176,
+     188
+    ],
+    "are": [
+     45,
+     99
+    ],
+    "likely": [
+     46,
+     52
+    ],
+    "fail": [
+     48
+    ],
+    "(and": [
+     49
+    ],
+    "skip": [
+     50,
+     92,
+     133
+    ],
+    "those": [
+     51
+    ],
+    "pass).": [
+     54,
+     113
+    ],
+    "In": [
+     55
+    ],
+    "this": [
+     56
+    ],
+    "article,": [
+     57
+    ],
+    "we": [
+     58
+    ],
+    "present": [
+     59
+    ],
+    "novel": [
+     61
+    ],
+    "hybrid": [
+     62
+    ],
+    "technique": [
+     63
+    ],
+    "(HybridCISave)": [
+     64
+    ],
+    "improve": [
+     66
+    ],
+    "on": [
+     67
+    ],
+    "limitations": [
+     69
+    ],
+    "existing": [
+     71,
+     147
+    ],
+    "techniques:": [
+     72
+    ],
+    "provide": [
+     74,
+     82,
+     115
+    ],
+    "higher": [
+     75,
+     79,
+     83,
+     116,
+     159
+    ],
+    "savings": [
+     77,
+     161,
+     186
+    ],
+    "safety.": [
+     80,
+     165
+    ],
+    "savings,": [
+     85
+    ],
+    "HybridCISave": [
+     86,
+     118,
+     140,
+     173
+    ],
+    "combines": [
+     87,
+     119
+    ],
+    "techniques": [
+     88,
+     124,
+     150,
+     193
+    ],
+    "predict": [
+     90
+    ],
+    "executions": [
+     93
+    ],
+    "both": [
+     95,
+     178
+    ],
+    "full": [
+     96,
+     179
+    ],
+    "predicted": [
+     100,
+     111
+    ],
+    "pass": [
+     102
+    ],
+    "partial": [
+     104,
+     181
+    ],
+    "ones": [
+     105
+    ],
+    "(only": [
+     106
+    ],
+    "them": [
+     110
+    ],
+    "safety,": [
+     117
+    ],
+    "predictions": [
+     121
+    ],
+    "multiple": [
+     123,
+     190
+    ],
+    "obtain": [
+     126
+    ],
+    "stronger": [
+     127
+    ],
+    "certainty": [
+     128
+    ],
+    "before": [
+     129
+    ],
+    "decides": [
+     131
+    ],
+    "build": [
+     135,
+     148
+    ],
+    "test.": [
+     137
+    ],
+    "We": [
+     138,
+     166
+    ],
+    "evaluated": [
+     139,
+     168
+    ],
+    "by": [
+     141
+    ],
+    "comparing": [
+     142
+    ],
+    "its": [
+     143,
+     184
+    ],
+    "effectiveness": [
+     144
+    ],
+    "with": [
+     145
+    ],
+    "selection": [
+     149,
+     192
+    ],
+    "over": [
+     151
+    ],
+    "100": [
+     152
+    ],
+    "projects": [
+     153
+    ],
+    "found": [
+     155,
+     175
+    ],
+    "provided": [
+     158
+    ],
+    "at": [
+     162
+    ],
+    "highest": [
+     164
+    ],
+    "each": [
+     169
+    ],
+    "design": [
+     170
+    ],
+    "decision": [
+     171
+    ],
+    "skipping": [
+     177
+    ],
+    "increased": [
+     183
+    ],
+    "combining": [
+     189
+    ],
+    "test": [
+     191
+    ],
+    "made": [
+     194
+    ],
+    "safer.": [
+     196
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4311349067",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 10
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 9
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 8
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-25T09:40:18.809321",
+   "created_date": "2022-12-25T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=Understanding%20and%20improving%20regression%20test%20selection%20in%20continuous%20integration&per-page=3"
+}

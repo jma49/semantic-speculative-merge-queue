@@ -1,0 +1,1076 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 7219246,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:29:46Z",
+     "timestamp": 1795670986617,
+     "version": "4.11.3"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 22,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         9,
+         9
+        ]
+       ],
+       "date-time": "2011-09-09T00:00:00Z",
+       "timestamp": 1315526400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1145/2025113.2025141",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       6
+      ]
+     ],
+     "date-time": "2011-09-06T15:10:46Z",
+     "timestamp": 1315321846000
+    },
+    "page": "190-200",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 98,
+    "title": [
+     "Semistructured merge"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Sven",
+      "family": "Apel",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "University of Passau, Passau, Germany"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J\u00f6rg",
+      "family": "Liebig",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Passau, Passau, Germany"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Benjamin",
+      "family": "Brandl",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Passau, Passau, Germany"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christian",
+      "family": "Lengauer",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Passau, Passau, Germany"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christian",
+      "family": "K\u00e4stner",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Philipps University Marburg, Marburg, Germany"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       9
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1745312.1745316"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-02408-5_2"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-02655-3_3"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2009.5070523"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scico.2010.02.001"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "first-page": "13",
+      "volume-title": "Proceedings of the International Workshop on Variability Modelling of Software-intensive Systems (VaMoS)",
+      "author": "Apel S.",
+      "year": "2010",
+      "unstructured": "S. Apel , J. Liebig , C. Lengauer , C. K\u00e4stner , and W. Cook . Semistructured Merge in Revision Control Systems . In Proceedings of the International Workshop on Variability Modelling of Software-intensive Systems (VaMoS) , pages 13 -- 19 . University of Duisburg-Essen , 2010 . S. Apel, J. Liebig, C. Lengauer, C. K\u00e4stner, and W. Cook. Semistructured Merge in Revision Control Systems. In Proceedings of the International Workshop on Variability Modelling of Software-intensive Systems (VaMoS), pages 13--19. University of Duisburg-Essen, 2010."
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISSRE.2010.11"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10515-006-0002-0"
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/197320.197403"
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/201055.201056"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "series-title": "LNCS",
+      "first-page": "153",
+      "volume-title": "Selected Papers from the ICSE SCM-4 and SCM-5 Workshops on Software Configuration Management",
+      "author": "Buffenbarger J.",
+      "year": "1995",
+      "unstructured": "J. Buffenbarger . Syntactic Software Merging . In Selected Papers from the ICSE SCM-4 and SCM-5 Workshops on Software Configuration Management , volume 1005 of LNCS , pages 153 -- 172 . Springer-Verlag , 1995 . J. Buffenbarger. Syntactic Software Merging. In Selected Papers from the ICSE SCM-4 and SCM-5 Workshops on Software Configuration Management, volume 1005 of LNCS, pages 153--172. Springer-Verlag, 1995."
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/280277.280280"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2007.71"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1101815.1101817"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "first-page": "181",
+      "volume-title": "Proceedings of the USENIX C++ Conference",
+      "author": "Grass J.",
+      "year": "1992",
+      "unstructured": "J. Grass . Cdiff : A Syntax Directed Differencer for C++ Programs . In Proceedings of the USENIX C++ Conference , pages 181 -- 193 . USENIX Association , 1992 . J. Grass. Cdiff: A Syntax Directed Differencer for C++ Programs. In Proceedings of the USENIX C++ Conference, pages 181--193. USENIX Association, 1992."
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/645543.655704"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2005.6"
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1562164.1562183"
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1040305.1040321"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111071"
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2007.22"
+     }
+    ],
+    "event": {
+     "name": "ESEC/FSE'11: Joint Meeting of the European Software Engineering Conference and the ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+     "location": "Szeged Hungary",
+     "acronym": "ESEC/FSE'11",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 19th ACM SIGSOFT symposium and the 13th European conference on Foundations of software engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/2025113.2025141",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/2025113.2025141",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T11:06:00Z",
+     "timestamp": 1750244760000
+    },
+    "score": 59.1337,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/2025113.2025141"
+     }
+    },
+    "subtitle": [
+     "rethinking merge in revision control systems"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       9
+      ]
+     ]
+    },
+    "references-count": 22,
+    "alternative-id": [
+     "10.1145/2025113.2025141",
+     "10.1145/2025113"
+    ],
+    "URL": "https://doi.org/10.1145/2025113.2025141",
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       9
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2011-09-09",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       30
+      ]
+     ],
+     "date-time": "2026-07-30T03:17:19Z",
+     "timestamp": 1785381439215,
+     "version": "3.55.0"
+    },
+    "reference-count": 22,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1109/esem.2015.7321191",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       11,
+       9
+      ]
+     ],
+     "date-time": "2015-11-09T22:52:56Z",
+     "timestamp": 1447109576000
+    },
+    "page": "1-10",
+    "source": "Crossref",
+    "is-referenced-by-count": 24,
+    "title": [
+     "Assessing Semistructured Merge in Version Control Systems: A Replicated Experiment"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Guilherme",
+      "family": "Cavalcanti",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Paola",
+      "family": "Accioly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Paulo",
+      "family": "Borba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568322"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1562164.1562183"
+     },
+     {
+      "key": "ref14",
+      "first-page": "485",
+      "article-title": "A formal investigation of diff 3",
+      "author": "khanna",
+      "year": "2007",
+      "journal-title": "Proceedings of the 27th International Conference on Foundations of Software Technology and Theoretical Computer Science"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/3-540-60578-9_14"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-78789-1_2"
+     },
+     {
+      "key": "ref17",
+      "article-title": "Graph databases: Trends in the web of data",
+      "author": "rodriguez",
+      "year": "0",
+      "journal-title": "KRDB Trends in the Web of Data School-Brixen/Bressanone Italy 2010"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2011.04.065"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SBES.2012.16"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2007.22"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2351676.2351694"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2011.64"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111071"
+     },
+     {
+      "key": "ref7",
+      "first-page": "181",
+      "article-title": "Cdiff: A syntax directed differencer for c++ programs",
+      "author": "grass",
+      "year": "1992",
+      "journal-title": "C++ Conference"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10515-006-0002-0"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SBES.2014.21"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SP.1982.10014"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/359581.359603"
+     }
+    ],
+    "event": {
+     "name": "2015 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)",
+     "location": "Beijing, China",
+     "start": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        22
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        23
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2015 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/7320463/7321177/07321191.pdf?arnumber=7321191",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       3,
+       25
+      ]
+     ],
+     "date-time": "2017-03-25T00:06:35Z",
+     "timestamp": 1490400395000
+    },
+    "score": 41.586365,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/7321191/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "references-count": 22,
+    "URL": "https://doi.org/10.1109/esem.2015.7321191",
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:29:46Z",
+     "timestamp": 1795670986620,
+     "version": "4.11.3"
+    },
+    "reference-count": 37,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2019-11-01T00:00:00Z",
+       "timestamp": 1572566400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2019-11-01T00:00:00Z",
+       "timestamp": 1572566400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2019-11-01T00:00:00Z",
+       "timestamp": 1572566400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1109/ase.2019.00098",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       1,
+       9
+      ]
+     ],
+     "date-time": "2020-01-09T20:49:01Z",
+     "timestamp": 1578602941000
+    },
+    "page": "1014-1025",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "title": [
+     "Semistructured Merge in JavaScript Systems"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Alberto",
+      "family": "Trindade Tavares",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Paulo",
+      "family": "Borba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Guilherme",
+      "family": "Cavalcanti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sergio",
+      "family": "Soares",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2351676.2351694"
+     },
+     {
+      "key": "ref32",
+      "article-title": "Understanding semi-structured merge conflict characteristics in open-source Java projects",
+      "volume": "23",
+      "author": "accioly",
+      "year": "2017",
+      "journal-title": "Empirical Software Engineering"
+     },
+     {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1214/aoms/1177730491"
+     },
+     {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SBES.2012.16"
+     },
+     {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2011.04.065"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/131736.131756"
+     },
+     {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/201055.201056"
+     },
+     {
+      "key": "ref10",
+      "article-title": "A Formal Investigation of Diff3",
+      "author": "khanna",
+      "year": "2007",
+      "journal-title": "Proceedings of the 27th International Conference on Foundations of Software Technology and Theoretical Computer Science"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ESEM.2015.7321191"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3133883"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2591062.2591170"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/smr.1864"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111071"
+     },
+     {
+      "key": "ref17",
+      "article-title": "Syntactic Software Merging",
+      "author": "buffenbarger",
+      "year": "1995",
+      "journal-title": "Selected Papers from the ICSE SCM-4 and SCM-5 Workshops on Software Configuration Management"
+     },
+     {
+      "key": "ref18",
+      "article-title": "Cdiff: A Syntax Directed Differencer for C++ Programs",
+      "author": "grass",
+      "year": "1992",
+      "journal-title": "Proceedings of the USENIX C++ Conference"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10515-006-0002-0"
+     },
+     {
+      "key": "ref28",
+      "year": "2019",
+      "journal-title": "Online Appendix"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/224019.224036"
+     },
+     {
+      "key": "ref27",
+      "author": "grief",
+      "year": "2018",
+      "journal-title": "2018 JavaScript Rising Stars"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/65979.65980"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1109128.1109133"
+     },
+     {
+      "key": "ref29",
+      "author": "wilcoxon",
+      "year": "1964",
+      "journal-title": "Some Rapid Approximate Statistical Procedures"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/383876.383878"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2007.22"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/142868.143753"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-78789-1_2"
+     },
+     {
+      "key": "ref22",
+      "author": "stefanov",
+      "year": "2010",
+      "journal-title": "JavaScript Patterns"
+     },
+     {
+      "key": "ref21",
+      "year": "0",
+      "journal-title": "ECMA-262 ECMAScript Language Specification Edition 5 1"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scico.2010.02.001"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1745312.1745316"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2018.09.016"
+     },
+     {
+      "key": "ref25",
+      "article-title": "FSecurity policies and security models",
+      "author": "goguen",
+      "year": "1982",
+      "journal-title": "IEEE Symposium on Security and Privacy"
+     }
+    ],
+    "event": {
+     "name": "2019 34th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+     "location": "San Diego, CA, USA",
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        11
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        15
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2019 34th IEEE/ACM International Conference on Automated Software Engineering (ASE)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/8949433/8952167/08952450.pdf?arnumber=8952450",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       18
+      ]
+     ],
+     "date-time": "2022-07-18T11:26:40Z",
+     "timestamp": 1658143600000
+    },
+    "score": 39.08326,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/8952450/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    },
+    "references-count": 37,
+    "URL": "https://doi.org/10.1109/ase.2019.00098",
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Semistructured%20merge%3A%20rethinking%20merge%20in%20revision%20control%20systems&rows=3"
+}

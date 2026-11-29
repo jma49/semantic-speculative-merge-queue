@@ -1,0 +1,1434 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 94696,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:33:30Z",
+     "timestamp": 1795671210245,
+     "version": "4.11.3"
+    },
+    "reference-count": 39,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         12,
+         21
+        ]
+       ],
+       "date-time": "2017-12-21T00:00:00Z",
+       "timestamp": 1513814400000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100006162",
+      "name": "Facepe",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "IBPG-0716-1.03/12"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "IBPG-0716-1.03/12"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100006162",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100007257",
+      "name": "INES",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "573964/2008-4 and APQ-1037- 1.03/08,"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "573964/2008-4 and APQ-1037- 1.03/08,"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100007257",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Empir Software Eng"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10664-017-9586-1",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       12,
+       20
+      ]
+     ],
+     "date-time": "2017-12-20T23:15:10Z",
+     "timestamp": 1513811710000
+    },
+    "page": "2051-2085",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 38,
+    "title": [
+     "Understanding semi-structured merge conflict characteristics in open-source Java projects"
+    ],
+    "prefix": "10.1007",
+    "volume": "23",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-4428-2543",
+      "authenticated-orcid": false,
+      "given": "Paola",
+      "family": "Accioly",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Paulo",
+      "family": "Borba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Guilherme",
+      "family": "Cavalcanti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2017,
+       12,
+       21
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "9586_CR1",
+      "unstructured": "Accioly P, Borba P, Cavalcanti G (2017) Online appendix. http://twiki.cin.ufpe.br/twiki/bin/view/SPG/ConflictPatterns . Accessed: 1 November 2017"
+     },
+     {
+      "key": "9586_CR2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Apel S, Liebig J, Brandl B, Lengauer C, K\u00e4stner C (2011) Semistructured merge: rethinking merge in revision control systems. In: Proceedings of the 19th ACM SIGSOFT symposium and the 13th European conference on foundations of software engineering. ESEC/FSE \u201911. ACM",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "9586_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Apel S, Lessenich O, Lengauer C (2012) Structured merge with auto-tuning: balancing precision and performance. In: Proceedings of the 27th IEEE/ACM international conference on automated software engineering. ASE 2012. ACM",
+      "DOI": "10.1145/2351676.2351694"
+     },
+     {
+      "key": "9586_CR4",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Barik T, Lubick K, Murphy-Hill E (2015) Commit bubbles. In: Proceedings of the international conference on software engineering, new ideas and emerging results track. ICSE 2015. ACM",
+      "DOI": "10.1109/ICSE.2015.210"
+     },
+     {
+      "key": "9586_CR5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird C, Zimmermann T (2012) Assessing the value of branches with what-if analysis. In: Proceedings of the ACM SIGSOFT 20th international symposium on the foundations of software engineering. FSE \u201912. ACM",
+      "DOI": "10.1145/2393596.2393648"
+     },
+     {
+      "key": "9586_CR6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird C, Rigby PC, Barr ET, Hamilton DJ, German DM, Devanbu P (2009) The promises and perils of mining git. In: Proceedings of the 2009 6th IEEE international working conference on mining software repositories. MSR \u201909. IEEE Computer Society",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "9586_CR7",
+      "unstructured": "Bonferroni CE (1936) Teoria statistica delle classi e calcolo delle probabilit\u00e0. Pubblicazioni del R Istituto Superiore di Scienze Economiche e Commerciali di Firenze"
+     },
+     {
+      "key": "9586_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Brun Y, Holmes R, Ernst MD, Notkin D (2013) Early detection of collaboration conflicts and risks. IEEE Trans Softw Eng 39:1358\u20131375",
+      "DOI": "10.1109/TSE.2013.28"
+     },
+     {
+      "key": "9586_CR9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Cataldo M, Herbsleb JD (2011) Factors leading to integration failures in global feature-oriented development: an empirical analysis. In: Proceedings of the 33rd international conference on software engineering, ICSE \u201911. ACM",
+      "DOI": "10.1145/1985793.1985816"
+     },
+     {
+      "key": "9586_CR10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Cavalcanti G, Accioly P, Borba P (2015) Assessing semistructured merge in version control systems: a replicated experiment. In: Proceedings of the 9th international symposium on empirical software engineering and measurement. ESEM\u201915. ACM",
+      "DOI": "10.1109/ESEM.2015.7321191"
+     },
+     {
+      "key": "9586_CR11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Cavalcanti G, Borba P, Accioly P (2017) Evaluating and improving semistructured merge. In: Proceedings of the ACM on programming languages",
+      "DOI": "10.1145/3133883"
+     },
+     {
+      "key": "9586_CR12",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Costa C, Figueiredo J, Murta L, Tipmerge SA (2016) Recommending experts for integrating changes across branches. In: Proceedings of the 24th ACM SIGSOFT international symposium on foundations of software engineering. FSE 2016. ACM",
+      "DOI": "10.1145/2950290.2950339"
+     },
+     {
+      "key": "9586_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Dias M, Bacchelli A, Gousios G, Cassou D, Ducasse S (2015) Untangling fine-grained code changes. In: Proceedings of the 22nd IEEE international conference on software analysis, evolution, and reengineering. SANER 2015. IEEE Computer Society",
+      "DOI": "10.1109/SANER.2015.7081844"
+     },
+     {
+      "key": "9586_CR14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Dig D, Johnson R (2005) The role of refactorings in api evolution. In: Proceedings of the 21st IEEE international conference on software maintenance. ICSM \u201905. IEEE Computer Society",
+      "DOI": "10.1109/ICSM.2005.90"
+     },
+     {
+      "key": "9586_CR15",
+      "unstructured": "Eclipse (2015) Jgit user guide. http://wiki.eclipse.org/JGit/User_Guide . Accessed: 16 June 2017"
+     },
+     {
+      "key": "9586_CR16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Estler HC, Nordio M, Furia C, Meyer B et al (2014) Awareness and merge conflicts in distributed software development. In: Proceedings of the IEEE 9th international conference on global software engineering. ICGSE\u201914. IEEE Computer Society",
+      "DOI": "10.1109/ICGSE.2014.17"
+     },
+     {
+      "key": "9586_CR17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Falleri J-R, Morandat F, Blanc X, Martinez M, Monperrus M (2014) Fine-grained and accurate source code differencing. In: ACM/IEEE international conference on automated software engineering. ASE\u201914",
+      "DOI": "10.1145/2642937.2642982"
+     },
+     {
+      "key": "9586_CR18",
+      "unstructured": "Free Software Foundation (2016) Diff utils user\u2019s manual. https://www.gnu.org/software/diffutils/manual/diffutils.html . Accessed: 2017 Jun 16"
+     },
+     {
+      "key": "9586_CR19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios G, Pinzger M, van Deursen A (2014) An exploratory study of the pull-based software development model. In: Proceedings of the 36th international conference on software engineering. ICSE 2014. ACM",
+      "DOI": "10.1145/2568225.2568260"
+     },
+     {
+      "key": "9586_CR20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Guimar\u00e3es ML, Silva AR (2012) Improving early detection of software merge conflicts. In: Proceedings of the 34th international conference on software engineering. ICSE \u201912. IEEE Press",
+      "DOI": "10.1109/ICSE.2012.6227180"
+     },
+     {
+      "key": "9586_CR21",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Guzzi A, Bacchelli A, Riche Y, van Deursen A (2015) Supporting developers\u2019 coordination in the ide. In: Proceedings of the 18th ACM conference on computer supported cooperative work and social computing. CSCW \u201915. ACM",
+      "DOI": "10.1145/2675133.2675177"
+     },
+     {
+      "key": "9586_CR22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hattori L, Lanza M (2010) Syde: a tool for collaborative software development. In: Proceedings of the 32Nd ACM/IEEE international conference on software engineering, vol 2. ICSE \u201910. ACM",
+      "DOI": "10.1145/1810295.1810339"
+     },
+     {
+      "key": "9586_CR23",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Henkel J, Diwan A (2005) Catchup!: Capturing and replaying refactorings to support api evolution. In: Proceedings of the 27th international conference on software engineering. ICSE \u201905. ACM",
+      "DOI": "10.1145/1062455.1062512"
+     },
+     {
+      "key": "9586_CR24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Jackson D, Ladd DA (1994) Semantic diff: a tool for summarizing the effects of modifications. In: Proceedings of the international conference on software maintenance. ICSM \u201994, pp 243\u2013252. IEEE Computer Society, Washington, DC. ISBN 0-8186-6330-8. http://dl.acm.org/citation.cfm?id=645543.655704",
+      "DOI": "10.1109/ICSM.1994.336770"
+     },
+     {
+      "key": "9586_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kalliamvakou E, Damian D, Blincoe K, Singer L, German DM (2015) Open source-style collaborative development practices in commercial projects using github. In: Proceedings of the 37th international conference on software engineering. ICSE \u201915. ACM",
+      "DOI": "10.1109/ICSE.2015.74"
+     },
+     {
+      "key": "9586_CR26",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kasi BK, Sarma A (2013) Cassandra: proactive conflict minimization through optimized task scheduling. In: Proceedings of the 2013 international conference on software engineering. ICSE \u201913. IEEE Press",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "9586_CR27",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Khanna S, Kunal K, Pierce BC (2007) A formal investigation of diff3. In: Proceedings of the 27th international conference on foundations of software technology and theoretical computer science. FSTTCS\u201907. Springer",
+      "DOI": "10.1007/978-3-540-77050-3_40"
+     },
+     {
+      "key": "9586_CR28",
+      "unstructured": "Levenshtein VI (1966) Binary codes capable of correcting deletions, insertions and reversals. Technical report, Soviet Physics Doklady"
+     },
+     {
+      "key": "9586_CR29",
+      "unstructured": "Menezes G (2016) On the nature of software merge conflicts. PhD thesis, Federal Fluminense University. Accessed: 16 Jun 2017"
+     },
+     {
+      "key": "9586_CR30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Mens T (2002) A state-of-the-art survey on software merging. IEEE Trans Softw Eng",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "9586_CR31",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Muslu K, Swart L, Brun Y, Ernst MD (2015) Development history granularity transformations (N). In: 30th IEEE/ACM international conference on automated software engineering. ASE \u201915. IEEE Computer Society",
+      "DOI": "10.1109/ASE.2015.53"
+     },
+     {
+      "key": "9586_CR32",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Nagappan M, Zimmermann T, Bird C (2013) Diversity in software engineering research. In: Proceedings of the 2013 9th joint meeting on foundations of software engineering. ESEC/FSE 2013. ACM",
+      "DOI": "10.1145/2491411.2491415"
+     },
+     {
+      "key": "9586_CR33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Perry DE, Siy HP, Votta LG (2001) Parallel changes in large-scale software development: an observational case study. ACM Trans Softw Eng Methodol 10:308\u2013337",
+      "DOI": "10.1145/383876.383878"
+     },
+     {
+      "key": "9586_CR34",
+      "unstructured": "Rosenthal R (1994) Parametric measures of effect size. Russell Sage Foundation"
+     },
+     {
+      "key": "9586_CR35",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sarma A, Redmiles DF, van der Hoek A (2012) Palant\u00edr: early detection of development conflicts arising from parallel code changes. IEEE Trans Softw Eng 38:889\u2013908",
+      "DOI": "10.1109/TSE.2011.64"
+     },
+     {
+      "key": "9586_CR36",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Shihab E, Bird C, Zimmermann T (2012) The effect of branching strategies on software quality. In: Proceedings of the ACM-IEEE international symposium on empirical software engineering and measurement. ESEM \u201912. ACM",
+      "DOI": "10.1145/2372251.2372305"
+     },
+     {
+      "key": "9586_CR37",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Svajlenko J, Islam JF, Keivanloo I, Roy CK, Mia MM (2014) Towards a big data curated benchmark of inter-project code clones. In: Proceedings of the 2014 IEEE international conference on software maintenance and evolution. ICSME \u201914. IEEE Computer Society",
+      "DOI": "10.1109/ICSME.2014.77"
+     },
+     {
+      "key": "9586_CR38",
+      "unstructured": "Wilcoxon F, Wilcox RA (1964) Some rapid approximate statistical procedures. Lederle Laboratories"
+     },
+     {
+      "key": "9586_CR39",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Zimmermann T (2007) Mining workspace updates in CVS. In: Proceedings of the fourth international workshop on mining software repositories. MSR \u201907. IEEE Computer Society",
+      "DOI": "10.1109/MSR.2007.22"
+     }
+    ],
+    "container-title": [
+     "Empirical Software Engineering"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/article/10.1007/s10664-017-9586-1/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-017-9586-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10664-017-9586-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2019-10-08T06:34:23Z",
+     "timestamp": 1570516463000
+    },
+    "score": 67.1698,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/s10664-017-9586-1"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       12,
+       21
+      ]
+     ]
+    },
+    "references-count": 39,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        8
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9586"
+    ],
+    "URL": "https://doi.org/10.1007/s10664-017-9586-1",
+    "ISSN": [
+     "1382-3256",
+     "1573-7616"
+    ],
+    "issn-type": [
+     {
+      "value": "1382-3256",
+      "type": "print"
+     },
+     {
+      "value": "1573-7616",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       12,
+       21
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       13
+      ]
+     ],
+     "date-time": "2026-03-13T04:12:41Z",
+     "timestamp": 1773375161748,
+     "version": "3.50.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 0,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         9,
+         3
+        ]
+       ],
+       "date-time": "2018-09-03T00:00:00Z",
+       "timestamp": 1535932800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100007257",
+      "name": "Instituto Nacional de Ci\u00eancia e Tecnologia para Engenharia de Software",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "573964/2008-4 and APQ-1037- 1.03/08"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "573964/2008-4 and APQ-1037- 1.03/08"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100007257",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100006162",
+      "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "IBPG-0716-1.03/12"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "IBPG-0716-1.03/12"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100006162",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1145/3238147.3241983",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       8,
+       20
+      ]
+     ],
+     "date-time": "2018-08-20T20:04:36Z",
+     "timestamp": 1534795476000
+    },
+    "page": "955-955",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+     "Understanding Semi-structured merge conflict characteristics in open-source Java projects (journal-first abstract)"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Paola",
+      "family": "Accioly",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Federal University of Pernambuco, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Paulo",
+      "family": "Borba",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Federal University of Pernambuco, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Guilherme",
+      "family": "Cavalcanti",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Federal University of Pernambuco, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       3
+      ]
+     ]
+    },
+    "event": {
+     "name": "ASE '18: 33rd ACM/IEEE International Conference on Automated Software Engineering",
+     "location": "Montpellier France",
+     "acronym": "ASE '18",
+     "sponsor": [
+      "SIGAI ACM Special Interest Group on Artificial Intelligence",
+      "CNRS Centre National De La Rechercue Scientifique",
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "IEEE-CS Computer Society"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3238147.3241983",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3238147.3241983",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T01:39:41Z",
+     "timestamp": 1750210781000
+    },
+    "score": 64.76337,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3238147.3241983"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       3
+      ]
+     ]
+    },
+    "references-count": 0,
+    "alternative-id": [
+     "10.1145/3238147.3241983",
+     "10.1145/3238147"
+    ],
+    "URL": "https://doi.org/10.1145/3238147.3241983",
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       3
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2018-09-03",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2026-11-04T18:02:21Z",
+     "timestamp": 1793815341671,
+     "version": "4.6.1"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100000038",
+      "name": "Natural Sciences and Engineering Research Council of Canada",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100000038",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Information and Software Technology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2022,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.infsof.2022.106924",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       12
+      ]
+     ],
+     "date-time": "2022-04-12T21:16:41Z",
+     "timestamp": 1649798201000
+    },
+    "page": "106924",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 20,
+    "special_numbering": "C",
+    "title": [
+     "How ReadMe files are structured in open source Java projects"
+    ],
+    "prefix": "10.1016",
+    "volume": "148",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-2602-6236",
+      "authenticated-orcid": false,
+      "given": "Yuyang",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7192-4604",
+      "authenticated-orcid": false,
+      "given": "Ehsan",
+      "family": "Noei",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6866-7301",
+      "authenticated-orcid": false,
+      "given": "Kelly",
+      "family": "Lyons",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "reference": [
+     {
+      "key": "10.1016/j.infsof.2022.106924_b1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2035",
+      "DOI": "10.1007/s10664-015-9393-5",
+      "article-title": "An in-depth study of the promises and perils of mining github",
+      "volume": "21",
+      "author": "Kalliamvakou",
+      "year": "2016",
+      "journal-title": "Empir. Softw. Eng."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b2",
+      "doi-asserted-by": "crossref",
+      "first-page": "7173",
+      "DOI": "10.1109/ACCESS.2017.2682323",
+      "article-title": "A systematic mapping study of software development with GitHub",
+      "volume": "5",
+      "author": "Cosentino",
+      "year": "2017",
+      "journal-title": "IEEE Access"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b3",
+      "series-title": "2009 5th IEEE International Workshop on Visualizing Software for Understanding and Analysis",
+      "first-page": "3",
+      "article-title": "Beyond pretty pictures: Examining the benefits of code visualization for open source newcomers",
+      "author": "Park",
+      "year": "2009"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b4",
+      "series-title": "Workshop on Global Software Development in a CSCW Perspective",
+      "article-title": "Attracting, onboarding, and retaining newcomer developers in open source software projects",
+      "author": "Steinmacher",
+      "year": "2014"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "I. Steinmacher, I.S. Wiese, T. Conte, M.A. Gerosa, D. Redmiles, The hard life of open source software project newcomers, in: Proceedings of the 7th International Workshop on Cooperative and Human Aspects of Software Engineering, 2014, pp. 72\u201378.",
+      "DOI": "10.1145/2593702.2593704"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b6",
+      "series-title": "Proceedings of the 11th Working Conference on Mining Software Repositories",
+      "first-page": "360",
+      "article-title": "Co-evolution of project documentation and popularity within GitHub",
+      "author": "Aggarwal",
+      "year": "2014"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1296",
+      "DOI": "10.1007/s10664-018-9660-3",
+      "article-title": "Categorizing the content of GitHub readme files",
+      "volume": "24",
+      "author": "Prana",
+      "year": "2019",
+      "journal-title": "Empir. Softw. Eng."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b8",
+      "series-title": "Documenting your projects on GitHub",
+      "year": "2016"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b9",
+      "series-title": "International Conference on Theory and Practice of Digital Libraries",
+      "first-page": "279",
+      "article-title": "Open source software recommendations using GitHub",
+      "author": "Koskela",
+      "year": "2018"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b10",
+      "series-title": "Analyzing the eclipse API usage: Putting the developer in the loop",
+      "first-page": "1",
+      "author": "Businge",
+      "year": "2013"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b11",
+      "series-title": "2019 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+      "first-page": "286",
+      "article-title": "Do as I do, not as I say: Do contribution guidelines match the GitHub contribution process?",
+      "author": "Elazhary",
+      "year": "2019"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b12",
+      "series-title": "Saving repositories with stars",
+      "year": "2021"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b13",
+      "series-title": "2016 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+      "first-page": "334",
+      "article-title": "Understanding the factors that impact the popularity of GitHub repositories",
+      "author": "Borges",
+      "year": "2016"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b14",
+      "series-title": "2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC)",
+      "first-page": "21",
+      "article-title": "Characterization and prediction of popular projects on GitHub",
+      "author": "Han",
+      "year": "2019"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b15",
+      "series-title": "2019 IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+      "first-page": "589",
+      "article-title": "On the diversity of software package popularity metrics: An empirical study of npm",
+      "author": "Zerouali",
+      "year": "2019"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b16",
+      "doi-asserted-by": "crossref",
+      "first-page": "33380",
+      "DOI": "10.1109/ACCESS.2019.2904333",
+      "article-title": "Understanding effects of collaborations in developing mobile computing systems: Popularity, efficiency, and quality",
+      "volume": "7",
+      "author": "Mao",
+      "year": "2019",
+      "journal-title": "IEEE Access"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b17",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1109/TSE.2016.2584053",
+      "article-title": "How social and communication channels shape and challenge a participatory culture in software development",
+      "volume": "43",
+      "author": "Storey",
+      "year": "2017",
+      "journal-title": "IEEE Trans. Softw. Eng."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "N. Yang, P. Cuijpers, R. Schiffelers, J. Lukkien, A. Serebrenik, Painting flowers: reasons for using single-state state machines in model-driven engineering, in: Proceedings of the 17th International Conference on Mining Software Repositories, 2020, pp. 362\u2013373. 17th International Conference on Mining Software Repositories, MSR ; Conference date: 25-05-2020 Through 26-05-2020.",
+      "DOI": "10.1145/3379597.3387452"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b19",
+      "series-title": "Proceedings of the Second International Conference on Knowledge Discovery and Data Mining",
+      "first-page": "226",
+      "article-title": "A density-based algorithm for discovering clusters a density-based algorithm for discovering clusters in large spatial databases with noise",
+      "author": "Ester",
+      "year": "1996"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b20",
+      "series-title": "Proceedings of the 10th Working Conference on Mining Software Repositories",
+      "first-page": "233",
+      "article-title": "The GHTorrent dataset and tool suite",
+      "author": "Gousios",
+      "year": "2013"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b21",
+      "series-title": "GitHub API",
+      "year": "2020"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "J. Sheoran, K. Blincoe, E. Kalliamvakou, D. Damian, J. Ell, Understanding watchers on GitHub, in: Proceedings of the 11th Working Conference on Mining Software Repositories, 2014, pp. 336\u2013339.",
+      "DOI": "10.1145/2597073.2597114"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b23",
+      "series-title": "GitHub flavored markdown spec",
+      "year": "2020"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b24",
+      "doi-asserted-by": "crossref",
+      "first-page": "280",
+      "DOI": "10.1587/transinf.2018EDP7071",
+      "article-title": "An empirical study of readme contents for javascript packages",
+      "volume": "102",
+      "author": "Ikeda",
+      "year": "2019",
+      "journal-title": "IEICE Trans. Inform. Syst."
+     },
+     {
+      "issue": "150",
+      "key": "10.1016/j.infsof.2022.106924_b25",
+      "article-title": "Sample-size calculations for Cohen\u2019s kappa",
+      "volume": "1",
+      "author": "Cantor",
+      "year": "1996",
+      "journal-title": "Psychol. Methods"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b26",
+      "series-title": "spaCy 2: Natural language understanding with bloom embeddings, convolutional neural networks and incremental parsing",
+      "author": "Honnibal",
+      "year": "2017"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b27",
+      "doi-asserted-by": "crossref",
+      "first-page": "30",
+      "DOI": "10.1016/j.infsof.2015.10.002",
+      "article-title": "Understanding the popular users: Following, affiliation influence and leadership on GitHub",
+      "volume": "70",
+      "author": "Blincoe",
+      "year": "2016",
+      "journal-title": "Inf. Softw. Technol."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b28",
+      "doi-asserted-by": "crossref",
+      "first-page": "50",
+      "DOI": "10.1214/aoms/1177730491",
+      "article-title": "On a test of whether one of two random variables is stochastically larger than the other",
+      "volume": "18",
+      "author": "Mann",
+      "year": "1947",
+      "journal-title": "Ann. Math. Statist."
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/j.infsof.2022.106924_b29",
+      "doi-asserted-by": "crossref",
+      "first-page": "494",
+      "DOI": "10.1037/0033-2909.114.3.494",
+      "article-title": "Dominance statistics: Ordinal analyses to answer ordinal questions",
+      "volume": "114",
+      "author": "Cliff",
+      "year": "1993",
+      "journal-title": "Psychol. Bull."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b30",
+      "series-title": "Paper Presented At the Annual Meeting of the American Educational Research Association",
+      "article-title": "Robust confidence intervals for effect sizes: A comparative study of cohen\u2019s d and cliff\u2019s delta under non-normality and heterogeneous variances",
+      "author": "Hess",
+      "year": "2004"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b31",
+      "doi-asserted-by": "crossref",
+      "first-page": "1964",
+      "DOI": "10.1007/s10664-019-09684-y",
+      "article-title": "Towards prioritizing user-related issue reports of mobile applications",
+      "volume": "24",
+      "author": "Noei",
+      "year": "2019",
+      "journal-title": "Empir. Softw. Eng."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b32",
+      "doi-asserted-by": "crossref",
+      "first-page": "112",
+      "DOI": "10.1016/j.jss.2018.09.016",
+      "article-title": "What\u2019s in a GitHub star? Understanding repository starring practices in a social coding platform",
+      "volume": "146",
+      "author": "Borges",
+      "year": "2018",
+      "journal-title": "J. Syst. Softw."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b33",
+      "doi-asserted-by": "crossref",
+      "first-page": "613",
+      "DOI": "10.1145/361219.361220",
+      "article-title": "A vector space model for automatic indexing",
+      "volume": "18",
+      "author": "Salton",
+      "year": "1975",
+      "journal-title": "Commun. ACM"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b34",
+      "series-title": "Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+      "first-page": "283",
+      "article-title": "Winning the app production rally",
+      "author": "Noei",
+      "year": "2018"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b35",
+      "doi-asserted-by": "crossref",
+      "first-page": "208",
+      "DOI": "10.1016/j.datak.2006.01.013",
+      "article-title": "ST-DBSCAN: An algorithm for clustering spatial\u2013temporal data",
+      "volume": "60",
+      "author": "Birant",
+      "year": "2007",
+      "journal-title": "Data Knowl. Eng."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b36",
+      "doi-asserted-by": "crossref",
+      "first-page": "583",
+      "DOI": "10.1080/01621459.1952.10483441",
+      "article-title": "Use of ranks in one-criterion variance analysis",
+      "volume": "47",
+      "author": "Kruskal",
+      "year": "1952",
+      "journal-title": "J. Amer. Statist. Assoc."
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b37",
+      "doi-asserted-by": "crossref",
+      "first-page": "241",
+      "DOI": "10.1080/00401706.1964.10490181",
+      "article-title": "Multiple comparisons using rank sums",
+      "volume": "6",
+      "author": "Dunn",
+      "year": "1964",
+      "journal-title": "Technometrics"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b38",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Trockman, S. Zhou, C. K\u00e4stner, B. Vasilescu, Adding sparkle to social coding: an empirical study of repository badges in the npm ecosystem, in: Proceedings of the 40th International Conference on Software Engineering, 2018, pp. 511\u2013522.",
+      "DOI": "10.1145/3180155.3180209"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b39",
+      "series-title": "2015 IEEE/ACM 8th International Workshop on Cooperative and Human Aspects of Software Engineering",
+      "first-page": "15",
+      "article-title": "Characteristics of sustainable OSS projects: A theoretical and empirical study",
+      "author": "Hata",
+      "year": "2015"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b40",
+      "series-title": "2017 IEEE/ACM 39th International Conference on Software Engineering Companion (ICSE-C)",
+      "first-page": "277",
+      "article-title": "Mining readme files to support automatic building of java projects in software repositories",
+      "author": "Hassan",
+      "year": "2017"
+     },
+     {
+      "key": "10.1016/j.infsof.2022.106924_b41",
+      "series-title": "2017 IEEE 24th International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+      "first-page": "13",
+      "article-title": "Detecting similar repositories on GitHub",
+      "author": "Zhang",
+      "year": "2017"
+     }
+    ],
+    "container-title": [
+     "Information and Software Technology"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950584922000775?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950584922000775?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       16
+      ]
+     ],
+     "date-time": "2025-10-16T03:33:46Z",
+     "timestamp": 1760585626000
+    },
+    "score": 34.377804,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950584922000775"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       8
+      ]
+     ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+     "S0950584922000775"
+    ],
+    "URL": "https://doi.org/10.1016/j.infsof.2022.106924",
+    "ISSN": [
+     "0950-5849"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-5849",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       8
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "How ReadMe files are structured in open source Java projects",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Information and Software Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.infsof.2022.106924",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "\u00a9 2022 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "106924"
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Understanding%20semi-structured%20merge%20conflict%20characteristics%20in%20open-source%20Java%20projects&rows=3"
+}

@@ -1,0 +1,909 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 295612,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2026-11-04T18:05:56Z",
+     "timestamp": 1793815556479,
+     "version": "4.6.1"
+    },
+    "reference-count": 64,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         4,
+         1
+        ]
+       ],
+       "date-time": "2023-04-01T00:00:00Z",
+       "timestamp": 1680307200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         4,
+         1
+        ]
+       ],
+       "date-time": "2023-04-01T00:00:00Z",
+       "timestamp": 1680307200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2023,
+       4
+      ]
+     ]
+    },
+    "DOI": "10.1109/icst57152.2023.00041",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       26
+      ]
+     ],
+     "date-time": "2023-05-26T17:31:11Z",
+     "timestamp": 1685122271000
+    },
+    "page": "362-373",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "title": [
+     "Flake Aware Culprit Finding"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Tim A. D.",
+      "family": "Henderson",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Google LLC,Mountain View,California,USA,94043"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bobby",
+      "family": "Dorward",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google LLC,Mountain View,California,USA,94043"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Eric",
+      "family": "Nickell",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google LLC,Mountain View,California,USA,94043"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Collin",
+      "family": "Johnston",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google LLC,Mountain View,California,USA,94043"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Avi",
+      "family": "Kondareddy",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google LLC,Mountain View,California,USA,94043"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref13",
+      "first-page": "121",
+      "article-title": "A survey of program slicing techniques",
+      "volume": "3",
+      "author": "tip",
+      "year": "1995",
+      "journal-title": "Journal of Programming Languages"
+     },
+     {
+      "key": "ref57",
+      "article-title": "James E. Keenan - &#x201D;Multisection: When Bisection Isn&#x2019;t Enough to Debug a Problem",
+      "author": "keenan",
+      "year": "2019"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/143062.143156"
+     },
+     {
+      "key": "ref56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2021.3070269"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3395363.3397371"
+     },
+     {
+      "key": "ref59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2019.2948158"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3302424.3303970"
+     },
+     {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3468264.3473129"
+     },
+     {
+      "key": "ref53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-662-54494-5_4"
+     },
+     {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3338906.3338962"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.1992.242560"
+     },
+     {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14257/ijseia.2015.9.10.10"
+     },
+     {
+      "key": "ref10",
+      "article-title": "Tools for Continuous Integration at Google Scale",
+      "author": "micco",
+      "year": "2012",
+      "journal-title": "Google NYC"
+     },
+     {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/COMPSACW.2010.43"
+     },
+     {
+      "key": "ref17",
+      "article-title": "Probabilistic Flakiness: How do you test your tests?",
+      "author": "machalica",
+      "year": "2020"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3377813.3381370"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/800133.804351"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "crossref",
+      "first-page": "71",
+      "DOI": "10.1016/S0304-3975(01)00303-6",
+      "article-title": "Searching games with errors&#x2014;fifty years of coping with liars",
+      "volume": "270",
+      "author": "pelc",
+      "year": "2002",
+      "journal-title": "Theoretical Computer Science"
+     },
+     {
+      "key": "ref51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3340482.3342742"
+     },
+     {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2018.03.009"
+     },
+     {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2009.07.001"
+     },
+     {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3127005.3127017"
+     },
+     {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3131151.3131170"
+     },
+     {
+      "key": "ref47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-021-10066-6"
+     },
+     {
+      "key": "ref42",
+      "first-page": "432",
+      "article-title": "Chianti: A tool for change impact analysis of java programs",
+      "author": "ren",
+      "year": "0"
+     },
+     {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/32.58784"
+     },
+     {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICICES.2013.6508369"
+     },
+     {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2013.6606583"
+     },
+     {
+      "key": "ref49",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/1082983.1083147",
+      "article-title": "When do changes induce fixes?",
+      "volume": "30",
+      "author": "?liwerski",
+      "year": "2005",
+      "journal-title": "ACM SIGSOFT Software Engineering Notes"
+     },
+     {
+      "key": "ref8",
+      "article-title": "Continuous Integration at Google Scale",
+      "author": "micco",
+      "year": "2013",
+      "journal-title": "EclipseCon 2013"
+     },
+     {
+      "key": "ref7",
+      "article-title": "Fighting regressions with git bisect",
+      "volume": "4",
+      "author": "couder",
+      "year": "2008",
+      "journal-title": "The Linux Kernel Archives"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2019.00019"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2019.00018"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.66"
+     },
+     {
+      "key": "ref6",
+      "article-title": "Testing at the speed and scale of Google",
+      "author": "gupta",
+      "year": "2011"
+     },
+     {
+      "key": "ref5",
+      "article-title": "Continuous Integration",
+      "author": "fowler",
+      "year": "2006"
+     },
+     {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3510003.3510042"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1101908.1101949"
+     },
+     {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/581396.581397"
+     },
+     {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE43902.2021.00066"
+     },
+     {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/smr.1616"
+     },
+     {
+      "key": "ref31",
+      "author": "walpole",
+      "year": "2007",
+      "journal-title": "Probability & Statistics for Engineers & Scientists"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.bjoms.2007.09.002"
+     },
+     {
+      "key": "ref33",
+      "doi-asserted-by": "crossref",
+      "first-page": "707",
+      "DOI": "10.1109/TSE.2016.2521368",
+      "article-title": "A Survey on Software Fault Localization",
+      "volume": "42",
+      "author": "wong",
+      "year": "2016",
+      "journal-title": "IEEE Transactions on Software Engineering"
+     },
+     {
+      "key": "ref32",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/2659118.2659125",
+      "article-title": "Fault-localization Techniques for Software Systems: A Literature Review",
+      "volume": "39",
+      "author": "agarwal",
+      "year": "2014",
+      "journal-title": "SIGSOFT Softw Eng Notes"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.16"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2854146"
+     },
+     {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/APSEC.2015.23"
+     },
+     {
+      "key": "ref38",
+      "first-page": "14",
+      "article-title": "Where should the bugs be fixed? More accurate information retrieval-based bug localization based on bug re-ports",
+      "author": "zhou",
+      "year": "2012",
+      "journal-title": "Proceedings - International Conference on Software Engineering"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2610384.2628055"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.aci.2018.08.003"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.133"
+     },
+     {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2010.5609736"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/FOCS.2008.58"
+     },
+     {
+      "key": "ref64",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TIT.1963.1057832"
+     },
+     {
+      "key": "ref63",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1137/120861898"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.13"
+     },
+     {
+      "key": "ref21",
+      "article-title": "Finding Culprits Automatically in Failing Builds - i.e. Who Broke the Build?",
+      "author": "ziftci",
+      "year": "2013"
+     },
+     {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST.2018.00019"
+     },
+     {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3338906.3338944"
+     },
+     {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SCAM.2019.00021"
+     },
+     {
+      "key": "ref60",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST.2016.31"
+     },
+     {
+      "key": "ref62",
+      "first-page": "881",
+      "article-title": "Noisy binary search and its applications",
+      "author": "karp",
+      "year": "0"
+     },
+     {
+      "key": "ref61",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-022-10152-3"
+     }
+    ],
+    "event": {
+     "name": "2023 IEEE Conference on Software Testing, Verification and Validation (ICST)",
+     "location": "Dublin, Ireland",
+     "start": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        16
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        20
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2023 IEEE Conference on Software Testing, Verification and Validation (ICST)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/10132156/10132162/10132241.pdf?arnumber=10132241",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       19
+      ]
+     ],
+     "date-time": "2023-06-19T17:45:43Z",
+     "timestamp": 1687196743000
+    },
+    "score": 36.634003,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/10132241/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       4
+      ]
+     ]
+    },
+    "references-count": 64,
+    "URL": "https://doi.org/10.1109/icst57152.2023.00041",
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       4
+      ]
+     ]
+    }
+   },
+   {
+    "institution": [
+     {
+      "name": "Reformed Theological Seminary"
+     }
+    ],
+    "indexed": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       5
+      ]
+     ],
+     "date-time": "2022-04-05T09:15:00Z",
+     "timestamp": 1649150100230
+    },
+    "reference-count": 0,
+    "publisher": "Theological Research Exchange Network (TREN)",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.2986/tren.083-0047",
+    "type": "dissertation",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       2,
+       27
+      ]
+     ],
+     "date-time": "2011-02-27T14:37:43Z",
+     "timestamp": 1298817463000
+    },
+    "approved": {
+     "date-parts": [
+      [
+       2007
+      ]
+     ]
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Finding Hope In God's Word And His Sovereignty In Depression"
+    ],
+    "prefix": "10.2986",
+    "author": [
+     {
+      "given": "Natalie",
+      "family": "FLAKE",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "1580",
+    "deposited": {
+     "date-parts": [
+      [
+       2011,
+       2,
+       27
+      ]
+     ],
+     "date-time": "2011-02-27T15:10:59Z",
+     "timestamp": 1298819459000
+    },
+    "score": 23.84824,
+    "degree": [
+     "M.A."
+    ],
+    "resource": {
+     "primary": {
+      "URL": "http://www.tren.com/e-docs/search.cfm?p083-0047"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.2986/tren.083-0047"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       21
+      ]
+     ],
+     "date-time": "2025-09-21T03:56:09Z",
+     "timestamp": 1758426969962,
+     "version": "3.44.0"
+    },
+    "reference-count": 0,
+    "publisher": "BMJ Publishing Group Ltd and British Cardiovascular Society",
+    "content-domain": {
+     "domain": [
+      "bmj.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2010,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1136/hrt.2010.196071.27",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       1,
+       6
+      ]
+     ],
+     "date-time": "2016-01-06T20:47:51Z",
+     "timestamp": 1452113271000
+    },
+    "page": "A62-A62",
+    "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "105\u2005Finding the culprit of the culprit lesion: the relationship between maximum necrotic core site and minimum lumen area using virtual histology"
+    ],
+    "prefix": "10.1136",
+    "author": [
+     {
+      "given": "S W",
+      "family": "Murray",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Liverpool Heart and Chest Hospital, Liverpool, UK"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R H",
+      "family": "Stables",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Liverpool Heart and Chest Hospital, Liverpool, UK"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "G",
+      "family": "Hart",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Liverpool, Liverpool, UK"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R A",
+      "family": "Perry",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Liverpool Heart and Chest Hospital, Liverpool, UK"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "N D",
+      "family": "Palmer",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Liverpool Heart and Chest Hospital, Liverpool, UK"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "239",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       22
+      ]
+     ]
+    },
+    "event": {
+     "name": "British Cardiovascular Society Annual Conference and Exhibition 7\u20139 June 2010 Manchester Central"
+    },
+    "container-title": [
+     "BCS Abstracts 2010"
+    ],
+    "link": [
+     {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/hrt.2010.196071.27",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       20
+      ]
+     ],
+     "date-time": "2025-09-20T22:20:37Z",
+     "timestamp": 1758406837000
+    },
+    "score": 19.724936,
+    "resource": {
+     "primary": {
+      "URL": "https://heart.bmj.com/lookup/doi/10.1136/hrt.2010.196071.27"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2010,
+       6
+      ]
+     ]
+    },
+    "references-count": 0,
+    "alternative-id": [
+     "10.1136/hrt.2010.196071.27"
+    ],
+    "URL": "https://doi.org/10.1136/hrt.2010.196071.27",
+    "published": {
+     "date-parts": [
+      [
+       2010,
+       6
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Flake%20aware%20culprit%20finding&rows=3"
+}

@@ -1,0 +1,180 @@
+[
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64396,
+  "removed_at": "2026-11-13T19:53:43Z",
+  "group_head": "5d7f7acbaa4647f575b0b09b7103d46088eb394b",
+  "run_id": 43494680011,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [],
+  "pr_head_at_attempt": "144cc78960a84742671c9bd1c0e2678130b7e88d",
+  "pr_head_at_next_add": "144cc78960a84742671c9bd1c0e2678130b7e88d",
+  "pr_changed_before_readd": false,
+  "final_head": "144cc78960a84742671c9bd1c0e2678130b7e88d",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64410,
+  "removed_at": "2026-10-30T15:30:45Z",
+  "group_head": "087dd39cbcce73f2a081bd9b53f97d6f4046be7a",
+  "run_id": 41077847419,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    64871,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "29e710b3d4f201e470acd89ba569054928dc964e",
+  "pr_head_at_next_add": "e4af00fd764aec2a38156482159cc9586eb1c197",
+  "pr_changed_before_readd": true,
+  "final_head": "e4af00fd764aec2a38156482159cc9586eb1c197",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64910,
+  "removed_at": "2026-11-04T18:44:52Z",
+  "group_head": "f2c7a58e6bdecca8b56dfbc96f46953ccbab9ffc",
+  "run_id": 41885767865,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    64989,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "52ec0a598f63b95b1c661423c56cf1e4d63c70f5",
+  "pr_head_at_next_add": "2c83ad00c8e0d6be544b7a10036176548d5ac570",
+  "pr_changed_before_readd": true,
+  "final_head": "2c83ad00c8e0d6be544b7a10036176548d5ac570",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64922,
+  "removed_at": "2026-10-29T19:35:58Z",
+  "group_head": "0800025c477297f5039326a702a526056764c5da",
+  "run_id": 40939456738,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [],
+  "pr_head_at_attempt": "a8b94ecb51c8f621af789f55628920404a2f538d",
+  "pr_head_at_next_add": "114020cf0ef1d404a2a653e3354c4a061bd71ce2",
+  "pr_changed_before_readd": true,
+  "final_head": "114020cf0ef1d404a2a653e3354c4a061bd71ce2",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64982,
+  "removed_at": "2026-11-03T20:29:22Z",
+  "group_head": "a26507742b35d28a5fa5094d101b62fa6a00be1e",
+  "run_id": 41708788955,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    64682,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "4795480ea4614523727697e51aa1b0fb5befd2e6",
+  "pr_head_at_next_add": "4795480ea4614523727697e51aa1b0fb5befd2e6",
+  "pr_changed_before_readd": false,
+  "final_head": "4795480ea4614523727697e51aa1b0fb5befd2e6",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 64988,
+  "removed_at": "2026-11-06T01:51:06Z",
+  "group_head": "90ff53dfe3069c13d490dc06f5c11907f0a3463e",
+  "run_id": 42143585849,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [],
+  "pr_head_at_attempt": "f22dc74c17efa6eb4573cf3aaf6067287174ecf1",
+  "pr_head_at_next_add": "f22dc74c17efa6eb4573cf3aaf6067287174ecf1",
+  "pr_changed_before_readd": false,
+  "final_head": "f22dc74c17efa6eb4573cf3aaf6067287174ecf1",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 65050,
+  "removed_at": "2026-10-30T15:07:51Z",
+  "group_head": "d40817ae55ddc28e625b1f272937af7c6386b554",
+  "run_id": 41073440668,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    64789,
+    "success"
+   ],
+   [
+    65031,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "c6b89abad1c0e2a5b1c78949bf9be1e7b51018d1",
+  "pr_head_at_next_add": "c6b89abad1c0e2a5b1c78949bf9be1e7b51018d1",
+  "pr_changed_before_readd": false,
+  "final_head": "c6b89abad1c0e2a5b1c78949bf9be1e7b51018d1",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 65397,
+  "removed_at": "2026-11-09T18:31:50Z",
+  "group_head": "a856bee1eaa2ebacdd0de38276cc8a00da268ffd",
+  "run_id": 42672622736,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    65408,
+    "success"
+   ],
+   [
+    65407,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "256c530729a35a0f9006b4b7ba25d4ebb0c9d412",
+  "pr_head_at_next_add": "256c530729a35a0f9006b4b7ba25d4ebb0c9d412",
+  "pr_changed_before_readd": false,
+  "final_head": "256c530729a35a0f9006b4b7ba25d4ebb0c9d412",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 65499,
+  "removed_at": "2026-11-17T21:17:27Z",
+  "group_head": "cb66b62936b30e3b70eae63aca621f12ba1451ac",
+  "run_id": 44175056042,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [
+   [
+    64385,
+    "success"
+   ]
+  ],
+  "pr_head_at_attempt": "cc40e9dd74c1e46cc9875b83fddc6ea574556473",
+  "pr_head_at_next_add": "cc40e9dd74c1e46cc9875b83fddc6ea574556473",
+  "pr_changed_before_readd": false,
+  "final_head": "cc40e9dd74c1e46cc9875b83fddc6ea574556473",
+  "merged": true
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "pr": 65562,
+  "removed_at": "2026-11-19T18:05:55Z",
+  "group_head": "4658b88487f647e13b355fe74bd123b23bfb673c",
+  "run_id": 44582103893,
+  "run_conclusion": "failure",
+  "ahead_in_flight": [],
+  "pr_head_at_attempt": "f095ef45069ae96ad5a7d91dfd00a22b2c2a01ce",
+  "pr_head_at_next_add": "a3a7aaed41e7460633dad2928414b22541ddf315",
+  "pr_changed_before_readd": true,
+  "final_head": "a3a7aaed41e7460633dad2928414b22541ddf315",
+  "merged": true
+ }
+]

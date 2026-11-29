@@ -1,0 +1,1007 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 14473382,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       23
+      ]
+     ],
+     "date-time": "2026-09-23T06:25:15Z",
+     "timestamp": 1790144715824,
+     "version": "4.0.1"
+    },
+    "reference-count": 36,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3-6",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         5,
+         23
+        ]
+       ],
+       "date-time": "2018-05-23T00:00:00Z",
+       "timestamp": 1527033600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Comput Supported Coop Work"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10606-018-9323-3",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       23
+      ]
+     ],
+     "date-time": "2018-05-23T06:09:51Z",
+     "timestamp": 1527055791000
+    },
+    "page": "741-765",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 24,
+    "title": [
+     "An Analysis of Merge Conflicts and Resolutions in Git-Based Open Source Projects"
+    ],
+    "prefix": "10.1007",
+    "volume": "27",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-2978-5249",
+      "authenticated-orcid": false,
+      "given": "Hoai Le",
+      "family": "Nguyen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Claudia-Lavinia",
+      "family": "Ignat",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       23
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "9323_CR1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Andr\u00e9, Luc; St\u00e9phane Martin; G\u00e9rald Oster; and Claudia-Lavinia Ignat (2013). Supporting adaptable granularity of changes for massive-scale collaborative editing. In: Bertino, E.; D. Georgakopoulos; M. Srivatsa; S. Nepal; and A. Vinciarelli (eds.) CollaborateCom\u201913. Proceedings of the 9th IEEE International Conference on Collaborative Computing: Networking, Applications and Worksharing, Austin, Texas, USA, 20 October 2013\u201323 October 2013. Washington: IEEE Computer Society, pp. 50\u201359.",
+      "DOI": "10.4108/icst.collaboratecom.2013.254123"
+     },
+     {
+      "key": "9323_CR2",
+      "unstructured": "AtomTeletype (2017). Code together in real time with Teletype for Atom. \n                    https://blog.atom.io/2017/11/15/code-together-in-real-time-with-teletype-for-atom.html\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR3",
+      "unstructured": "Berliner, Brian (1990). CVS II: parallelizing software development. In: USENIX\u201990. Proceedings of the winter 1990 USENIX technical conference, Washington, D.C, USA, 22 January 1990\u201326 January 1990. Berkeley: USENIX Association, pp. 341\u2013352."
+     },
+     {
+      "key": "9323_CR4",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bird, Christian; Peter C. Rigby; Earl T. Barr; David J. Hamilton; Daniel M. German; and Prem Devanbu (2009). The promises and perils of mining git. Washington: IEEE Computer Society, pp. 1\u201310.",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "9323_CR5",
+      "unstructured": "Bitbucket (2008). Atlassian Bitbucket. Code, Manage, Collaborate. \n                    https://bitbucket.org/product\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Brindescu, Caius; Mihai Codoban; Sergii Shmarkatiuk; and Danny Dig (2014). How do centralized and distributed version control systems impact software changes?. In: Jalote, P.; L. Briand; and A. van der Hoek (eds.) ICSE\u201914. Proceedings of the 36th international conference on software engineering, Hyderabad, India, 31 May 2014\u20137 June 2014. New York: ACM, pp. 322\u2013333.",
+      "DOI": "10.1145/2568225.2568322"
+     },
+     {
+      "key": "9323_CR7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Brun, Yuriy; Reid Holmes; Michael D. Ernst; and David Notkin (2011). Proactive detection of collaboration conflicts. New York: ACM, pp. 168\u2013178.",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "issue": "no. 10",
+      "key": "9323_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "1358",
+      "DOI": "10.1109/TSE.2013.28",
+      "volume": "vol. 39",
+      "author": "Yuriy Brun",
+      "year": "2013",
+      "unstructured": "Brun, Yuriy; Reid Holmes; Michael D. Ernst; and David Notkin (2013). Early detection of collaboration conflicts and risks. IEEE Transactions on Software Engineering, vol. 39, no. 10, pp. 1358\u20131375.",
+      "journal-title": "IEEE Transactions on Software Engineering"
+     },
+     {
+      "key": "9323_CR9",
+      "unstructured": "Collins-Sussman, Ben; Brian W. Fitzpatrick; and Michael Pilato (2004). Version Control with Subversion. Sebastopol: O\u2019Reilly & Associates."
+     },
+     {
+      "key": "9323_CR10",
+      "unstructured": "Darcs (2003). Darcs. Distributed. Interactive. Smart. \n                    http://darcs.net\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Dewan, Prasun; and Rajesh Hegde (2007). Semi-synchronous conflict detection and resolution in asynchronous software development. In: Bannon, L. J.; I. Wagner; C. Gutwin; R. H. R. Harper; and K. Schmidt (eds.) ECSCW\u201907: Proceedings of the 10th European conference on computer supported cooperative work, 24 September 2007\u201328 September 2007, Limerick, Ireland. London: Springer, pp. 159\u2013178.",
+      "DOI": "10.1007/978-1-84800-031-5_9"
+     },
+     {
+      "key": "9323_CR12",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Dourish, Paul; and Victoria Bellotti (1992). Awareness and coordination in shared workspaces. In: CSCW\u201992. Proceedings of the 1992 ACM conference on computer-supported cooperative work, Toronto, Ontario, Canada, 1 November 1992\u20134 November 1992. New York: ACM, pp. 107\u2013114.",
+      "DOI": "10.1145/143457.143468"
+     },
+     {
+      "key": "9323_CR13",
+      "unstructured": "EffectSizeCalculator (2017). Practical meta-analysis effect size calculator. \n                    https://campbellcollaboration.org/escalc/html/EffectSizeCalculator-SMD10.php\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "issue": "no. 1",
+      "key": "9323_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "260",
+      "DOI": "10.1007/s10664-014-9356-2",
+      "volume": "vol. 21",
+      "author": "DanielM German",
+      "year": "2016",
+      "unstructured": "German, Daniel M.; Bram Adams; and Ahmed E. Hassan (2016). Continuously mining distributed version control systems: an empirical study of how Linux uses Git. Empirical Software Engineering, vol. 21, no. 1, pp. 260\u2013299.",
+      "journal-title": "Empirical Software Engineering"
+     },
+     {
+      "key": "9323_CR15",
+      "unstructured": "Git (2005). Git. Fast version control system. \n                    https://git-scm.com/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR16",
+      "unstructured": "GitChangesAnalyzer (2017). Python scripts for analyzing parallelism and conflicting changes in Git. \n                    https://github.com/coast-team/ParallelismAndConflictingChangesInGit\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR17",
+      "unstructured": "GitHub (2008). GitHub. Web-based Git repository hosting service. \n                    https://github.com/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gousios, Georgios; Martin Pinzger; and Arie van Deursen (2014). An exploratory study of the pull-based software development model. In: Jalote, P.; L. Briand; and A. van der Hoek (eds.) ICSE\u201914. Proceedings of the 36th International Conference on Software Engineering, Hyderabad, India, 31 May 2014\u20137 June 2014. New York: ACM, pp. 345\u2013355.",
+      "DOI": "10.1145/2568225.2568260"
+     },
+     {
+      "key": "9323_CR19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gutwin, Carl; Reagan Penner; and Kevin Schneider (2004). Group awareness in distributed software development. In: CSCW\u201904. Proceedings of the 2004 ACM Conference on Computer Supported Cooperative Work, Chicago, Illinois, USA, 6 November 2004\u201310 November 2004. New York: ACM, pp. 72\u201381.",
+      "DOI": "10.1145/1031607.1031621"
+     },
+     {
+      "key": "9323_CR20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ignat, Claudia-Lavinia; and G\u00e9rald Oster (2008). Awareness of concurrent changes in distributed software development. In: Meersman, R.; and Z. Tari (eds.) OTM 2008. On the Move to Meaningful Internet Systems, OTM Confederated International Conferences, CoopIS, DOA, GADA, IS, and ODBASE 2008, Monterrey, Mexico, 9 November 2008\u201314 November 2008, Lecture Notes in Computer Science, vol 5331. Berlin: Springer, pp. 456\u2013464.",
+      "DOI": "10.1007/978-3-540-88871-0_32"
+     },
+     {
+      "key": "9323_CR21",
+      "unstructured": "IkiWiki (2015). Ikiwiki. \n                    https://ikiwiki.info/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kasi, Bakhtiar K.; and Anita Sarma (2013). Cassandra: Proactive conflict minimization through optimized task scheduling. In: Notkin, D.; B. H. C. Cheng; and K. Pohl (eds.) ICSE\u201913. Proceedings of the 35th international conference on software engineering, San Francisco, CA, USA, 18 May 2013\u201326 May 2013. Piscataway: IEEE, pp. 732\u2013741.",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "9323_CR23",
+      "unstructured": "LinuxKernel (2015). Linux kernel. \n                    https://www.kernel.org/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR24",
+      "unstructured": "LinuxKernelMailingList (2017). Linux kernel mailing list archive. \n                    https://lkml.org/lkml\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "McKee, Shane; Nicholas Nelson; Anita Sarma; and Danny Dig (2017). Software practitioner perspectives on merge conflicts and resolutions. In: ICSME\u201917. Proceedings of the IEEE international conference on software maintenance and evolution, Shanghai, China, 17 September 2017\u201322 September 2017. Washington: IEEE Computer Society, pp. 467\u2013478.",
+      "DOI": "10.1109/ICSME.2017.53"
+     },
+     {
+      "issue": "no. 5",
+      "key": "9323_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "449",
+      "DOI": "10.1109/TSE.2002.1000449",
+      "volume": "vol. 28",
+      "author": "Tom Mens",
+      "year": "2002",
+      "unstructured": "Mens, Tom (2002). A state-of-the-art survey on software merging. IEEE Transactions on Software Engineering archive, vol. 28, no. 5, pp. 449\u2013462.",
+      "journal-title": "IEEE Transactions on Software Engineering archive"
+     },
+     {
+      "key": "9323_CR27",
+      "unstructured": "Mercurial (2005). Mercurial. Work easier, Work faster. \n                    https://www.mercurial-scm.org/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "issue": "no. 3",
+      "key": "9323_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "308",
+      "DOI": "10.1145/383876.383878",
+      "volume": "vol. 10",
+      "author": "DewayneE Perry",
+      "year": "2001",
+      "unstructured": "Perry, Dewayne E.; Harvey P. Siy; and Lawrence G. Votta (2001). Parallel changes in large-scale software development: an observational case study. ACM Transactions on Software Engineering and Methodology, vol. 10, no. 3, pp. 308\u2013337.",
+      "journal-title": "ACM Transactions on Software Engineering and Methodology"
+     },
+     {
+      "key": "9323_CR29",
+      "unstructured": "Reiher, Peter; John Heidemann; David Ratner; Greg Skinner; and Gerald J. Popek (1994). Resolving file conflicts in the Ficus file system. In: USENIX\u201994. Proceedings of the USENIX Summer 1994 Technical Conference, Boston, Massachusetts, USA, 6 June 1994\u201310 June 1994. Berkeley: USENIX Association, pp. 183\u2013195."
+     },
+     {
+      "key": "9323_CR30",
+      "unstructured": "Ruby (2015). Ruby on rails: The popular MVC framework for Ruby. \n                    http://rubyonrails.org/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR31",
+      "unstructured": "Samba (2015). Samba - opening windows to a wider world. \n                    https://www.samba.org/\n                    \n                  . Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR32",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Souza, de; R. B. Cleidson; David Redmiles; and Paul Dourish (2003). Breaking the code, moving between private and public work in collaborative software development. In: GROUP\u201903. Proceedings of the 2003 international ACM SIGGROUP conference on Supporting group work, Sanibel Island, Florida, USA, 9 November 2003\u201312 November 2013. New York: ACM, pp. 105\u2013114.",
+      "DOI": "10.1145/958160.958177"
+     },
+     {
+      "key": "9323_CR33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Souza, de; R. B. Cleidson; David Redmiles; Li-Te Cheng; David Millen; and John Patterson (2004). Sometimes you need to see through walls: A field study of application programming interfaces. In: CSCW\u201904. Proceedings of the 2004 ACM conference on Computer supported cooperative work, Chicago, Illinois, USA, 6 November 2004\u201310 November 2004. New York: ACM, pp. 63\u201371.",
+      "DOI": "10.1145/1031607.1031620"
+     },
+     {
+      "key": "9323_CR34",
+      "unstructured": "SpearmanRankCorrelation (2018). Spearman\u2019s rank correlation coefficient. \n                    https://en.wikipedia.org/wiki/Spearman\n                    \n                   Accessed 19 March 2018."
+     },
+     {
+      "key": "9323_CR35",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yu, Weihai; Andr\u00e9 Luc; and Claudia-Lavinia Ignat (2015). A CRDT supporting selective undo for collaborative text editing. In: Bessani, A.; and S. Bouchenak (eds.) DAIS\u201915. Proceedings of the 15th IFIP WG 6.1 International Conference on Distributed Applications and Interoperable Systems, Grenoble, France, 2 June \u2013 4 June 2015, Vol. 9038. New York: Springer-Verlag, pp. 193\u2013206.",
+      "DOI": "10.1007/978-3-319-19129-4_16"
+     },
+     {
+      "key": "9323_CR36",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Zimmermann, Thomas (2007). Mining workspace updates in CVS. In: MSR\u201907. Proceedings of the Fourth International Workshop on Mining Software Repositories, Minneapolis, Minnesota, USA, 19 May 2007\u201320 May 2007. Washington: IEEE Computer Society, pp. 1\u201311.",
+      "DOI": "10.1109/MSR.2007.22"
+     }
+    ],
+    "container-title": [
+     "Computer Supported Cooperative Work (CSCW)"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/article/10.1007/s10606-018-9323-3/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10606-018-9323-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/s10606-018-9323-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       23
+      ]
+     ],
+     "date-time": "2019-05-23T01:36:25Z",
+     "timestamp": 1558575385000
+    },
+    "score": 59.301434,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/s10606-018-9323-3"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       23
+      ]
+     ]
+    },
+    "references-count": 36,
+    "journal-issue": {
+     "issue": "3-6",
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9323"
+    ],
+    "URL": "https://doi.org/10.1007/s10606-018-9323-3",
+    "ISSN": [
+     "0925-9724",
+     "1573-7551"
+    ],
+    "issn-type": [
+     {
+      "value": "0925-9724",
+      "type": "print"
+     },
+     {
+      "value": "1573-7551",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       23
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "23 May 2018",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2026-10-08T11:35:40Z",
+     "timestamp": 1791459340943,
+     "version": "4.3.4"
+    },
+    "reference-count": 27,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1109/issre5003.2020.00016",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       11,
+       11
+      ]
+     ],
+     "date-time": "2020-11-11T21:52:40Z",
+     "timestamp": 1605131560000
+    },
+    "page": "70-80",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "title": [
+     "Understanding Merge Conflicts and Resolutions in Git Rebases"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Tao",
+      "family": "Ji",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Liqian",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xin",
+      "family": "Yi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaoguang",
+      "family": "Mao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISSRE.2016.38"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2009.5069475"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227180"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1049/iet-sen.2012.0089"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SANER.2016.46"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3276536"
+     },
+     {
+      "key": "ref4",
+      "article-title": "Indicators for merge conflicts in the wild: survey and empirical study",
+      "author": "le\u00dfenich",
+      "year": "2017",
+      "journal-title": "Automated Software Engineering"
+     },
+     {
+      "key": "ref27",
+      "first-page": "913",
+      "article-title": "An empirical study on real bug fixes",
+      "author": "zhong",
+      "year": "2015",
+      "journal-title": "Proceedings of the International Conference on Software Engineering ICSE'94"
+     },
+     {
+      "key": "ref3",
+      "first-page": "379",
+      "article-title": "On omitting commits and committing omissions: Preventing git metadata tampering that (re)introduces software vulnerabilities",
+      "author": "torres-arias",
+      "year": "2016",
+      "journal-title": "25th USENIX Security Symposium (USENIX Security 16)"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2007.22"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2018.2871083"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ESEM.2017.12"
+     },
+     {
+      "key": "ref7",
+      "article-title": "Understanding semi-structured merge conflict characteristics in open-source java projects",
+      "author": "accioly",
+      "year": "2017",
+      "journal-title": "Empirical Software Engineering"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/QRS.2019.00047"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SWAN.2015.7070484"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568322"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IBF.2019.8665493"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3276535"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/65979.65980"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2017.53"
+     },
+     {
+      "key": "ref23",
+      "article-title": "Automated regression unit test generation for program merges",
+      "author": "ji",
+      "year": "2020",
+      "journal-title": "arXiv preprint arXiv 2003 07516"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2007.70731"
+     },
+     {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10606-018-9323-3"
+     }
+    ],
+    "event": {
+     "name": "2020 IEEE 31st International Symposium on Software Reliability Engineering (ISSRE)",
+     "location": "Coimbra, Portugal",
+     "start": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        12
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        15
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2020 IEEE 31st International Symposium on Software Reliability Engineering (ISSRE)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/9250925/9250926/09251051.pdf?arnumber=9251051",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       28
+      ]
+     ],
+     "date-time": "2022-06-28T21:56:29Z",
+     "timestamp": 1656453389000
+    },
+    "score": 40.999718,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9251051/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "references-count": 27,
+    "URL": "https://doi.org/10.1109/issre5003.2020.00016",
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       15
+      ]
+     ],
+     "date-time": "2026-11-15T19:17:09Z",
+     "timestamp": 1794770229588,
+     "version": "4.9.1"
+    },
+    "publisher-location": "Berkeley, CA",
+    "reference-count": 0,
+    "publisher": "Apress",
+    "isbn-type": [
+     {
+      "value": "9798868802140",
+      "type": "print"
+     },
+     {
+      "value": "9798868802157",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2024-01-01T00:00:00Z",
+       "timestamp": 1704067200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2024-01-01T00:00:00Z",
+       "timestamp": 1704067200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    },
+    "DOI": "10.1007/979-8-8688-0215-7_13",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2024-03-14T04:53:39Z",
+     "timestamp": 1710392019000
+    },
+    "page": "199-225",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Merge Conflicts"
+    ],
+    "prefix": "10.1007",
+    "author": [
+     {
+      "given": "Mariot",
+      "family": "Tsitoara",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Beginning Git and GitHub"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/979-8-8688-0215-7_13",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2024-03-14T04:57:22Z",
+     "timestamp": 1710392242000
+    },
+    "score": 33.169876,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/979-8-8688-0215-7_13"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    },
+    "ISBN": [
+     "9798868802140",
+     "9798868802157"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1007/979-8-8688-0215-7_13",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1007/979-8-8688-0215-7",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "15 March 2024",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ChapterHistory",
+       "label": "Chapter History"
+      }
+     }
+    ]
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=An%20analysis%20of%20merge%20conflicts%20and%20resolutions%20in%20git-based%20open%20source%20projects&rows=3"
+}

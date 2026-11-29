@@ -1,0 +1,986 @@
+{
+ "id": "https://openalex.org/W7168500273",
+ "doi": "https://doi.org/10.1109/icst69053.2026.00087",
+ "title": "Predictive Pull Request Batching to Accelerate Merge Pipelines in Continuous Integration at Scale",
+ "display_name": "Predictive Pull Request Batching to Accelerate Merge Pipelines in Continuous Integration at Scale",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-05-18",
+ "ids": {
+  "openalex": "https://openalex.org/W7168500273",
+  "doi": "https://doi.org/10.1109/icst69053.2026.00087"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/icst69053.2026.00087",
+  "doi": "https://doi.org/10.1109/icst69053.2026.00087",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/icst69053.2026.00087",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S7407085955",
+   "display_name": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W7168464678",
+   "display_name": "2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W7168500273",
+  "https://openalex.org/W7168464678"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5115997598",
+    "display_name": "Maximilian Jungwirth",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0003-7061-8391",
+    "observed_orcids": [
+     "https://orcid.org/0009-0003-7061-8391"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I186354981",
+     "display_name": "University of Passau",
+     "ror": "https://ror.org/05ydjnb78",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I186354981"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210156768",
+     "display_name": "BMW Group (Germany)",
+     "ror": "https://ror.org/044kkbh92",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Maximilian Jungwirth",
+   "raw_affiliation_strings": [
+    "BMW Group University of Passau,Munich,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "BMW Group University of Passau,Munich,Germany",
+     "institution_ids": [
+      "https://openalex.org/I186354981",
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009504242",
+    "display_name": "Martin Gr\u016fber",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0447-1224",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0447-1224"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1283382300",
+     "display_name": "BMW (Germany)",
+     "ror": "https://ror.org/05vs9tj88",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210156768",
+     "display_name": "BMW Group (Germany)",
+     "ror": "https://ror.org/044kkbh92",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Gruber",
+   "raw_affiliation_strings": [
+    "BMW Group,Munich,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "BMW Group,Munich,Germany",
+     "institution_ids": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5141046613",
+    "display_name": "Gordon Fraser",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I186354981",
+     "display_name": "University of Passau",
+     "ror": "https://ror.org/05ydjnb78",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I186354981"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Gordon Fraser",
+   "raw_affiliation_strings": [
+    "University of Passau,Passau,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Passau,Passau,Germany",
+     "institution_ids": [
+      "https://openalex.org/I186354981"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 0.9499,
+ "has_fulltext": false,
+ "cited_by_count": 1,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.79781191,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 89,
+  "max": 93
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "659",
+  "last_page": "670"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10430",
+  "display_name": "Software Engineering Techniques and Practices",
+  "score": 0.7685999870300293,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1710",
+   "display_name": "Information Systems"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.7685999870300293,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10260",
+   "display_name": "Software Engineering Research",
+   "score": 0.22439999878406525,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12127",
+   "display_name": "Software System Performance and Reliability",
+   "score": 0.005400000140070915,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/continuous-integration",
+   "display_name": "continuous integration",
+   "score": 0.9599999785423279
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6486999988555908
+  },
+  {
+   "id": "https://openalex.org/C175309249",
+   "wikidata": "https://www.wikidata.org/wiki/Q725864",
+   "display_name": "Pipeline transport",
+   "level": 2,
+   "score": 0.5708000063896179
+  },
+  {
+   "id": "https://openalex.org/C197129107",
+   "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+   "display_name": "Merge (version control)",
+   "level": 2,
+   "score": 0.5091999769210815
+  },
+  {
+   "id": "https://openalex.org/C2778755073",
+   "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+   "display_name": "Scale (ratio)",
+   "level": 2,
+   "score": 0.43540000915527344
+  },
+  {
+   "id": "https://openalex.org/C79403827",
+   "wikidata": "https://www.wikidata.org/wiki/Q3988",
+   "display_name": "Real-time computing",
+   "level": 1,
+   "score": 0.38519999384880066
+  },
+  {
+   "id": "https://openalex.org/C43521106",
+   "wikidata": "https://www.wikidata.org/wiki/Q2165493",
+   "display_name": "Pipeline (software)",
+   "level": 2,
+   "score": 0.30660000443458557
+  },
+  {
+   "id": "https://openalex.org/C206729178",
+   "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+   "display_name": "Scheduling (production processes)",
+   "level": 2,
+   "score": 0.2922999858856201
+  },
+  {
+   "id": "https://openalex.org/C120314980",
+   "wikidata": "https://www.wikidata.org/wiki/Q180634",
+   "display_name": "Distributed computing",
+   "level": 1,
+   "score": 0.2797999978065491
+  },
+  {
+   "id": "https://openalex.org/C115901376",
+   "wikidata": "https://www.wikidata.org/wiki/Q184199",
+   "display_name": "Automation",
+   "level": 2,
+   "score": 0.25940001010894775
+  },
+  {
+   "id": "https://openalex.org/C172427958",
+   "wikidata": "https://www.wikidata.org/wiki/Q338447",
+   "display_name": "Pigging",
+   "level": 3,
+   "score": 0.24220000207424164
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/icst69053.2026.00087",
+   "doi": "https://doi.org/10.1109/icst69053.2026.00087",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/icst69053.2026.00087",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407085955",
+    "display_name": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.5378999710083008,
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 37,
+ "referenced_works": [
+  "https://openalex.org/W1965335252",
+  "https://openalex.org/W2095354281",
+  "https://openalex.org/W2101234009",
+  "https://openalex.org/W2101728371",
+  "https://openalex.org/W2146338950",
+  "https://openalex.org/W2295598076",
+  "https://openalex.org/W2469513535",
+  "https://openalex.org/W2604254957",
+  "https://openalex.org/W2726948491",
+  "https://openalex.org/W2772064075",
+  "https://openalex.org/W2898124301",
+  "https://openalex.org/W2914489208",
+  "https://openalex.org/W2933249718",
+  "https://openalex.org/W2949676527",
+  "https://openalex.org/W2967325635",
+  "https://openalex.org/W3001461005",
+  "https://openalex.org/W3059397974",
+  "https://openalex.org/W3091592993",
+  "https://openalex.org/W3124882526",
+  "https://openalex.org/W3152301934",
+  "https://openalex.org/W3172701880",
+  "https://openalex.org/W3216180498",
+  "https://openalex.org/W4220838790",
+  "https://openalex.org/W4233415207",
+  "https://openalex.org/W4236586490",
+  "https://openalex.org/W4311349067",
+  "https://openalex.org/W4378364616",
+  "https://openalex.org/W4386231449",
+  "https://openalex.org/W4400582991",
+  "https://openalex.org/W4402050968",
+  "https://openalex.org/W4406172285",
+  "https://openalex.org/W4409495245",
+  "https://openalex.org/W4410536573",
+  "https://openalex.org/W4410537740",
+  "https://openalex.org/W4413349716",
+  "https://openalex.org/W4415746174",
+  "https://openalex.org/W7133186244"
+ ],
+ "related_works": [
+  "https://openalex.org/W2794999960",
+  "https://openalex.org/W7168773452",
+  "https://openalex.org/W3153093063",
+  "https://openalex.org/W7171959709",
+  "https://openalex.org/W4384077776",
+  "https://openalex.org/W7168957593",
+  "https://openalex.org/W7172429143",
+  "https://openalex.org/W7117413024",
+  "https://openalex.org/W7165559034",
+  "https://openalex.org/W7148352033"
+ ],
+ "abstract_inverted_index": {
+  "A": [
+   0
+  ],
+  "broken": [
+   1
+  ],
+  "mainline": [
+   2
+  ],
+  "in": [
+   3
+  ],
+  "large-scale,": [
+   4
+  ],
+  "fast-paced": [
+   5
+  ],
+  "monolithic": [
+   6
+  ],
+  "repositories": [
+   7
+  ],
+  "disrupts": [
+   8
+  ],
+  "thousands": [
+   9
+  ],
+  "of": [
+   10,
+   121,
+   169
+  ],
+  "developers": [
+   11
+  ],
+  "and": [
+   12,
+   134,
+   165
+  ],
+  "greatly": [
+   13
+  ],
+  "affects": [
+   14
+  ],
+  "overall": [
+   15
+  ],
+  "productivity.": [
+   16
+  ],
+  "Merge": [
+   17
+  ],
+  "pipelines": [
+   18,
+   53
+  ],
+  "can": [
+   19,
+   96
+  ],
+  "help": [
+   20
+  ],
+  "to": [
+   21,
+   110,
+   140,
+   173
+  ],
+  "protect": [
+   22
+  ],
+  "the": [
+   23,
+   40,
+   45,
+   84,
+   118,
+   174
+  ],
+  "main": [
+   24
+  ],
+  "branch": [
+   25
+  ],
+  "from": [
+   26,
+   43,
+   131,
+   150
+  ],
+  "such": [
+   27
+  ],
+  "breakages": [
+   28
+  ],
+  "by": [
+   29,
+   163
+  ],
+  "validating": [
+   30
+  ],
+  "Pull": [
+   31
+  ],
+  "Requests": [
+   32
+  ],
+  "(PRs)": [
+   33
+  ],
+  "on": [
+   34,
+   67,
+   128,
+   147
+  ],
+  "speculative": [
+   35,
+   122
+  ],
+  "integration": [
+   36,
+   123
+  ],
+  "states": [
+   37
+  ],
+  "(i.e.,": [
+   38
+  ],
+  "exactly": [
+   39
+  ],
+  "state": [
+   41
+  ],
+  "resulting": [
+   42
+  ],
+  "merging": [
+   44
+  ],
+  "PR).": [
+   46
+  ],
+  "When": [
+   47
+  ],
+  "applied": [
+   48
+  ],
+  "at": [
+   49
+  ],
+  "scale,": [
+   50
+  ],
+  "however,": [
+   51,
+   89
+  ],
+  "merge": [
+   52,
+   152
+  ],
+  "become": [
+   54
+  ],
+  "bottlenecks": [
+   55
+  ],
+  "as": [
+   56
+  ],
+  "PR": [
+   57,
+   132
+  ],
+  "submission": [
+   58
+  ],
+  "rates": [
+   59
+  ],
+  "outpace": [
+   60
+  ],
+  "CI": [
+   61,
+   135,
+   142
+  ],
+  "capacity.": [
+   62
+  ],
+  "Naive": [
+   63
+  ],
+  "optimizations": [
+   64
+  ],
+  "rely": [
+   65
+  ],
+  "heavily": [
+   66
+  ],
+  "parallelization": [
+   68
+  ],
+  "and,": [
+   69
+  ],
+  "while": [
+   70
+  ],
+  "effective,": [
+   71
+  ],
+  "remain": [
+   72
+  ],
+  "insufficient": [
+   73
+  ],
+  "for": [
+   74,
+   86
+  ],
+  "fully": [
+   75
+  ],
+  "resolving": [
+   76
+  ],
+  "these": [
+   77
+  ],
+  "bottlenecks.": [
+   78
+  ],
+  "More": [
+   79
+  ],
+  "sophisticated": [
+   80
+  ],
+  "approaches": [
+   81
+  ],
+  "have": [
+   82
+  ],
+  "demonstrated": [
+   83
+  ],
+  "capability": [
+   85
+  ],
+  "further": [
+   87
+  ],
+  "improvements;": [
+   88
+  ],
+  "they": [
+   90
+  ],
+  "require": [
+   91
+  ],
+  "deep": [
+   92
+  ],
+  "system": [
+   93
+  ],
+  "integration,": [
+   94
+  ],
+  "which": [
+   95,
+   116
+  ],
+  "prevent": [
+   97
+  ],
+  "widespread": [
+   98
+  ],
+  "adoption.": [
+   99
+  ],
+  "We": [
+   100
+  ],
+  "present": [
+   101
+  ],
+  "PREDIBATCH,": [
+   102
+  ],
+  "a": [
+   103
+  ],
+  "lightweight": [
+   104
+  ],
+  "approach": [
+   105
+  ],
+  "that": [
+   106,
+   156
+  ],
+  "uses": [
+   107
+  ],
+  "machine": [
+   108
+  ],
+  "learning": [
+   109
+  ],
+  "group": [
+   111
+  ],
+  "low-risk": [
+   112
+  ],
+  "PRs": [
+   113
+  ],
+  "into": [
+   114
+  ],
+  "batches,": [
+   115
+  ],
+  "reduces": [
+   117,
+   159
+  ],
+  "required": [
+   119
+  ],
+  "number": [
+   120
+  ],
+  "states.": [
+   124
+  ],
+  "predibatch": [
+   125
+  ],
+  "relies": [
+   126
+  ],
+  "solely": [
+   127
+  ],
+  "language-agnostic": [
+   129
+  ],
+  "features": [
+   130
+  ],
+  "metadata": [
+   133
+  ],
+  "history,": [
+   136
+  ],
+  "making": [
+   137
+  ],
+  "it": [
+   138
+  ],
+  "applicable": [
+   139
+  ],
+  "many": [
+   141
+  ],
+  "systems.": [
+   143
+  ],
+  "Our": [
+   144
+  ],
+  "simulation-based": [
+   145
+  ],
+  "evaluation": [
+   146
+  ],
+  "real-world": [
+   148
+  ],
+  "data": [
+   149
+  ],
+  "BMW\u2019s": [
+   151
+  ],
+  "pipeline": [
+   153
+  ],
+  "setup": [
+   154
+  ],
+  "shows": [
+   155
+  ],
+  "PREDIBATCH": [
+   157
+  ],
+  "significantly": [
+   158
+  ],
+  "average": [
+   160
+  ],
+  "turnaround": [
+   161
+  ],
+  "times": [
+   162
+  ],
+  "8.3%": [
+   164
+  ],
+  "saves": [
+   166
+  ],
+  "13.3": [
+   167
+  ],
+  "%": [
+   168
+  ],
+  "compute": [
+   170
+  ],
+  "resources": [
+   171
+  ],
+  "compared": [
+   172
+  ],
+  "current": [
+   175
+  ],
+  "setup.": [
+   176
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7168500273",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-22T12:46:00.618207",
+ "created_date": "2026-07-17T00:00:00"
+}

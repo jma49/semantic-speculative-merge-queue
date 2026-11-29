@@ -1,0 +1,961 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 4707848,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       10
+      ]
+     ],
+     "date-time": "2026-11-10T18:05:18Z",
+     "timestamp": 1794333918725,
+     "version": "4.9.0"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 33,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2007,
+         11,
+         5
+        ]
+       ],
+       "date-time": "2007-11-05T00:00:00Z",
+       "timestamp": 1194220800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2007,
+       11,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1145/1321631.1321647",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2007,
+       11,
+       30
+      ]
+     ],
+     "date-time": "2007-11-30T14:39:06Z",
+     "timestamp": 1196433546000
+    },
+    "page": "94-103",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 55,
+    "title": [
+     "Towards supporting awareness of indirect conflicts across software configuration management workspaces"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Anita",
+      "family": "Sarma",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "University of California: Irvine, Irvine, CA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Gerald",
+      "family": "Bortis",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California: Irvine, Irvine, CA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andre",
+      "family": "van der Hoek",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California: Irvine, Irvine, CA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2007,
+       11,
+       5
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "unstructured": "P. Abrahamsson etal Agile Software Development Methods: Review and Analysis. 2002: VTT Publications.pp.478. P. Abrahamsson et al. Agile Software Development Methods: Review and Analysis. 2002: VTT Publications.pp.478."
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "first-page": "66",
+      "volume-title": "WWW Based Collaboration with the BSCW System. Conference on Current Trends in Theory and Informatics",
+      "author": "Appelt W.",
+      "year": "1999",
+      "unstructured": "W. Appelt , WWW Based Collaboration with the BSCW System. Conference on Current Trends in Theory and Informatics , 1999 , p. 66 -- 78 . W. Appelt, WWW Based Collaboration with the BSCW System. Conference on Current Trends in Theory and Informatics, 1999, p. 66--78."
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "first-page": "392",
+      "volume-title": "Software Change Impact Analysis (Practitioners). 1 ed. 1996",
+      "author": "Arnold R.",
+      "unstructured": "R. Arnold and S. Bohner , Software Change Impact Analysis (Practitioners). 1 ed. 1996 : pp. 392 . R. Arnold and S. Bohner, Software Change Impact Analysis (Practitioners). 1 ed. 1996: pp. 392."
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/645542.658171"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "first-page": "341",
+      "volume-title": "CVS II: Parallelizing Software Development. USENIX Technical Conference",
+      "author": "Berliner B.",
+      "year": "1990",
+      "unstructured": "B. Berliner , CVS II: Parallelizing Software Development. USENIX Technical Conference , 1990 , p. 341 -- 352 . B. Berliner, CVS II: Parallelizing Software Development. USENIX Technical Conference, 1990, p. 341--352."
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240823"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/965660.965670"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/958160.958177"
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1029894.1029925"
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/143457.143468"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1109128.1109133"
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1101815.1101817"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "volume-title": "SEI-91-TR-07",
+      "author": "Feiler P. H.",
+      "year": "1991",
+      "unstructured": "P. H. Feiler , Configuration Management Models in Commercial Environments , SEI-91-TR-07 , Software Engineering Institute, Carnegie Mellon University 1991 . P. H. Feiler, Configuration Management Models in Commercial Environments, SEI-91-TR-07, Software Engineering Institute, Carnegie Mellon University 1991."
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/A:1021226206564"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF00136714"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/289444.289514"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/320297.320333"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/62266.62273"
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/257089.257284"
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/329693.329696"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/503376.503408"
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "unstructured": "Dependency Finder http://depfind.sourceforge.net/. Dependency Finder http://depfind.sourceforge.net/."
+     },
+     {
+      "key": "e_1_3_2_1_23_1",
+      "first-page": "31",
+      "volume-title": "Fine Grained Version Control of Configurations in COOP/Orm. Sixth International Workshop on Software Configuration Management",
+      "author": "Magnusson B.",
+      "year": "1996",
+      "unstructured": "B. Magnusson and U. Asklund , Fine Grained Version Control of Configurations in COOP/Orm. Sixth International Workshop on Software Configuration Management , 1996 , p. 31 -- 48 . B. Magnusson and U. Asklund, Fine Grained Version Control of Configurations in COOP/Orm. Sixth International Workshop on Software Configuration Management, 1996, p. 31--48."
+     },
+     {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/646132.680141"
+     },
+     {
+      "key": "e_1_3_2_1_25_1",
+      "volume-title": "Integrated Design and Process Technology",
+      "author": "Molli P.",
+      "year": "2002",
+      "unstructured": "P. Molli , H. Skaf-Molli and G. Oster , Divergence Awareness for Virtual Team through the Web . Integrated Design and Process Technology , 2002 . P. Molli, H. Skaf-Molli and G. Oster, Divergence Awareness for Virtual Team through the Web. Integrated Design and Process Technology, 2002."
+     },
+     {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "crossref",
+      "first-page": "283",
+      "DOI": "10.7551/mitpress/2464.003.0018",
+      "author": "Mortensen M.",
+      "year": "2002",
+      "unstructured": "M. Mortensen and P. Hinds , Fuzzy Teams: Boundary Disagreement in Distributed and Collocated Teams. Distributed Work: New Research on Working across Distance Using Technology , 2002 . p. 283 -- 308 . M. Mortensen and P. Hinds, Fuzzy Teams: Boundary Disagreement in Distributed and Collocated Teams. Distributed Work: New Research on Working across Distance Using Technology, 2002. p. 283--308.",
+      "journal-title": "Distributed Work: New Research on Working across Distance Using Technology"
+     },
+     {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1056018.1056026"
+     },
+     {
+      "key": "e_1_3_2_1_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/383876.383878"
+     },
+     {
+      "key": "e_1_3_2_1_29_1",
+      "unstructured": "Agile Manifesto principles http://www.agilemanifesto.org/ principles.html. Agile Manifesto principles http://www.agilemanifesto.org/ principles.html."
+     },
+     {
+      "key": "e_1_3_2_1_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1028976.1029012"
+     },
+     {
+      "key": "e_1_3_2_1_31_1",
+      "first-page": "444",
+      "volume-title": "Twenty-fifth International Conference on Software Engineering",
+      "author": "Sarma A.",
+      "year": "2003",
+      "unstructured": "A. Sarma , Z. Noroozi and A. van der Hoek, Palantir: Raising Awareness among Configuration Management Work-spaces . Twenty-fifth International Conference on Software Engineering , 2003 , p. 444 -- 454 . A. Sarma, Z. Noroozi and A. van der Hoek, Palantir: Raising Awareness among Configuration Management Work-spaces. Twenty-fifth International Conference on Software Engineering, 2003, p. 444--454."
+     },
+     {
+      "key": "e_1_3_2_1_32_1",
+      "first-page": "79",
+      "author": "Sch\u00fcmmer T.",
+      "year": "2001",
+      "unstructured": "T. Sch\u00fcmmer and J. M. Haake , Supporting Distributed Software Development by Modes of Collaboration. Seventh ECSCW , 2001 , p. 79 -- 98 . T. Sch\u00fcmmer and J. M. Haake, Supporting Distributed Software Development by Modes of Collaboration. Seventh ECSCW, 2001, p. 79--98.",
+      "journal-title": "Supporting Distributed Software Development by Modes of Collaboration. Seventh ECSCW"
+     },
+     {
+      "key": "e_1_3_2_1_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/spe.4380150703"
+     }
+    ],
+    "event": {
+     "name": "ASE07: International Conference on Automated Software Engineering 2007",
+     "location": "Atlanta Georgia USA",
+     "acronym": "ASE07",
+     "sponsor": [
+      "SIGAI ACM Special Interest Group on Artificial Intelligence",
+      "ACM Association for Computing Machinery",
+      "SIGSOFT ACM Special Interest Group on Software Engineering"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the twenty-second IEEE/ACM international conference on Automated software engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/1321631.1321647",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1321631.1321647",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T13:39:05Z",
+     "timestamp": 1750253945000
+    },
+    "score": 29.338469,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1321631.1321647"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2007,
+       11,
+       5
+      ]
+     ]
+    },
+    "references-count": 33,
+    "alternative-id": [
+     "10.1145/1321631.1321647",
+     "10.1145/1321631"
+    ],
+    "URL": "https://doi.org/10.1145/1321631.1321647",
+    "published": {
+     "date-parts": [
+      [
+       2007,
+       11,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2007-11-05",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T05:33:04Z",
+     "timestamp": 1795671184544,
+     "version": "4.11.3"
+    },
+    "reference-count": 27,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2014,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1109/icgse.2014.17",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2014,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2014-10-08T16:51:42Z",
+     "timestamp": 1412787102000
+    },
+    "page": "26-35",
+    "source": "Crossref",
+    "is-referenced-by-count": 22,
+    "title": [
+     "Awareness and Merge Conflicts in Distributed Software Development"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "H. Christian",
+      "family": "Estler",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Martin",
+      "family": "Nordio",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Carlo A.",
+      "family": "Furia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bertrand",
+      "family": "Meyer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CSMR.2010.37"
+     },
+     {
+      "key": "17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/358916.359003"
+     },
+     {
+      "key": "18",
+      "first-page": "71",
+      "article-title": "Measuring awareness in crossteam collaborations - Distance matters",
+      "author": "kiani",
+      "year": "2013",
+      "journal-title": "ICGSE"
+     },
+     {
+      "key": "15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227180"
+     },
+     {
+      "key": "16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2008.28"
+     },
+     {
+      "key": "13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1984642.1984658"
+     },
+     {
+      "key": "14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2047196.2047215"
+     },
+     {
+      "key": "11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICGSE.2012.22"
+     },
+     {
+      "key": "12",
+      "year": "0"
+     },
+     {
+      "key": "21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1984665.1984673"
+     },
+     {
+      "key": "20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICGSE.2011.22"
+     },
+     {
+      "key": "22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1806799.1806879"
+     },
+     {
+      "key": "23",
+      "article-title": "The role of contracts in distributed development",
+      "volume": "35",
+      "author": "nordio",
+      "year": "2009",
+      "journal-title": "Seafood"
+     },
+     {
+      "key": "24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1287624.1287643"
+     },
+     {
+      "key": "25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1985793.1985830"
+     },
+     {
+      "key": "26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1321631.1321647"
+     },
+     {
+      "key": "27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-23801-7_3"
+     },
+     {
+      "key": "3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1536616.1536639"
+     },
+     {
+      "key": "2",
+      "first-page": "1313",
+      "article-title": "FASTDash: A visual dashboard for fostering awareness in software teams",
+      "author": "biehl",
+      "year": "2007",
+      "journal-title": "CHI"
+     },
+     {
+      "key": "10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASWEC.2013.32"
+     },
+     {
+      "key": "1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICGSE.2010.24"
+     },
+     {
+      "key": "7",
+      "year": "0",
+      "journal-title": "CodeRun Studio"
+     },
+     {
+      "key": "6",
+      "year": "0",
+      "journal-title": "Cloud9 IDE"
+     },
+     {
+      "key": "5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/966789.966803"
+     },
+     {
+      "key": "4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICGSE.2007.20"
+     },
+     {
+      "key": "8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICGSE.2013.16"
+     }
+    ],
+    "event": {
+     "name": "2014 IEEE 9th International Conference on Global Software Engineering (ICGSE)",
+     "location": "Shanghai, China",
+     "start": {
+      "date-parts": [
+       [
+        2014,
+        8,
+        18
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2014,
+        8,
+        21
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2014 IEEE 9th International Conference on Global Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/6909099/6915234/06915251.pdf?arnumber=6915251",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       3,
+       23
+      ]
+     ],
+     "date-time": "2017-03-23T18:31:57Z",
+     "timestamp": 1490293917000
+    },
+    "score": 27.348312,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/6915251/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       8
+      ]
+     ]
+    },
+    "references-count": 27,
+    "URL": "https://doi.org/10.1109/icgse.2014.17",
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       8
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2026-11-04T18:19:00Z",
+     "timestamp": 1793816340419,
+     "version": "4.6.1"
+    },
+    "reference-count": 14,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1109/semotion.2017.12",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       6,
+       29
+      ]
+     ],
+     "date-time": "2017-06-29T17:21:05Z",
+     "timestamp": 1498756865000
+    },
+    "page": "28-31",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "title": [
+     "Emotional Awareness in Software Development: Theory and Measurement"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Alexandra",
+      "family": "Fountaine",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bonita",
+      "family": "Sharif",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref10",
+      "first-page": "34",
+      "article-title": "Monitoring Sentiment in Open Source Mailing Lists: Exploratory Study on the Apache Ecosystem",
+      "author": "tourani",
+      "year": "2014",
+      "journal-title": "Proceedings of 24th Annual International Conference on Computer Science and Software Engineering ser CASCON &#x2018;14"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2491411.2494578"
+     },
+     {
+      "key": "ref12",
+      "first-page": "46",
+      "article-title": "Extending a Collaborative Architecture to Support Emotional Awareness",
+      "author": "garcia",
+      "year": "1999",
+      "journal-title": "Emotion Based Agent Architectures (ebaa 99"
+     },
+     {
+      "key": "ref13",
+      "author": "andreassi",
+      "year": "2007",
+      "journal-title": "Psychophysiology Human Behavior and Physiological Response"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2786805.2803188"
+     },
+     {
+      "key": "ref4",
+      "author": "shouse",
+      "year": "2005",
+      "journal-title": "M/C Journal &#x201C;Feeling Emotion Affect&#x201D;"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.334"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.paid.2011.11.005"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2661685.2661689"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2804381.2804387"
+     },
+     {
+      "key": "ref7",
+      "article-title": "Gender differences and bias in open source: Pull request acceptance of women versus men",
+      "author": "terrell",
+      "year": "2016",
+      "journal-title": "Peer J Preprints Tech Rep e1733v2"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.paid.2015.09.043"
+     },
+     {
+      "key": "ref1",
+      "first-page": "189",
+      "article-title": "Integrating emotional intelligence into engineering education",
+      "volume": "2",
+      "author": "riemer",
+      "year": "2003",
+      "journal-title": "World Transactions on Engineering and Technology Education"
+     },
+     {
+      "key": "ref9",
+      "article-title": "Anger and its direction in Apache Jira developer comments",
+      "author": "gachechiladze",
+      "year": "2017",
+      "journal-title": "Proc Int l Conf Software Eng (ICSE)"
+     }
+    ],
+    "event": {
+     "name": "2017 IEEE/ACM 2nd International Workshop on Emotion Awareness in Software Engineering (SEmotion)",
+     "location": "Buenos Aires, Argentina",
+     "start": {
+      "date-parts": [
+       [
+        2017,
+        5,
+        21
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2017,
+        5,
+        21
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2017 IEEE/ACM 2nd International Workshop on Emotion Awareness in Software Engineering (SEmotion)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/7961394/7961874/07961889.pdf?arnumber=7961889",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       7,
+       12
+      ]
+     ],
+     "date-time": "2017-07-12T00:09:18Z",
+     "timestamp": 1499818158000
+    },
+    "score": 22.272736,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/7961889/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "references-count": 14,
+    "URL": "https://doi.org/10.1109/semotion.2017.12",
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=indirect%20conflicts%20software%20development%20awareness&rows=3"
+}

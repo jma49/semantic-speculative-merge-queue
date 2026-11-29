@@ -1,0 +1,844 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 9241879,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2026-11-04T18:04:19Z",
+     "timestamp": 1793815459462,
+     "version": "4.6.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 19,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2014,
+         5,
+         31
+        ]
+       ],
+       "date-time": "2014-05-31T00:00:00Z",
+       "timestamp": 1401494400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "DOI": "10.1145/2568225.2568255",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       20
+      ]
+     ],
+     "date-time": "2014-05-20T09:48:00Z",
+     "timestamp": 1400579280000
+    },
+    "page": "724-734",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 150,
+    "title": [
+     "Programmers' build errors: a case study (at google)"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Hyunmin",
+      "family": "Seo",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Hong Kong University of Science and Technology, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Caitlin",
+      "family": "Sadowski",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sebastian",
+      "family": "Elbaum",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of Nebraska-Lincoln, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Edward",
+      "family": "Aftandilian",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Robert",
+      "family": "Bowdidge",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Google, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "unstructured": "Vim.\n   Available at http://www.vim.org/ 2014\n  .  Vim. Available at http://www.vim.org/ 2014."
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2007.4362624"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SCAM.2012.28"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2325296.2325318"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1953163.1953309"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "Productivity and Performance in High-End Computing Workshop",
+      "author": "Ebcioglu K.",
+      "year": "2006",
+      "unstructured": "K. Ebcioglu , V. Sarkar , T. El-Ghazawi , and J. Urbanic . An experiment in measuring the productivity of three parallel programming languages . In Productivity and Performance in High-End Computing Workshop , 2006 . K. Ebcioglu, V. Sarkar, T. El-Ghazawi, and J. Urbanic. An experiment in measuring the productivity of three parallel programming languages. In Productivity and Performance in High-End Computing Workshop, 2006."
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "volume-title": "The discovery of grounded theory: Strategies for qualitative research",
+      "author": "Glaser B. G.",
+      "year": "2009",
+      "unstructured": "B. G. Glaser and A. L. Strauss . The discovery of grounded theory: Strategies for qualitative research . Transaction Books , 2009 . B. G. Glaser and A. L. Strauss. The discovery of grounded theory: Strategies for qualitative research. Transaction Books, 2009."
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "volume-title": "Build in the cloud: How the build system works. Available from http://http://googleengtools.blogspot.com/2011/08",
+      "year": "2011",
+      "unstructured": "Google. Build in the cloud: How the build system works. Available from http://http://googleengtools.blogspot.com/2011/08 , 2011 . Google. Build in the cloud: How the build system works. Available from http://http://googleengtools.blogspot.com/2011/08, 2011."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/08993400500056530"
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1151588.1151600"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "unstructured": "Jetbrains. Intelli\n      J\n     IDEA.\n   Available at http://www.jetbrains.com/idea/ 2014\n  .  Jetbrains. IntelliJ IDEA. Available at http://www.jetbrains.com/idea/ 2014."
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/223904.223969"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1985793.1985813"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2012.6405265"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "volume-title": "The creation of theory: A recent application of the grounded theory method. The qualitative report, 2(4):1\u201314",
+      "author": "Pandit N. R.",
+      "year": "1996",
+      "unstructured": "N. R. Pandit . The creation of theory: A recent application of the grounded theory method. The qualitative report, 2(4):1\u201314 , 1996 . N. R. Pandit. The creation of theory: A recent application of the grounded theory method. The qualitative report, 2(4):1\u201314, 1996."
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "first-page": "1997",
+      "volume-title": "Proceedings of the 1997 conference of the Centre for Advanced Studies on Collaborative research, CASCON \u201997",
+      "author": "Singer J.",
+      "unstructured": "J. Singer , T. Lethbridge , N. Vinson , and N. Anquetil . An examination of software engineering work practices . In Proceedings of the 1997 conference of the Centre for Advanced Studies on Collaborative research, CASCON \u201997 , pages 21\u2013. IBM Press, 1997 . J. Singer, T. Lethbridge, N. Vinson, and N. Anquetil. An examination of software engineering work practices. In Proceedings of the 1997 conference of the Centre for Advanced Studies on Collaborative research, CASCON \u201997, pages 21\u2013. IBM Press, 1997."
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2337223.2337300"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "volume-title": "The Eclipse Software Development Kit.",
+      "author": "Foundation The Eclipse",
+      "year": "2009",
+      "unstructured": "The Eclipse Foundation . The Eclipse Software Development Kit. Available at http://www.eclipse.org/, 2009 . The Eclipse Foundation. The Eclipse Software Development Kit. Available at http://www.eclipse.org/, 2009."
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "unstructured": "The Free\n      Software Foundation\n    . \n      GNU\n      Emacs\n    .\n   Available at http://www.gnu.org/software/emacs/ 2014\n  .  The Free Software Foundation. GNU Emacs. Available at http://www.gnu.org/software/emacs/ 2014."
+     }
+    ],
+    "event": {
+     "name": "ICSE '14: 36th International Conference on Software Engineering",
+     "location": "Hyderabad India",
+     "acronym": "ICSE '14",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "TCSE IEEE Computer Society's Tech. Council on Software Engin."
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 36th International Conference on Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/2568225.2568255",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/2568225.2568255",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T04:10:30Z",
+     "timestamp": 1750219830000
+    },
+    "score": 42.925644,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/2568225.2568255"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "references-count": 19,
+    "alternative-id": [
+     "10.1145/2568225.2568255",
+     "10.1145/2568225"
+    ],
+    "URL": "https://doi.org/10.1145/2568225.2568255",
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       31
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2014-05-31",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       14
+      ]
+     ],
+     "date-time": "2026-11-14T20:07:29Z",
+     "timestamp": 1794686849645,
+     "version": "4.9.1"
+    },
+    "publisher-location": "Berkeley, CA",
+    "reference-count": 0,
+    "publisher": "Apress",
+    "isbn-type": [
+     {
+      "value": "9781484271988",
+      "type": "print"
+     },
+     {
+      "value": "9781484271995",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         10,
+         23
+        ]
+       ],
+       "date-time": "2021-10-23T00:00:00Z",
+       "timestamp": 1634947200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         10,
+         23
+        ]
+       ],
+       "date-time": "2021-10-23T00:00:00Z",
+       "timestamp": 1634947200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "DOI": "10.1007/978-1-4842-7199-5_7",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2021-10-22T07:12:25Z",
+     "timestamp": 1634886745000
+    },
+    "page": "193-205",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Errors and Panics"
+    ],
+    "prefix": "10.1007",
+    "author": [
+     {
+      "given": "Barry",
+      "family": "Feigenbaum, Ph.D.",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       23
+      ]
+     ]
+    },
+    "container-title": [
+     "Go for Java Programmers"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/978-1-4842-7199-5_7",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2021-10-22T08:50:50Z",
+     "timestamp": 1634892650000
+    },
+    "score": 31.093363,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/978-1-4842-7199-5_7"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       23
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781484271988",
+     "9781484271995"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1007/978-1-4842-7199-5_7",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1007/978-1-4842-7199-5",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       23
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "23 October 2021",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ChapterHistory",
+       "label": "Chapter History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       19
+      ]
+     ],
+     "date-time": "2026-02-19T03:34:09Z",
+     "timestamp": 1771472049773,
+     "version": "3.50.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 8,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         5,
+         28
+        ]
+       ],
+       "date-time": "2018-05-28T00:00:00Z",
+       "timestamp": 1527465600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       28
+      ]
+     ]
+    },
+    "DOI": "10.1145/3196398.3196469",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       7,
+       23
+      ]
+     ],
+     "date-time": "2018-07-23T13:02:25Z",
+     "timestamp": 1532350945000
+    },
+    "page": "98-101",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+     "Revisiting \"programmers' build errors\" in the visual studio context"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Noam",
+      "family": "Rabbani",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "McGill University, Canada"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Michael S.",
+      "family": "Harvey",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "McGill University, Canada"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sadnan",
+      "family": "Saquif",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "McGill University, Canada"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Keheliya",
+      "family": "Gallaba",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "McGill University, Canada"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Shane",
+      "family": "McIntosh",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "McGill University, Canada"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       28
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SANER.2016.108"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/spe.4380090402"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2014.26"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3196398.3196400"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2017.54"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568255"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2818754.2818772"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2017.67"
+     }
+    ],
+    "event": {
+     "name": "ICSE '18: 40th International Conference on Software Engineering",
+     "location": "Gothenburg Sweden",
+     "acronym": "ICSE '18",
+     "sponsor": [
+      "SIGSOFT ACM Special Interest Group on Software Engineering",
+      "IEEE-CS Computer Society"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 15th International Conference on Mining Software Repositories"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3196398.3196469",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3196398.3196469",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T01:39:05Z",
+     "timestamp": 1750210745000
+    },
+    "score": 27.110996,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3196398.3196469"
+     }
+    },
+    "subtitle": [
+     "a replication study using IDE interaction traces"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       28
+      ]
+     ]
+    },
+    "references-count": 8,
+    "alternative-id": [
+     "10.1145/3196398.3196469",
+     "10.1145/3196398"
+    ],
+    "URL": "https://doi.org/10.1145/3196398.3196469",
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       28
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2018-05-28",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Programmers%27%20build%20errors%3A%20a%20case%20study%20at%20Google&rows=3"
+}

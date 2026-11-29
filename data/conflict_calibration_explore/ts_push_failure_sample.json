@@ -1,0 +1,83 @@
+{
+ "45230895290": {
+  "created_at": "2026-11-23T17:44:28Z",
+  "head_sha": "6a35a39b31dd827ddea42db09dbedefbb45d81d4",
+  "failed_jobs": [
+   "package-feed-proxy",
+   "required"
+  ]
+ },
+ "44385377062": {
+  "created_at": "2026-11-18T19:54:36Z",
+  "head_sha": "665c1eb058988c477cbadceee262539051251c33",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "44372364095": {
+  "created_at": "2026-11-18T18:41:03Z",
+  "head_sha": "f4164425c93ad1a5c5c600c471d57e3ef6a84d32",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "44211631683": {
+  "created_at": "2026-11-18T00:54:27Z",
+  "head_sha": "e086ad3b8205668290a81baed890c536047003db",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "44184328568": {
+  "created_at": "2026-11-17T21:52:31Z",
+  "head_sha": "53e665f94d5dad40ce64ab573fb6e28d6a305224",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "44175293040": {
+  "created_at": "2026-11-17T21:00:47Z",
+  "head_sha": "21ba970871efd2766ee46813d0bb67253e7878fa",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "44152860941": {
+  "created_at": "2026-11-17T18:54:30Z",
+  "head_sha": "6f229dad8e0ddfee11d20d616b79e5faa3997ae1",
+  "failed_jobs": [
+   "test (macos-latest)",
+   "required"
+  ]
+ },
+ "42699575741": {
+  "created_at": "2026-11-09T21:08:02Z",
+  "head_sha": "490862d74820d177a7883cd5f52210c79cd67305",
+  "failed_jobs": [
+   "test (concurrent test programs)",
+   "required"
+  ]
+ },
+ "41743889911": {
+  "created_at": "2026-11-04T00:03:16Z",
+  "head_sha": "e2bc2bcb838e60fd44c02f0b224b8201a4d7ff5b",
+  "failed_jobs": [
+   "test (windows-latest)",
+   "required"
+  ]
+ },
+ "41509604172": {
+  "created_at": "2026-11-02T19:24:14Z",
+  "head_sha": "e4b2d9af2fe098367dc2101f420835f8c0d3a048",
+  "failed_jobs": [
+   "package-feed-proxy",
+   "test (macos-latest)",
+   "required"
+  ]
+ }
+}

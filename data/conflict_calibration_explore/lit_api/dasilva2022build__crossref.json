@@ -1,0 +1,1008 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 299601,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       10
+      ]
+     ],
+     "date-time": "2026-11-10T17:52:27Z",
+     "timestamp": 1794333147444,
+     "version": "4.9.0"
+    },
+    "reference-count": 59,
+    "publisher": "Wiley",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         3,
+         7
+        ]
+       ],
+       "date-time": "2022-03-07T00:00:00Z",
+       "timestamp": 1646611200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100003593",
+      "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003593",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002322",
+      "name": "Coordena\u00e7\u00e3o de Aperfei\u00e7oamento de Pessoal de N\u00edvel Superior",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100002322",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100006162",
+      "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100006162",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100007257",
+      "name": "Instituto Nacional de Ci\u00eancia e Tecnologia para Engenharia de Software",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100007257",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003593",
+      "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "465614/2014\u20100"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "465614/2014\u20100"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100003593",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002322",
+      "name": "Coordena\u00e7\u00e3o de Aperfei\u00e7oamento de Pessoal de N\u00edvel Superior",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "88887.136410/2017\u201000"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "88887.136410/2017\u201000"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100002322",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100006162",
+      "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "APQ\u20100399\u20101.03/17"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "APQ\u20100399\u20101.03/17"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100006162",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100006162",
+      "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "IBPG\u20100692\u20101.03/17"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "IBPG\u20100692\u20101.03/17"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100006162",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "onlinelibrary.wiley.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "J Software Evolu Process"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2022,
+       4
+      ]
+     ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>When collaborating, developers often create and change software artifacts without being fully aware of team members' work. While such independence is essential for increasing development productivity, it might also result in conflicts when integrating developers' contributions. To better understand the conflicts revealed by failures when building integrated code, we investigate their frequency and structure and adopted resolution patterns in 451 open\u2010source Java projects. To detect such build conflicts, we select merge scenarios from git repositories, parse their Travis build logs, and check whether the build error messages are related to the merged changes. We find and classify 239 build conflicts and their resolution patterns. Most build conflicts are caused by missing declarations removed or renamed by one developer but referenced by another developer. Conflicts caused by renaming are often resolved by updating the missing reference, whereas removed declarations are often reintroduced. Most fix commits are authored by one of the merge scenario contributors. Based on our catalogue of conflict causes, awareness tools could alert developers about the risk of conflict situations. Program repair tools could benefit from our catalogue of resolution patterns to automatically fix conflicts; we illustrate that with a proof of concept implementation of a tool that fixes conflicts.</jats:p>",
+    "DOI": "10.1002/smr.2441",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       8
+      ]
+     ],
+     "date-time": "2022-03-08T07:41:36Z",
+     "timestamp": 1646725296000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+     "Build conflicts in the wild"
+    ],
+    "prefix": "10.1002",
+    "volume": "34",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-9086-9038",
+      "authenticated-orcid": false,
+      "given": "L\u00e9uson",
+      "family": "Da Silva",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Informatics Center Federal University of Pernambuco  Recife Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0381-2843",
+      "authenticated-orcid": false,
+      "given": "Paulo",
+      "family": "Borba",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Informatics Center Federal University of Pernambuco  Recife Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Arthur",
+      "family": "Pires",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Informatics Center Federal University of Pernambuco  Recife Brazil"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       7
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_2_11_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/383876.383878"
+     },
+     {
+      "key": "e_1_2_11_3_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ZimmermannT.Mining workspace updates in CVS. In: International Workshop on Mining Software Repositories IEEE;2007:11\u201011.",
+      "DOI": "10.1109/MSR.2007.22"
+     },
+     {
+      "key": "e_1_2_11_4_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "BrunY HolmesR ErnstMD NotkinD.Proactive detection of collaboration conflicts. In: ACM SIGSOFT Symposium and European Conference on Foundations of Software Engineering ACM;2011:168\u2010178.",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "e_1_2_11_5_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "KasiBK SarmaA.Cassandra: proactive conflict minimization through optimized task scheduling. In: International Conference on Software Engineering IEEE;2013:732\u2010741.",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "e_1_2_11_6_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ApelS LiebigJ BrandlB LengauerC K\u00e4stnerC.Semistructured merge: rethinking merge in revision control systems. In: ACM SIGSOFT Symposium and European Conference on Foundations of Software Engineering ACM;2011:190\u2010200.",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "e_1_2_11_7_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ApelS Le\u00dfenichO LengauerC.Structured merge with auto\u2010tuning: balancing precision and performance. In: International Conference on Automated Software Engineering ACM;2012:120\u2010129.",
+      "DOI": "10.1145/2351676.2351694"
+     },
+     {
+      "key": "e_1_2_11_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3133883"
+     },
+     {
+      "key": "e_1_2_11_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-017-9586-1"
+     },
+     {
+      "key": "e_1_2_11_10_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "CavalcantiG BorbaP SeibtG ApelS.The impact of structure on software merging: semistructured versus structured merge. In: International Conference on Automated Software Engineering IEEE;2019:1002\u20101013.",
+      "DOI": "10.1109/ASE.2019.00097"
+     },
+     {
+      "key": "e_1_2_11_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2011.64"
+     },
+     {
+      "key": "e_1_2_11_12_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "BirdC ZimmermannT.Assessing the value of branches with what\u2010if analysis. In: International Symposium on the Foundations of Software Engineering ACM;2012:1\u201011.",
+      "DOI": "10.1145/2393596.2393648"
+     },
+     {
+      "key": "e_1_2_11_13_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "McKeeS NelsonN SarmaA DigD.Software practitioner perspectives on merge conflicts and resolutions. In: International Conference on Software Maintenance and Evolution IEEE;2017:467\u2010478.",
+      "DOI": "10.1109/ICSME.2017.53"
+     },
+     {
+      "key": "e_1_2_11_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF00136714"
+     },
+     {
+      "key": "e_1_2_11_15_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "De\u00a0SouzaCleidsonRB RedmilesD DourishP.\u201cBreaking the code\u201d moving between private and public work in collaborative software development. In: International ACM SIGGROUP Conference on Supporting Group Work ACM;2003:105\u2010114.",
+      "DOI": "10.1145/958160.958177"
+     },
+     {
+      "key": "e_1_2_11_16_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "AdamsB McIntoshS.Modern release engineering in a nutshell\u2014why researchers should care. In: International Conference on Software Analysis Evolution and Reengineering IEEE;2016:78\u201090.",
+      "DOI": "10.1109/SANER.2016.108"
+     },
+     {
+      "key": "e_1_2_11_17_1",
+      "unstructured": "HendersonF.Software engineering at Google. arXiv preprint arXiv:170201715;2017."
+     },
+     {
+      "key": "e_1_2_11_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2854146"
+     },
+     {
+      "key": "e_1_2_11_19_1",
+      "volume-title": "Devops: A Software Architect's Perspective",
+      "author": "Bass L",
+      "year": "2015"
+     },
+     {
+      "key": "e_1_2_11_20_1",
+      "unstructured": "FowlerM.Feature toggle. Accessed: January 2020;2017."
+     },
+     {
+      "key": "e_1_2_11_21_1",
+      "unstructured": "HodgsonP.Feature branching vs. feature flags: what's the right tool for the job?Accessed: January 2020;2017."
+     },
+     {
+      "key": "e_1_2_11_22_1",
+      "unstructured": "FowlerM.Feature branch. Accessed: January 2020;2009."
+     },
+     {
+      "key": "e_1_2_11_23_1",
+      "unstructured": "HodgsonP.Feature toggles (aka feature flags). Accessed: January 2020;2017."
+     },
+     {
+      "key": "e_1_2_11_24_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "CavalcantiG AcciolyP BorbaP.Assessing semistructured merge in version control systems: a replicated experiment. In: International Symposium on Empirical Software Engineering and Measurement IEEE;2015:1\u201010.",
+      "DOI": "10.1109/ESEM.2015.7321191"
+     },
+     {
+      "key": "e_1_2_11_25_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "HassanAE ZhangK.Using decision trees to predict the certification result of a build. In: International Conference on Automated Software Engineering IEEE;2006:189\u2010198.",
+      "DOI": "10.1109/ASE.2006.72"
+     },
+     {
+      "key": "e_1_2_11_26_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "VassalloC SchermannG ZampettiF RomanoD LeitnerP ZaidmanA Di\u00a0PentaM PanichellaS.A tale of ci build failures: an open source and a financial organization perspective. In: International Conference on Software Maintenance and Evolution IEEE;2017:183\u2010193.",
+      "DOI": "10.1109/ICSME.2017.67"
+     },
+     {
+      "key": "e_1_2_11_27_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "RauschT HummerW LeitnerP SchulteS.An empirical analysis of build failures in the continuous integration workflows of java\u2010based open\u2010source software. In: International Conference on Mining Software Repositories IEEE;2017:345\u2010355.",
+      "DOI": "10.1109/MSR.2017.54"
+     },
+     {
+      "key": "e_1_2_11_28_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "SungC LahiriSK KaufmanM ChoudhuryP WangC.Towards understanding and fixing upstream merge induced conflicts in divergent forks: an industrial case study. In: International Conference on Software Engineering: Software Engineering in Practice ACM;2020:172\u2010181.",
+      "DOI": "10.1145/3377813.3381362"
+     },
+     {
+      "key": "e_1_2_11_29_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "HiltonM TunnellT HuangK MarinovD DigD.Usage costs and benefits of continuous integration in open\u2010source projects. In: International Conference on Automated Software Engineering IEEE;2016:426\u2010437.",
+      "DOI": "10.1145/2970276.2970358"
+     },
+     {
+      "key": "e_1_2_11_30_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "VasilescuB Van\u00a0SchuylenburgS WulmsJ SerebrenikA van\u00a0denBrandMarkGJ.Continuous integration in a social\u2010coding world: empirical evidence from github. In: International Conference on Software Maintenance and Evolution IEEE;2014:401\u2010405.",
+      "DOI": "10.1109/ICSME.2014.62"
+     },
+     {
+      "key": "e_1_2_11_31_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ShaoD KhurshidS PerryDE.Evaluation of semantic interference detection in parallel changes: an exploratory experiment. In: International Conference on Software Maintenance IEEE;2007:74\u201083.",
+      "DOI": "10.1109/ICSM.2007.4362620"
+     },
+     {
+      "key": "e_1_2_11_32_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ZampettiF BavotaG CanforaG PentaMD.A study on the interplay between pull request review and continuous integration builds. In: International Conference on Software Analysis Evolution and Reengineering IEEE;2019:38\u201048.",
+      "DOI": "10.1109/SANER.2019.8667996"
+     },
+     {
+      "key": "e_1_2_11_33_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Van Der\u00a0VeenE GousiosG ZaidmanA.Automatically prioritizing pull requests. In: Mining Software Repositories IEEE;2015:357\u2010361.",
+      "DOI": "10.1109/MSR.2015.40"
+     },
+     {
+      "key": "e_1_2_11_34_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "SeoH SadowskiC ElbaumS AftandilianE BowdidgeR.Programmers' build errors: a case study (at Google). In: International Conference on Software Engineering ACM;2014:724\u2010734.",
+      "DOI": "10.1145/2568225.2568255"
+     },
+     {
+      "key": "e_1_2_11_35_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "KerzaziN KhomhF AdamsB.Why do automated builds break? an empirical study. In: International Conference on Software Maintenance and Evolution IEEE;2014:41\u201050.",
+      "DOI": "10.1109/ICSME.2014.26"
+     },
+     {
+      "key": "e_1_2_11_36_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "GousiosG ZaidmanA StoreyM\u2010A Van\u00a0DeursenA.Work practices and challenges in pull\u2010based development: the integrator's perspective. In: International Conference on Software Engineering IEEE;2015:358\u2010368.",
+      "DOI": "10.1109/ICSE.2015.55"
+     },
+     {
+      "key": "e_1_2_11_37_1",
+      "unstructured": "Da\u00a0SilvaL BorbaP PiresA.Online appendix. Accessed: March 2021.https://spgroup.github.io/papers/build-conflicts.html"
+     },
+     {
+      "key": "e_1_2_11_38_1",
+      "unstructured": "Maven. Accessed: January 2020.https://maven.apache.org"
+     },
+     {
+      "key": "e_1_2_11_39_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-017-9512-6"
+     },
+     {
+      "key": "e_1_2_11_40_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "BellerM GousiosG ZaidmanA.TravisTorrent: synthesizing Travis CI and GitHub for full\u2010stack research on continuous integration. In: International Conference on Mining Software Repositories IEEE;2017:447\u2010450.",
+      "DOI": "10.1109/MSR.2017.24"
+     },
+     {
+      "key": "e_1_2_11_41_1",
+      "unstructured": "Gradle. Accessed: January 2020.https://gradle.org/"
+     },
+     {
+      "key": "e_1_2_11_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4842-0076-6"
+     },
+     {
+      "key": "e_1_2_11_43_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "FalleriJ\u2010R MorandatF BlancX MartinezM MonperrusM.Fine\u2010grained and accurate source code differencing. In: International Conference on Automated Software Engineering ACM;2014:313\u2010324.",
+      "DOI": "10.1145/2642937.2642982"
+     },
+     {
+      "key": "e_1_2_11_44_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Da\u00a0SilvaL BorbaP MahmoodW BergerT MoisakisJ.Detecting semantic conflicts via automated behavior change detection. In: International Conference on Software Maintenance and Evolution IEEE;2020:174\u2010184.",
+      "DOI": "10.1109/ICSME46990.2020.00026"
+     },
+     {
+      "key": "e_1_2_11_45_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ZhaoY SerebrenikA ZhouY FilkovV VasilescuB.The impact of continuous integration on other software development practices: a large\u2010scale empirical study. In: International Conference on Automated Software Engineering IEEE;2017:60\u201071.",
+      "DOI": "10.1109/ASE.2017.8115619"
+     },
+     {
+      "key": "e_1_2_11_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09781-y"
+     },
+     {
+      "key": "e_1_2_11_47_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2019.04.060"
+     },
+     {
+      "key": "e_1_2_11_48_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11219-013-9208-0"
+     },
+     {
+      "key": "e_1_2_11_49_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2020.106256"
+     },
+     {
+      "key": "e_1_2_11_50_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09785-8"
+     },
+     {
+      "key": "e_1_2_11_51_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "VasilescuB YuY WangH DevanbuP FilkovV.Quality and productivity outcomes relating to continuous integration in GitHub. In: Joint Meeting on Foundations of Software Engineering ACM;2015:805\u2010816.",
+      "DOI": "10.1145/2786805.2786850"
+     },
+     {
+      "key": "e_1_2_11_52_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2013.28"
+     },
+     {
+      "key": "e_1_2_11_53_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "XuS DongZ MengN.Meditor: inference and application of API migration edits. In: International Conference on Program Comprehension IEEE;2019:335\u2010346.",
+      "DOI": "10.1109/ICPC.2019.00052"
+     },
+     {
+      "key": "e_1_2_11_54_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10515-017-0227-0"
+     },
+     {
+      "key": "e_1_2_11_55_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "BellerM GousiosG ZaidmanA.Oops my tests broke the build: an explorative analysis of Travis CI with GitHub. In: International Conference on Mining Software Repositories IEEE;2017:356\u2010367.",
+      "DOI": "10.7287/peerj.preprints.1984v1"
+     },
+     {
+      "key": "e_1_2_11_56_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "LabuschagneA InozemtsevaL HolmesR.Measuring the cost of regression testing in practice: a study of java projects using continuous integration. In: Joint Meeting on Foundations of Software Engineering ACM;2017:821\u2010830.",
+      "DOI": "10.1145/3106237.3106288"
+     },
+     {
+      "key": "e_1_2_11_57_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "HerzigK NagappanN.Empirically detecting false test alarms using association rules. In: International Conference on Software Engineering IEEE;2015:39\u201048.",
+      "DOI": "10.1109/ICSE.2015.133"
+     },
+     {
+      "key": "e_1_2_11_58_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "ElbaumS RothermelG PenixJ.Techniques for improving regression testing in continuous integration development environments. In: ACM SIGSOFT International Symposium on Foundations of Software Engineering ACM;2014:235\u2010245.",
+      "DOI": "10.1145/2635868.2635910"
+     },
+     {
+      "key": "e_1_2_11_59_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "GhalebTA da\u00a0CostaDA ZouY HassanAE.Studying the impact of noises in build breakage data 1. IEEE;2019.",
+      "DOI": "10.1109/TSE.2019.2941880"
+     },
+     {
+      "key": "e_1_2_11_60_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09765-y"
+     }
+    ],
+    "container-title": [
+     "Journal of Software: Evolution and Process"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/smr.2441",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/smr.2441",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/smr.2441",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       25
+      ]
+     ],
+     "date-time": "2023-08-25T13:42:16Z",
+     "timestamp": 1692970936000
+    },
+    "score": 23.441795,
+    "resource": {
+     "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/smr.2441"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       7
+      ]
+     ]
+    },
+    "references-count": 59,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        4
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1002/smr.2441"
+    ],
+    "URL": "https://doi.org/10.1002/smr.2441",
+    "archive": [
+     "Portico"
+    ],
+    "ISSN": [
+     "2047-7473",
+     "2047-7481"
+    ],
+    "issn-type": [
+     {
+      "value": "2047-7473",
+      "type": "print"
+     },
+     {
+      "value": "2047-7481",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       3,
+       7
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2021-03-31",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2022-01-25",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2022-03-07",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ],
+    "article-number": "e2441"
+   },
+   {
+    "institution": [
+     {
+      "name": "University of Groningen",
+      "acronym": [
+       "UG"
+      ]
+     }
+    ],
+    "indexed": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       9
+      ]
+     ],
+     "date-time": "2024-10-09T04:26:07Z",
+     "timestamp": 1728447967161
+    },
+    "reference-count": 0,
+    "publisher": "University of Groningen Press",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.33612/diss.1109757510",
+    "type": "dissertation",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2024-10-08T15:44:04Z",
+     "timestamp": 1728402244000
+    },
+    "approved": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       28
+      ]
+     ]
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Wild Fruits"
+    ],
+    "prefix": "10.33612",
+    "author": [
+     {
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jan",
+      "family": "Pouwels",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "9293",
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2024-10-08T15:44:09Z",
+     "timestamp": 1728402249000
+    },
+    "score": 21.078012,
+    "resource": {
+     "primary": {
+      "URL": "http://hdl.handle.net/11370/ba17aecb-bc2e-4514-8ec9-5cb0c3c09f45"
+     }
+    },
+    "subtitle": [
+     "The Pedagogical Merits of Conflicts"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.33612/diss.1109757510"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       15
+      ]
+     ],
+     "date-time": "2026-11-15T10:26:31Z",
+     "timestamp": 1794738391237,
+     "version": "4.9.1"
+    },
+    "reference-count": 0,
+    "publisher": "Oxford University Press",
+    "isbn-type": [
+     {
+      "value": "9780199538898",
+      "type": "print"
+     },
+     {
+      "value": "9780191989780",
+      "type": "electronic"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2009,
+       5,
+       28
+      ]
+     ]
+    },
+    "abstract": "<p>\n                    <sc>Day</sc>\n                    had broken cold and gray, exceedingly cold and gray, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and...\n                  </p>",
+    "DOI": "10.1093/owc/9780199538898.003.0044",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       12
+      ]
+     ],
+     "date-time": "2023-06-12T08:48:44Z",
+     "timestamp": 1686559724000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "To Build a Fire"
+    ],
+    "prefix": "10.1093",
+    "author": [
+     {
+      "given": "Jack",
+      "family": "London",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "286",
+    "published-online": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       25
+      ]
+     ]
+    },
+    "container-title": [
+     "The Call of the Wild, White Fang, and Other Stories"
+    ],
+    "original-title": [
+     "To Build a Fire"
+    ],
+    "language": "en",
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       12
+      ]
+     ],
+     "date-time": "2023-06-12T08:48:44Z",
+     "timestamp": 1686559724000
+    },
+    "score": 19.36039,
+    "resource": {
+     "primary": {
+      "URL": "https://oxfordworldsclassics.com/view/10.1093/owc/9780199538898.001.0001/isbn-9780199538898-book-part-44"
+     }
+    },
+    "editor": [
+     {
+      "given": "Earle",
+      "family": "Labor",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     },
+     {
+      "given": "Robert C.",
+      "family": "Leitz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2009,
+       5,
+       28
+      ]
+     ]
+    },
+    "ISBN": [
+     "9780199538898",
+     "9780191989780"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1093/owc/9780199538898.003.0044",
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       5,
+       28
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Build%20conflicts%20in%20the%20wild&rows=3"
+}

@@ -1,0 +1,436 @@
+{
+ "id": "https://openalex.org/W2588058707",
+ "doi": "https://doi.org/10.48550/arxiv.1702.01715",
+ "title": "Software Engineering at Google",
+ "display_name": "Software Engineering at Google",
+ "alternate_titles": [],
+ "publication_year": 2017,
+ "publication_date": "2017-02-06",
+ "ids": {
+  "openalex": "https://openalex.org/W2588058707",
+  "doi": "https://doi.org/10.48550/arxiv.1702.01715",
+  "mag": "2588058707",
+  "arxiv": "https://arxiv.org/abs/1702.01715"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "pmh:oai:arXiv.org:1702.01715",
+  "doi": "https://doi.org/10.48550/arxiv.1702.01715",
+  "is_oa": true,
+  "landing_page_url": "http://arxiv.org/abs/1702.01715",
+  "pdf_url": "https://arxiv.org/pdf/1702.01715",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2588058707"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "preprint",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://arxiv.org/pdf/1702.01715",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5027496024",
+    "display_name": "Fergus Henderson",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Henderson, Fergus",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 0,
+ "institutions_distinct_count": 0,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5027496024"
+ ],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": null,
+ "has_fulltext": true,
+ "cited_by_count": 43,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": null,
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": null,
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10430",
+  "display_name": "Software Engineering Techniques and Practices",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1710",
+   "display_name": "Information Systems"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10260",
+   "display_name": "Software Engineering Research",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10639",
+   "display_name": "Advanced Software Engineering Methodologies",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1712",
+    "display_name": "Software"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/software-engineering-practices",
+   "display_name": "software engineering practices",
+   "score": 0.9810000061988831
+  },
+  {
+   "id": "https://openalex.org/keywords/google",
+   "display_name": "Google",
+   "score": 0.8399999737739563
+  },
+  {
+   "id": "https://openalex.org/keywords/software-development-process",
+   "display_name": "software development process",
+   "score": 0.6650000214576721
+  },
+  {
+   "id": "https://openalex.org/keywords/engineering-culture",
+   "display_name": "engineering culture",
+   "score": 0.4860000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/large-scale-software-development",
+   "display_name": "large-scale software development",
+   "score": 0.5989999771118164
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.5495858192443848
+  },
+  {
+   "id": "https://openalex.org/C115903868",
+   "wikidata": "https://www.wikidata.org/wiki/Q80993",
+   "display_name": "Software engineering",
+   "level": 1,
+   "score": 0.5424838662147522
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.5031396746635437
+  },
+  {
+   "id": "https://openalex.org/C136764020",
+   "wikidata": "https://www.wikidata.org/wiki/Q466",
+   "display_name": "World Wide Web",
+   "level": 1,
+   "score": 0.3216512203216553
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.24827638268470764
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "pmh:oai:arXiv.org:1702.01715",
+   "doi": "https://doi.org/10.48550/arxiv.1702.01715",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/1702.01715",
+   "pdf_url": "https://arxiv.org/pdf/1702.01715",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  {
+   "id": "mag:2588058707",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://arxiv.org/pdf/1702.01715.pdf",
+   "pdf_url": null,
+   "source": null,
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "arXiv (Cornell University)",
+   "raw_type": null
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:arXiv.org:1702.01715",
+  "doi": "https://doi.org/10.48550/arxiv.1702.01715",
+  "is_oa": true,
+  "landing_page_url": "http://arxiv.org/abs/1702.01715",
+  "pdf_url": "https://arxiv.org/pdf/1702.01715",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2588058707.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2588058707.grobid-xml"
+ },
+ "referenced_works_count": 3,
+ "referenced_works": [
+  "https://openalex.org/W2029643891",
+  "https://openalex.org/W3149460188",
+  "https://openalex.org/W7047761051"
+ ],
+ "related_works": [
+  "https://openalex.org/W2477502658",
+  "https://openalex.org/W2770548782",
+  "https://openalex.org/W3146426062",
+  "https://openalex.org/W2541034304",
+  "https://openalex.org/W7159155291",
+  "https://openalex.org/W3136197710",
+  "https://openalex.org/W2083232328",
+  "https://openalex.org/W36319077",
+  "https://openalex.org/W2077344882",
+  "https://openalex.org/W2795548366"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "catalog": [
+   1
+  ],
+  "and": [
+   2
+  ],
+  "describe": [
+   3
+  ],
+  "Google's": [
+   4
+  ],
+  "key": [
+   5
+  ],
+  "software": [
+   6
+  ],
+  "engineering": [
+   7
+  ],
+  "practices.": [
+   8
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2588058707",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-11-26T09:34:50.682384",
+ "created_date": "2017-02-24T00:00:00"
+}

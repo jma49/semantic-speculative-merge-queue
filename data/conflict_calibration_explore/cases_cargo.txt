@@ -1,0 +1,456 @@
+
+######## PR #17518 'perf(compile)!: Switch dev profile to debug=lines-and-tables-only' state=MERGED files=14 +110/-87 final_head=2f3a5dd5cd
+  files: doc/book/src/guide/build-performance.md, doc/book/src/reference/profiles.md, src/workspace/profiles.rs, tests/testsuite/build.rs, tests/testsuite/build_script.rs, tests/testsuite/cross_compile.rs, tests/testsuite/features2.rs, tests/testsuite/profile_custom.rs, tests/testsuite/profile_settings.rs, tests/testsuite/profile_targets.rs, tests/testsuite/profile_trim_paths.rs, tests/testsuite/run.rs ...
+  -- removal 2026-11-14T02:44:31Z reason=failed_checks group_head=790778c398 added=2026-11-14T02:36:47Z by=weihanglo next_add=2026-11-14T02:49:30Z by=weihanglo
+     run 43547305053 failure 2026-11-14T02:37:05Z..2026-11-14T02:44:56Z in-flight ahead: []
+     job [failure] Tests Linux x86_64 stable steps=['Run cargo test -p cargo']
+        | test result: ok. 190 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.54s
+        | test profile_settings::strip_debuginfo_for_build_script_and_proc_macro ... FAILED
+        | failures:
+        | ---- profile_settings::strip_debuginfo_for_build_script_and_proc_macro stdout ----
+        | thread 'profile_settings::strip_debuginfo_for_build_script_and_proc_macro' (101124) panicked at tests/testsuite/profile_settings.rs:720:10:
+        | ---- expected: tests/testsuite/profile_settings.rs:707:13
+        | test result: FAILED. 4142 passed; 1 failed; 356 ignored; 0 measured; 0 filtered out; finished in 268.40s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=030ea687f9 pr_head@next_add=030ea687f9 changes before re-add: []
+  -- removal 2026-11-14T02:57:45Z reason=failed_checks group_head=35420f1c78 added=2026-11-14T02:49:30Z by=weihanglo next_add=2026-11-14T13:19:33Z by=weihanglo
+     run 43548419509 failure 2026-11-14T02:49:48Z..2026-11-14T02:59:03Z in-flight ahead: []
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [failure] Tests Linux aarch64 stable steps=['Run cargo test -p cargo']
+        | test result: ok. 190 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.67s
+        | test profile_settings::strip_debuginfo_for_build_script_and_proc_macro ... FAILED
+        | failures:
+        | ---- profile_settings::strip_debuginfo_for_build_script_and_proc_macro stdout ----
+        | thread 'profile_settings::strip_debuginfo_for_build_script_and_proc_macro' (89856) panicked at tests/testsuite/profile_settings.rs:720:10:
+        | ---- expected: tests/testsuite/profile_settings.rs:707:13
+        | test result: FAILED. 4133 passed; 1 failed; 362 ignored; 0 measured; 0 filtered out; finished in 276.78s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=030ea687f9 pr_head@next_add=2f3a5dd5cd changes before re-add: [('force-push', '2026-11-14T03:37:09Z', 'db67a0fa70', ''), ('force-push', '2026-11-14T12:46:10Z', '2f3a5dd5cd', '')]
+     comment 2026-11-14T03:01:14Z weihanglo: Looks like snapshot need to be blessed again (and rebase onto master)
+     comment 2026-11-14T03:37:13Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triagebot.infra.rust-lang.org/gh-range-diff/rust-lang/cargo/31d3246e0e8d3a80d4a90b54aa48ff180adb408b..030ea687f9ca6d2d895e4c1959ba890f15e3abf6/382ecb8707b82592bb7176ba62b07590c29dee35..db67a0fa70fee8349798a6b59a9937a5f7c0841a) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+     comment 2026-11-14T12:46:15Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triagebot.infra.rust-lang.org/gh-range-diff/rust-lang/cargo/382ecb8707b82592bb7176ba62b07590c29dee35..db67a0fa70fee8349798a6b59a9937a5f7c0841a/9dcba4a584194a497dff058c89e87b3e92364f85..2f3a5dd5cd4dee3a88251581889fcf16a52b57a6) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+  -- removal 2026-11-14T13:52:16Z reason=merged group_head=38bd8c7214 added=2026-11-14T13:19:33Z by=weihanglo next_add=None by=None
+
+######## PR #17620 'Support wasm64-unknown-emscripten' state=MERGED files=2 +3/-3 final_head=b5ba72bcaa
+  files: src/compiler/build_context/target_info.rs, src/compiler/build_runner/compilation_files.rs
+  -- removal 2026-11-19T13:55:24Z reason=failed_checks group_head=c64e0116d7 added=2026-11-19T13:35:33Z by=rustbot next_add=2026-11-20T14:02:54Z by=weihanglo
+     run 44535039178 failure 2026-11-19T13:35:52Z..2026-11-19T13:55:18Z in-flight ahead: []
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.58s
+        | test lints::unused_dependencies::unused_dep_normal_but_implicit_used_dep_dev ... FAILED
+        | failures:
+        | ---- lints::unused_dependencies::unused_dep_normal_but_implicit_used_dep_dev stdout ----
+        | thread 'lints::unused_dependencies::unused_dep_normal_but_implicit_used_dep_dev' (8648) panicked at tests\testsuite\lints\unused_dependencies.rs:571:10:
+        | test failed running `D:\a\cargo\cargo\target\debug\cargo.exe check`
+        | error: process exited with code 101 (expected 0)
+        | error: could not compile `foo` (bin "foo")
+        | test result: FAILED. 4426 passed; 1 failed; 50 ignored; 0 measured; 0 filtered out; finished in 670.24s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=b5ba72bcaa pr_head@next_add=b5ba72bcaa changes before re-add: []
+     comment 2026-11-20T13:52:55Z madsmtm: Hmm, I can't see why the CI failure would be the fault of this PR? Maybe spurious, can you retry?
+  -- removal 2026-11-20T14:26:53Z reason=failed_checks group_head=790f2fe42a added=2026-11-20T14:02:54Z by=weihanglo next_add=2026-11-20T14:28:17Z by=weihanglo
+     run 44749776224 failure 2026-11-20T14:03:13Z..2026-11-20T14:26:30Z in-flight ahead: []
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.52s
+        | test glob_targets::test_example ... FAILED
+        | failures:
+        | ---- glob_targets::test_example stdout ----
+        | thread 'glob_targets::test_example' (552) panicked at tests\testsuite\glob_targets.rs:223:10:
+        | test failed running `D:\a\cargo\cargo\target\debug\cargo.exe test -v --example 'ex*1'`
+        | error: process exited with code 101 (expected 0)
+        | error: failed to run `rustc` to learn about target-specific information
+        | test result: FAILED. 4428 passed; 1 failed; 50 ignored; 0 measured; 0 filtered out; finished in 872.18s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=b5ba72bcaa pr_head@next_add=b5ba72bcaa changes before re-add: []
+  -- removal 2026-11-20T15:02:30Z reason=merged group_head=bc55f7d154 added=2026-11-20T14:28:17Z by=weihanglo next_add=None by=None
+
+######## PR #17663 'remove deprecated tempdir' state=MERGED files=1 +1/-1 final_head=f86b707c77
+  files: doc/book/src/reference/specifying-dependencies.md
+  -- removal 2026-10-30T00:28:39Z reason=failed_checks group_head=38d9048c52 added=2026-10-30T00:23:05Z by=epage next_add=2026-10-30T01:13:36Z by=weihanglo
+     run 40979375826 failure 2026-10-30T00:23:24Z..2026-10-30T00:34:54Z in-flight ahead: []
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [failure] Tests macOS aarch64 stable steps=['Run cargo test -p cargo']
+        | error: custom attribute panicked
+        | error: could not compile `cargo` (test "testsuite") due to 2 previous errors
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=f86b707c77 pr_head@next_add=f86b707c77 changes before re-add: []
+  -- removal 2026-10-30T01:19:09Z reason=failed_checks group_head=0f39512b1b added=2026-10-30T01:13:36Z by=weihanglo next_add=2026-10-30T12:24:11Z by=epage
+     run 40984580202 failure 2026-10-30T01:13:55Z..2026-10-30T01:22:59Z in-flight ahead: []
+     job [failure] Clippy macOS aarch64 steps=['Run cargo clippy --workspace --all-targets --no-deps --keep-going']
+        | error: custom attribute panicked
+        | error: could not compile `cargo` (test "testsuite") due to 2 previous errors
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [cancelled] Clippy Windows x86_64 MSVC steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [failure] Tests macOS aarch64 nightly steps=['Run cargo test -p cargo']
+        | error: custom attribute panicked
+        | error: could not compile `cargo` (test "testsuite") due to 2 previous errors
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=f86b707c77 pr_head@next_add=f86b707c77 changes before re-add: []
+  -- removal 2026-10-30T13:00:30Z reason=merged group_head=3da01bfa54 added=2026-10-30T12:24:11Z by=epage next_add=None by=None
+
+######## PR #17665 'fix(registry): handle HTTP 410/451 for missing crates' state=MERGED files=2 +83/-1 final_head=ab8bdc8ab5
+  files: src/sources/registry/http_remote.rs, tests/testsuite/registry.rs
+  -- removal 2026-11-02T14:52:48Z reason=failed_checks group_head=1db931efc8 added=2026-11-02T14:42:37Z by=Muscraft next_add=2026-11-04T02:56:21Z by=Muscraft
+     run 41464574804 failure 2026-11-02T14:42:57Z..2026-11-02T14:54:38Z in-flight ahead: []
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=['Run cargo test -p cargo']
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [failure] Tests Linux x86_64 stable steps=['Run cargo test -p cargo']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.33s
+        | test https::self_signed_should_fail ... FAILED
+        | test https::self_signed_with_cacert ... FAILED
+        | failures:
+        | ---- https::self_signed_should_fail stdout ----
+        | thread 'https::self_signed_should_fail' (71776) panicked at tests/testsuite/https.rs:59:10:
+        |    2      - fatal: unable to access 'https://127.0.0.1:[..]/repos/bar.git/': server certificate verification failed. CAfile: none CRLfile: none
+        |         2 + fatal: unable to access 'https://127.0.0.1:32769/repos/bar.git/': SSL certificate verification failed: certificate signer not trusted. (CAfile: /etc/ssl/certs/ca-certificates.crt CRLfile: none)
+        |    3    3 | [ERROR] failed to get `bar` as a dependency of package `foo v0.1.0 ([ROOT]/foo)`
+        |    6    6 |   failed to load source for dependency `bar`
+        |   12   12 |   failed to clone into: [ROOT]/home/.cargo/git/db/bar-[HASH]
+        |   15   15 |   `git fetch` failed for https://127.0.0.1:[..]/repos/bar.git
+        | ---- https::self_signed_with_cacert stdout ----
+        | thread 'https::self_signed_with_cacert' (71787) panicked at tests/testsuite/https.rs:146:10:
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [failure] docs steps=['Run linkchecker.sh']
+        | error: invalid key-value pair, expected key
+        | 1 | {"message":"API rate limit exceeded for 135.233.118.92. (But here's the good news: Authenticated requests get a higher rate limit. Ch...
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=a6c85b6d37 pr_head@next_add=ab8bdc8ab5 changes before re-add: [('commit', '2026-11-04T02:22:31Z', 'c5b1c77334', 'test: cover HTTP response code 410 and 451'), ('commit', '2026-11-04T02:22:32Z', 'ab8bdc8ab5', 'fix(registry): handle HTTP 410/451 for missing crates'), ('force-push', '2026-11-04T02:22:36Z', 'ab8bdc8ab5', '')]
+     comment 2026-11-04T02:22:40Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triagebot.infra.rust-lang.org/gh-range-diff/rust-lang/cargo/3da01bfa5482f7475e358d569a10dd1743bb4618..a6c85b6d3766972351f571f95e2fff29eaac47b4/3c747ea3ead23951c1b43a5edfcbdb449135ddeb..ab8bdc8ab5d47f98f600e8efc633ba1268a66963) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+  -- removal 2026-11-04T03:33:20Z reason=merged group_head=24de472184 added=2026-11-04T02:56:21Z by=Muscraft next_add=None by=None
+
+######## PR #17689 'fix: dont strip if any transtive dep has debuginfo on ' state=MERGED files=2 +274/-3 final_head=498d3bee60
+  files: src/ops/cargo_compile/mod.rs, tests/testsuite/profile_settings.rs
+  -- removal 2026-11-10T01:35:14Z reason=failed_checks group_head=8637aeeac1 added=2026-11-10T01:02:50Z by=Muscraft next_add=2026-11-10T01:37:08Z by=Muscraft
+     run 42732917155 cancelled 2026-11-10T01:03:09Z..2026-11-10T01:36:25Z in-flight ahead: []
+     job [cancelled] docs steps=[]
+     job [cancelled] conclusion steps=[]
+     pr_head@attempt=498d3bee60 pr_head@next_add=498d3bee60 changes before re-add: []
+  -- removal 2026-11-10T02:13:45Z reason=merged group_head=c25885c06d added=2026-11-10T01:37:08Z by=Muscraft next_add=None by=None
+
+######## PR #17705 'feat(config): Expose config merging, reading, and schemas in a crate' state=MERGED files=136 +439/-352 final_head=9e91f1c9db
+  files: Cargo.lock, Cargo.toml, clippy.toml, crates/cargo-util-config/Cargo.toml, crates/cargo-util-config/LICENSE-APACHE, crates/cargo-util-config/LICENSE-MIT, crates/cargo-util-config/README.md, crates/cargo-util-config/src/config_store.rs, crates/cargo-util-config/src/config_value.rs, crates/cargo-util-config/src/de.rs, crates/cargo-util-config/src/definition.rs, crates/cargo-util-config/src/env.rs ...
+  -- removal 2026-11-10T18:31:22Z reason=merged group_head=517bfa259d added=2026-11-10T17:57:39Z by=weihanglo next_add=None by=None
+
+######## PR #17708 'feat(config): Add a generated schema file' state=MERGED files=7 +1452/-1 final_head=1111cac298
+  files: .github/workflows/main.yml, Cargo.lock, crates/cargo-util-config/Cargo.toml, crates/cargo-util-config/config.schema.json, crates/cargo-util-config/credentials.schema.json, crates/cargo-util-config/src/schema.rs, crates/cargo-util-config/src/value.rs
+  -- removal 2026-11-11T16:55:08Z reason=failed_checks group_head=54d64cf6d1 added=2026-11-11T16:41:06Z by=weihanglo next_add=2026-11-11T17:29:20Z by=Muscraft
+     run 43060792721 failure 2026-11-11T16:41:24Z..2026-11-11T16:54:37Z in-flight ahead: []
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [failure] Tests Linux aarch64 nightly steps=['Install debuggers on Linux ARM']
+        | W: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/dists/noble/InRelease  Temporary failure resolving 'ports.ubuntu.com'
+        | W: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/InRelease  Temporary failure resolving 'ports.ubuntu.com'
+        | W: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/dists/noble-backports/InRelease  Temporary failure resolving 'ports.ubuntu.com'
+        | W: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/dists/noble-security/InRelease  Temporary failure resolving 'ports.ubuntu.com'
+        | W: Some index files failed to download. They have been ignored, or old ones used instead.
+        | E: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/pool/main/b/babeltrace/libbabeltrace1_1.5.11-3build3_arm64.deb  Temporary failure resolving 'ports.ubuntu.com'
+        | E: Failed to fetch http://ports.ubuntu.com/ubuntu-ports/pool/main/s/source-highlight/libsource-highlight-common_3.1.9-4.3build1_all.deb  Temporary failure resolving 'ports.ubuntu.com'
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [cancelled] Tests Linux aarch64 stable steps=['Install debuggers on Linux ARM']
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=1111cac298 pr_head@next_add=1111cac298 changes before re-add: []
+  -- removal 2026-11-11T18:05:53Z reason=merged group_head=dbd66393b4 added=2026-11-11T17:29:20Z by=Muscraft next_add=None by=None
+
+######## PR #17714 "feat(config): Iterate on config.toml's schema" state=MERGED files=3 +509/-59 final_head=ad44a5ab0d
+  files: crates/cargo-util-config/config.schema.json, crates/cargo-util-config/src/schema.rs, src/workspace/workspace.rs
+  -- removal 2026-11-12T19:06:33Z reason=failed_checks group_head=47bf710a73 added=2026-11-12T18:33:09Z by=rustbot next_add=2026-11-12T19:08:10Z by=weihanglo
+     run 43281061658 failure 2026-11-12T18:33:28Z..2026-11-12T19:06:33Z in-flight ahead: []
+     job [failure] Clippy macOS aarch64 steps=['Run cargo clippy --workspace --all-targets --no-deps --keep-going']
+        | error: warnings are denied by `build.warnings` configuration
+     job [failure] schema steps=['Run cargo test -p cargo-util-schemas -p cargo-util-config -F unstable-schema']
+        | test schema::dump_config_schema ... FAILED
+        | failures:
+        | ---- schema::dump_config_schema stdout ----
+        | thread 'schema::dump_config_schema' (4336) panicked at crates/cargo-util-config/src/schema.rs:1102:5:
+        | ---- expected: src/../config.schema.json
+        | test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+        | error: test failed, to rerun pass `-p cargo-util-config --lib`
+     job [failure] docs steps=['Run semver-check']
+        | error: test failed for example starting on line 512: expected failure, got success /tmp/.tmpaURhjC/example.rs
+     job [cancelled] Clippy Windows x86_64 MSVC steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=2088785356 pr_head@next_add=75ec14a2ec changes before re-add: []
+  -- removal 2026-11-12T19:41:49Z reason=failed_checks group_head=33382e0c32 added=2026-11-12T19:08:10Z by=weihanglo next_add=2026-11-13T02:47:16Z by=weihanglo
+     run 43287077098 failure 2026-11-12T19:08:29Z..2026-11-12T19:41:33Z in-flight ahead: []
+     job [cancelled] Clippy Windows x86_64 MSVC steps=[]
+     job [failure] Clippy macOS aarch64 steps=['Run cargo clippy --workspace --all-targets --no-deps --keep-going']
+        | error: warnings are denied by `build.warnings` configuration
+     job [failure] schema steps=['Run cargo test -p cargo-util-schemas -p cargo-util-config -F unstable-schema']
+        | test schema::dump_config_schema ... FAILED
+        | failures:
+        | ---- schema::dump_config_schema stdout ----
+        | thread 'schema::dump_config_schema' (4192) panicked at crates/cargo-util-config/src/schema.rs:1102:5:
+        | ---- expected: src/../config.schema.json
+        | test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+        | error: test failed, to rerun pass `-p cargo-util-config --lib`
+     job [failure] docs steps=['Run semver-check']
+        | error: test failed for example starting on line 512: expected failure, got success /tmp/.tmpHGhgbD/example.rs
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=2088785356 pr_head@next_add=ad44a5ab0d changes before re-add: [('commit', '2026-11-13T01:59:29Z', '5a36d109f6', 'feat(config): Expose TomlProfile type'), ('commit', '2026-11-13T01:59:56Z', '5b54076619', 'feat(config): Add to schema fields that are directly deserialized usi…'), ('commit', '2026-11-13T02:00:07Z', '734d1cde47', 'fix(config): Fix schema for StringList'), ('commit', '2026-11-13T02:01:35Z', '14c576b81e', 'fix(config): Fix schema for PathAndArgs'), ('commit', '2026-11-13T02:01:45Z', 'c93f5f6b8f', 'fix(config): Correct the schema for build.jobs'), ('commit', '2026-11-13T02:01:45Z', '30b7248c5a', 'fix(config): Correct the casing for extern-map/term-integration'), ('commit', '2026-11-13T02:01:45Z', 'ad44a5ab0d', 'feat(config): Add a catch-all for [unstable]'), ('force-push', '2026-11-13T02:02:07Z', 'ad44a5ab0d', '')]
+     comment 2026-11-12T20:08:07Z weihanglo: schema.json need an update? ⏎  ⏎ I am not sure why CI passed before. ⏎  ⏎ ``` ⏎ thread 'schema::dump_config_schema' (4192) panicked at crates/cargo-util-config/src/schema.rs:1102:5: ⏎  ⏎ ---- expected: src/../config.schema.json ⏎ ++++ actual:   In-memory ⏎    1    1 | { ⏎    2    2 |   "$schema": "https://json-schema.org/draft/2020-12/schema", ⏎    3    3 |   "title": "Config", ⏎    4    4 |   "description": "Cargo's `.cargo/config.toml` file", ⏎    5    5 |   "type": "object", ⏎           ⋮ ⏎ 1150 1150 |           ] ⏎ 1151 1151 |         } ⏎ 1152 1152 |       } ⏎ 1153 1153 |     }, ⏎ 1154 1154 |     "StringOrVec": { ⏎ 1155      -  
+     comment 2026-11-13T02:02:10Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triagebot.infra.rust-lang.org/gh-range-diff/rust-lang/cargo/8f71b6c11636d6895a003e605b892831eb26d948..2088785356ce0b3c0a1c39a390da4c323768a458/d915ceb3ee41b707b14e02354682e10746d8329b..ad44a5ab0d233f51a9ec70d673ff9aca456b69a2) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+  -- removal 2026-11-13T03:21:05Z reason=merged group_head=1128ca8d0f added=2026-11-13T02:47:16Z by=weihanglo next_add=None by=None
+
+######## PR #17719 'chore: fix CI errors due to 1.100' state=MERGED files=3 +9/-5 final_head=bcd15deb8c
+  files: Cargo.lock, credential/cargo-credential-libsecret/Cargo.toml, doc/book/src/reference/semver.md
+  -- removal 2026-11-12T23:01:11Z reason=failed_checks group_head=fba554b479 added=2026-11-12T22:26:39Z by=Muscraft next_add=2026-11-12T23:03:44Z by=Muscraft
+     run 43319993989 cancelled 2026-11-12T22:26:59Z..2026-11-12T23:04:20Z in-flight ahead: []
+     job [cancelled] docs steps=[]
+     job [cancelled] conclusion steps=[]
+     pr_head@attempt=bcd15deb8c pr_head@next_add=bcd15deb8c changes before re-add: []
+  -- removal 2026-11-12T23:42:32Z reason=merged group_head=d915ceb3ee added=2026-11-12T23:03:44Z by=Muscraft next_add=None by=None
+
+######## PR #17722 'chore(deps): update rust crate opener to 0.9.0' state=MERGED files=2 +4/-4 final_head=83a3d2d3c1
+  files: Cargo.lock, Cargo.toml
+  -- removal 2026-11-13T06:11:07Z reason=checks_timed_out group_head=c441525442 added=2026-11-13T05:06:38Z by=rustbot next_add=2026-11-13T12:24:08Z by=weihanglo
+  -- removal 2026-11-13T13:00:17Z reason=merged group_head=80faef77cb added=2026-11-13T12:24:08Z by=weihanglo next_add=None by=None
+
+######## PR #17724 'chore(deps): update taiki-e/install-action action to v2.90.3' state=MERGED files=1 +1/-1 final_head=457e11886e
+  files: .github/workflows/main.yml
+  -- removal 2026-11-13T02:04:47Z reason=failed_checks group_head=7ce71a564a added=2026-11-13T01:28:50Z by=rustbot next_add=2026-11-13T03:27:01Z by=weihanglo
+     run 43345259804 failure 2026-11-13T01:29:07Z..2026-11-13T02:04:21Z in-flight ahead: []
+     job [failure] docs steps=['Run linkchecker.sh']
+        | error: invalid key-value pair, expected key
+        | 1 | {"message":"API rate limit exceeded for 134.138.35.70. (But here's the good news: Authenticated requests get a higher rate limit. Che...
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=f7178cf60f pr_head@next_add=None changes before re-add: []
+  -- removal 2026-11-13T04:03:45Z reason=merge_conflict group_head=None added=2026-11-13T03:27:01Z by=weihanglo next_add=2026-11-13T04:36:40Z by=weihanglo
+  -- removal 2026-11-13T05:14:43Z reason=merged group_head=5c18b2672a added=2026-11-13T04:36:40Z by=weihanglo next_add=None by=None
+
+######## PR #17731 'reference: remove implied meaning' state=MERGED files=1 +3/-3 final_head=d18d423a42
+  files: doc/book/src/reference/config.md
+  -- removal 2026-11-13T13:14:02Z reason=failed_checks group_head=8ae4507e29 added=2026-11-13T12:40:25Z by=weihanglo next_add=2026-11-13T14:03:30Z by=weihanglo
+     run 43427210105 success 2026-11-13T12:40:44Z..2026-11-13T12:40:59Z in-flight ahead: [(17722, 'success')]
+        ahead #17722 file overlap with #17731: []
+     pr_head@attempt=d18d423a42 pr_head@next_add=d18d423a42 changes before re-add: []
+  -- removal 2026-11-13T14:37:35Z reason=merged group_head=6029bd5a5a added=2026-11-13T14:03:30Z by=weihanglo next_add=None by=None
+
+######## PR #17736 'fix(config)!: Polish the API' state=MERGED files=10 +303/-205 final_head=6029dbbb50
+  files: Cargo.lock, crates/cargo-util-config/Cargo.toml, crates/cargo-util-config/src/config_store.rs, crates/cargo-util-config/src/config_value.rs, crates/cargo-util-config/src/de.rs, crates/cargo-util-config/src/env.rs, crates/cargo-util-config/src/lib.rs, crates/cargo-util-config/src/reader.rs, crates/cargo-util/src/collections.rs, src/context/mod.rs
+  -- removal 2026-11-14T14:12:48Z reason=failed_checks group_head=e7e320f3d4 added=2026-11-14T13:53:41Z by=weihanglo next_add=2026-11-14T14:15:00Z by=weihanglo
+     run 43602058633 failure 2026-11-14T13:53:59Z..2026-11-14T14:12:41Z in-flight ahead: []
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.55s
+        | test freshness_checksum::modifying_and_moving ... FAILED
+        | failures:
+        | ---- freshness_checksum::modifying_and_moving stdout ----
+        | thread 'freshness_checksum::modifying_and_moving' (3508) panicked at tests\testsuite\freshness_checksum.rs:226:10:
+        | test failed running `D:\a\cargo\cargo\target\debug\cargo.exe build -Zchecksum-freshness`
+        | error: process exited with code 101 (expected 0)
+        | error: failed to run `rustc` to learn about target-specific information
+        | test result: FAILED. 4418 passed; 1 failed; 50 ignored; 0 measured; 0 filtered out; finished in 671.05s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=80fe712bfc pr_head@next_add=80fe712bfc changes before re-add: []
+     comment 2026-11-14T14:14:54Z weihanglo: ``` ⏎ ---- freshness_checksum::modifying_and_moving stdout ---- ⏎ running `D:\a\cargo\cargo\target\debug\cargo.exe build -Zchecksum-freshness` ⏎  ⏎ thread 'freshness_checksum::modifying_and_moving' (3508) panicked at tests\testsuite\freshness_checksum.rs:226:10: ⏎  ⏎ test failed running `D:\a\cargo\cargo\target\debug\cargo.exe build -Zchecksum-freshness` ⏎ error: process exited with code 101 (expected 0) ⏎ --- stdout ⏎  ⏎ --- stderr ⏎ error: failed to run `rustc` to learn about target-specific information ⏎  ⏎ Caused by: ⏎   process didn't exit successfully: `rustc - --crate-name ___ --print=file-names --crate-type bin -
+  -- removal 2026-11-14T14:42:14Z reason=failed_checks group_head=1a67966ff8 added=2026-11-14T14:15:00Z by=weihanglo next_add=2026-11-14T16:04:31Z by=weihanglo
+     run 43603878529 failure 2026-11-14T14:15:08Z..2026-11-14T14:35:01Z in-flight ahead: []
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Check operability of rustc invocation with argfile']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.43s
+        | test fix::non_edition_lint_migration ... FAILED
+        | failures:
+        | ---- fix::non_edition_lint_migration stdout ----
+        | thread 'fix::non_edition_lint_migration' (7952) panicked at tests\testsuite\fix.rs:1894:5:
+        | assertion failed: contents.contains("from_utf8(crate::foo::FOO)")
+        | test result: FAILED. 68 passed; 1 failed; 0 ignored; 0 measured; 4400 filtered out; finished in 8.77s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=80fe712bfc pr_head@next_add=6029dbbb50 changes before re-add: [('force-push', '2026-11-14T15:30:35Z', '6029dbbb50', '')]
+     comment 2026-11-14T15:30:40Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triagebot.infra.rust-lang.org/gh-range-diff/rust-lang/cargo/9dcba4a584194a497dff058c89e87b3e92364f85..80fe712bfc4a123a31c75293e4ab382a9ba8c547/8baa927b08ee91d1f99657f38dc6e05fa8b3ce8a..6029dbbb50fc18cde7d2ceaee6300b55362453bc) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+  -- removal 2026-11-14T16:37:18Z reason=merged group_head=086b56d764 added=2026-11-14T16:04:31Z by=weihanglo next_add=None by=None
+
+######## PR #17742 'fix(config)!: Clean up ConfigRelativePath' state=MERGED files=6 +28/-17 final_head=370f1ca996
+  files: crates/cargo-util-config/src/schema.rs, src/context/mod.rs, src/context/path.rs, src/ops/common_for_install_and_uninstall.rs, src/util/auth/mod.rs, tests/testsuite/config.rs
+  -- removal 2026-11-15T15:56:48Z reason=failed_checks group_head=90071390b7 added=2026-11-15T15:25:51Z by=rustbot next_add=2026-11-15T17:06:00Z by=weihanglo
+     run 43729861034 failure 2026-11-15T15:26:09Z..2026-11-15T15:56:22Z in-flight ahead: []
+     job [failure] docs steps=['Run linkchecker.sh']
+        | error: invalid key-value pair, expected key
+        | 1 | {"message":"API rate limit exceeded for 135.237.158.32. (But here's the good news: Authenticated requests get a higher rate limit. Ch...
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=370f1ca996 pr_head@next_add=370f1ca996 changes before re-add: []
+  -- removal 2026-11-15T17:25:16Z reason=failed_checks group_head=9e5ad47eba added=2026-11-15T17:06:00Z by=weihanglo next_add=2026-11-15T17:27:10Z by=weihanglo
+     run 43739203927 failure 2026-11-15T17:06:18Z..2026-11-15T17:25:10Z in-flight ahead: []
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 191 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.03s
+        | test registry::git_init_templatedir_missing_http ... FAILED
+        | failures:
+        | ---- registry::git_init_templatedir_missing_http stdout ----
+        | thread 'registry::git_init_templatedir_missing_http' (8760) panicked at tests\testsuite\registry.rs:2986:22:
+        | test failed running `D:\a\cargo\cargo\target\debug\cargo.exe check`
+        | error: process exited with code 101 (expected 0)
+        | error: could not compile `fo` (bin "fo")
+        | test result: FAILED. 4421 passed; 1 failed; 50 ignored; 0 measured; 0 filtered out; finished in 682.70s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=370f1ca996 pr_head@next_add=370f1ca996 changes before re-add: []
+  -- removal 2026-11-15T18:01:50Z reason=merged group_head=f93c676e3e added=2026-11-15T17:27:10Z by=weihanglo next_add=None by=None
+
+######## PR #17806 'fix(script): Skip a UTF-8 BOM before parsing the frontmatter' state=MERGED files=12 +259/-4 final_head=4e1b8027bd
+  files: src/util/frontmatter.rs, src/workspace/editor/manifest.rs, tests/testsuite/cargo_add/mod.rs, tests/testsuite/cargo_add/script_bom_bare/in/cargo-test-fixture.rs, tests/testsuite/cargo_add/script_bom_bare/mod.rs, tests/testsuite/cargo_add/script_bom_bare/out/cargo-test-fixture.rs, tests/testsuite/cargo_add/script_bom_bare/stderr.term.svg, tests/testsuite/cargo_add/script_bom_frontmatter/in/cargo-test-fixture.rs, tests/testsuite/cargo_add/script_bom_frontmatter/mod.rs, tests/testsuite/cargo_add/script_bom_frontmatter/out/cargo-test-fixture.rs, tests/testsuite/cargo_add/script_bom_frontmatter/stderr.term.svg, tests/testsuite/script/cargo.rs
+  -- removal 2026-11-26T15:48:44Z reason=failed_checks group_head=ecf1a3443e added=2026-11-26T15:39:58Z by=weihanglo next_add=2026-11-26T16:04:13Z by=weihanglo
+     run 45851398336 failure 2026-11-26T15:40:17Z..2026-11-26T15:48:37Z in-flight ahead: []
+     job [cancelled] Tests Linux x86_64 nightly steps=[]
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [failure] Tests Linux aarch64 nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 192 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.49s
+        | test script::cargo::clean_output_with_edition_and_bom ... FAILED
+        | failures:
+        | ---- script::cargo::clean_output_with_edition_and_bom stdout ----
+        | thread 'script::cargo::clean_output_with_edition_and_bom' (133614) panicked at tests/testsuite/script/cargo.rs:335:10:
+        | ---- expected: tests/testsuite/script/cargo.rs:329:27
+        | test result: FAILED. 4495 passed; 1 failed; 16 ignored; 0 measured; 0 filtered out; finished in 301.32s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=f2b24ca515 pr_head@next_add=None changes before re-add: []
+  -- removal 2026-11-26T16:12:19Z reason=failed_checks group_head=3e3643d84e added=2026-11-26T16:04:13Z by=weihanglo next_add=2026-11-26T18:19:07Z by=weihanglo
+     run 45855294910 failure 2026-11-26T16:04:32Z..2026-11-26T16:13:36Z in-flight ahead: []
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows x86_64 gnu nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Linux x86_64 beta steps=[]
+     job [failure] Tests Linux x86_64 nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 192 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.85s
+        | test script::cargo::clean_output_with_edition_and_bom ... FAILED
+        | failures:
+        | ---- script::cargo::clean_output_with_edition_and_bom stdout ----
+        | thread 'script::cargo::clean_output_with_edition_and_bom' (147789) panicked at tests/testsuite/script/cargo.rs:335:10:
+        | ---- expected: tests/testsuite/script/cargo.rs:329:27
+        | test result: FAILED. 4505 passed; 1 failed; 9 ignored; 0 measured; 0 filtered out; finished in 293.50s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Linux x86_64 stable steps=[]
+     job [cancelled] Tests Linux aarch64 nightly steps=[]
+     job [cancelled] Tests Linux aarch64 stable steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=f2b24ca515 pr_head@next_add=4e1b8027bd changes before re-add: [('commit', '2026-11-26T17:45:59Z', 'a177896dd0', 'test(script): Show frontmatter is ignored after a UTF-8 BOM'), ('commit', '2026-11-26T17:45:59Z', '4e1b8027bd', 'fix(script): Skip a UTF-8 BOM before parsing the frontmatter'), ('force-push', '2026-11-26T17:47:41Z', '4e1b8027bd', '')]
+     comment 2026-11-26T16:45:30Z weihanglo: You might need to rebase onto master to get snapshot up to date ⏎  ⏎ https://github.com/rust-lang/cargo/actions/runs/45855294910/job/140031949777#step:21:5370
+     comment 2026-11-26T17:47:45Z rustbot: This PR was rebased onto a different master commit. Here's a [range-diff](https://triage.rust-lang.org/gh-range-diff/rust-lang/cargo/df742db36461027c257890d835485e9b7e55d83b..f2b24ca51593602fe4c125f2fcbff2b887891cd0/a579be8c3796f0ac91e9b58a4bdeeef024a139ce..4e1b8027bda46da4797b1e9c285768b480858cd1) highlighting what actually changed. ⏎  ⏎ *Rebasing is a normal part of keeping PRs up to date, so no action is needed—this note is just to help reviewers.*
+  -- removal 2026-11-26T18:54:15Z reason=merged group_head=1c15deee3c added=2026-11-26T18:19:07Z by=weihanglo next_add=None by=None
+
+######## PR #17818 'fix(git): run gc in foreground to avoid race' state=MERGED files=2 +10/-1 final_head=e02de4adbd
+  files: src/sources/git/cli.rs, src/sources/git/utils.rs
+  -- removal 2026-11-26T23:15:35Z reason=failed_checks group_head=185155af22 added=2026-11-26T22:56:26Z by=epage next_add=2026-11-26T23:32:10Z by=weihanglo
+     run 45907919664 failure 2026-11-26T22:56:44Z..2026-11-26T23:15:27Z in-flight ahead: []
+     job [cancelled] Tests macOS aarch64 stable steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC stable steps=[]
+     job [failure] Tests Windows x86_64 gnu nightly steps=['Run cargo test -p cargo']
+        | test result: ok. 193 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.33s
+        | test patch::remove_patch ... FAILED
+        | failures:
+        | ---- patch::remove_patch stdout ----
+        | thread 'patch::remove_patch' (9284) panicked at tests\testsuite\patch.rs:1575:22:
+        | test failed running `D:\a\cargo\cargo\target\debug\cargo.exe check`
+        | error: process exited with code 101 (expected 0)
+        | error: could not compile `foo` (lib)
+        | test result: FAILED. 4434 passed; 1 failed; 50 ignored; 0 measured; 0 filtered out; finished in 691.14s
+        | error: test failed, to rerun pass `-p cargo --test testsuite`
+     job [cancelled] Tests Windows aarch64 MSVC nightly steps=[]
+     job [cancelled] Tests macOS aarch64 nightly steps=[]
+     job [cancelled] Tests Windows x86_64 MSVC nightly steps=[]
+     job [cancelled] Tests Windows aarch64 MSVC stable steps=[]
+     job [failure] conclusion steps=['Conclusion']
+     pr_head@attempt=e02de4adbd pr_head@next_add=e02de4adbd changes before re-add: []
+     comment 2026-11-26T23:32:04Z weihanglo: windows-gnub stack overflowed again ⏎  ⏎ https://github.com/rust-lang/rust/pull/166322 this should mitigate it ⏎  ⏎ requeuing
+
+######## PR #17819 'Reduce the usage of `sleep_ms()` in testsuite' state=MERGED files=4 +17/-11 final_head=1f99050c6f
+  files: tests/testsuite/build_script.rs, tests/testsuite/cache_messages.rs, tests/testsuite/doc.rs, tests/testsuite/workspaces.rs
+
+######## failed/cancelled runs not tied to a failed_checks removal
+  run 42870290680 PR #17705 failure attempt=1 2026-11-10T17:57:58Z..2026-11-10T18:30:55Z ahead=[] removal_for_this_head=[('2026-11-10T18:31:22Z', 'merged')] failed_jobs=['check-version-bump']
+  run 43369863330 PR #17722 cancelled attempt=1 2026-11-13T05:06:56Z..2026-11-13T11:07:22Z ahead=[(17724, 'success')] removal_for_this_head=[('2026-11-13T06:11:07Z', 'checks_timed_out')] failed_jobs=['conclusion']

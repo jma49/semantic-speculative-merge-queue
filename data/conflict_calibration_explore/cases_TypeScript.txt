@@ -1,0 +1,192 @@
+
+######## PR #64193 "fix(tsoptions): don't mutate ParsedCommandLine errors when computing CommonSourceDirectory" state=MERGED files=2 +35/-14 final_head=c71a52057a
+  files: tsc/internal/tsoptions/parsedcommandline.go, tsc/internal/tsoptions/parsedcommandline_test.go
+  -- removal 2026-11-04T19:10:46Z reason=merged group_head=61e5bd8c46 added=2026-11-04T18:32:32Z by=andrewbranch next_add=None by=None
+
+######## PR #64396 'Normalize document URIs during decoding' state=MERGED files=3 +157/-2 final_head=144cc78960
+  files: tsc/internal/lsp/lsproto/lsp.go, tsc/internal/lsp/lsproto/lsp_json_test.go, tsc/internal/lsp/server_projectinfo_test.go
+  -- removal 2026-11-13T19:53:43Z reason=failed_checks group_head=5d7f7acbaa added=2026-11-13T19:41:50Z by=jakebailey next_add=2026-11-13T19:55:51Z by=jakebailey
+     run 43494680011 failure 2026-11-13T19:42:13Z..2026-11-13T19:53:28Z in-flight ahead: []
+     job [failure] package-feed-proxy steps=['Run npm ci --registry=https://packagefeedproxy.microsoft.io/npm/']
+        | npm error code ECONNRESET
+        | npm error network read ECONNRESET
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=144cc78960 pr_head@next_add=144cc78960 changes before re-add: []
+  -- removal 2026-11-13T20:09:09Z reason=merged group_head=4f1391ecd4 added=2026-11-13T19:55:51Z by=jakebailey next_add=None by=None
+
+######## PR #64410 'Align inlay hints with trailing tuple arguments' state=MERGED files=12 +951/-106 final_head=e4af00fd76
+  files: tsc/internal/checker/exports.go, tsc/internal/fourslash/tests/inlayHintsRestTrailingSpreadEdgeCases_test.go, tsc/internal/fourslash/tests/inlayHintsTupleRestTrailing_test.go, tsc/internal/ls/inlay_hints.go, tsc/internal/ls/signaturehelp.go, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsInteractiveRestParameters2.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsOptionalParameterAfterTupleSpread.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsOptionalTrailingAfterTupleSpread.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsOptionalTrailingTupleAfterSpread.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsRestParameters2.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsSingleRestWithSpreadAndSuffix.baseline, tsc/testdata/baselines/reference/fourslash/inlayHints/inlayHintsTupleRestTrailing.baseline
+  -- removal 2026-10-30T15:30:45Z reason=failed_checks group_head=087dd39cbc added=2026-10-30T14:43:21Z by=jakebailey next_add=2026-10-30T19:42:18Z by=jakebailey
+     run 41077847419 failure 2026-10-30T15:07:57Z..2026-10-30T15:30:26Z in-flight ahead: [(64871, 'success')]
+        ahead #64871 file overlap with #64410: None
+     job [failure] go-test-wasm steps=['Run npx hereby test:wasm']
+        | === Failed
+        | FAIL	github.com/microsoft/TypeScript/tsc/internal/fourslash/tests [build failed]
+        | ##[error]internal/fourslash/tests/inlayHintsRestTrailingSpreadEdgeCases_test.go:22:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences
+        | ##[error]internal/fourslash/tests/inlayHintsTupleRestTrailing_test.go:31:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences
+        | Error: The command `/home/runner/work/TypeScript/TypeScript/tools/gotestsum --format-hide-empty-pkg --hide-summary skipped -- -timeout=60m "-exec=node --no-warnings --stack-size=8192 \"/home/runner/work/TypeScript/TypeScript/tools/scripts/w
+        | Failed tasks: test:wasm
+     job [failure] go-test steps=['Tests without Node.js']
+        | ##[error]internal/fourslash/tests/inlayHintsRestTrailingSpreadEdgeCases_test.go:22:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences
+        | ##[error]internal/fourslash/tests/inlayHintsTupleRestTrailing_test.go:31:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences
+        | FAIL	github.com/microsoft/TypeScript/tsc/internal/fourslash/tests [build failed]
+     job [failure] lint (ubuntu-latest) steps=['Run npx hereby lint']
+        | ##[error]internal/fourslash/tests/inlayHintsRestTrailingSpreadEdgeCases_test.go:22:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences
+        | ##[error]internal/fourslash/tests/inlayHintsTupleRestTrailing_test.go:31:70: unknown field InlayHints in struct literal of type lsutil.UserPreferences (typecheck)
+        | Error: The command `/home/runner/work/TypeScript/TypeScript/tools/custom-gcl run --config ../.golangci.yml` exited with a non-zero status (1)
+        | Failed tasks: lint
+     job [cancelled] test (ubuntu-latest) steps=[]
+     job [failure] test (noembed) steps=['Tests']
+        | === Failed
+        | FAIL	github.com/microsoft/TypeScript/tsc/internal/fourslash/tests [build failed]
+        | Error: The command `/home/runner/work/TypeScript/TypeScript/tools/gotestsum --format-hide-empty-pkg --hide-summary skipped -- -tags=noembed ./... --timeout=45m` exited with a non-zero status (1)
+        | Failed tasks: test:tsc
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=29e710b3d4 pr_head@next_add=e4af00fd76 changes before re-add: [('commit', '2026-10-30T18:29:59Z', '4181cf0e9b', "Merge remote-tracking branch 'upstream/main' into inlay-hints-tuple-r…"), ('commit', '2026-10-30T18:41:22Z', 'e4af00fd76', 'Adapt tuple hint tests to flattened user preferences')]
+     comment 2026-10-30T18:23:27Z andrewbranch: Looks like this needs a merge with main.
+     comment 2026-10-30T18:43:01Z jakebailey: Should be fixed now
+  -- removal 2026-10-30T20:17:55Z reason=merged group_head=60cab4b37a added=2026-10-30T19:42:18Z by=jakebailey next_add=None by=None
+
+######## PR #64910 'Avoid unnecessary localization branch rebases' state=MERGED files=2 +64/-6 final_head=2c83ad00c8
+  files: tools/pipelines/localization-update.yml, tools/scripts/preserve-localization-base.mjs
+  -- removal 2026-11-04T18:44:52Z reason=failed_checks group_head=f2c7a58e6b added=2026-11-04T18:17:45Z by=jakebailey next_add=2026-11-04T20:34:00Z by=jakebailey
+     run 41885767865 failure 2026-11-04T18:18:03Z..2026-11-04T18:44:29Z in-flight ahead: [(64989, 'success')]
+        ahead #64989 file overlap with #64910: None
+     job [failure] format steps=['Run npx hereby check:format']
+        | Error: The command `dprint check` exited with a non-zero status (20)
+        | Failed tasks: check:format
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=52ec0a598f pr_head@next_add=2c83ad00c8 changes before re-add: [('commit', '2026-11-04T19:15:00Z', '594da3bf30', "Merge branch 'main' into better-loc-prs"), ('commit', '2026-11-04T19:15:22Z', '2c83ad00c8', 'fmt')]
+  -- removal 2026-11-04T21:00:36Z reason=merged group_head=e1a9b0b849 added=2026-11-04T20:34:00Z by=jakebailey next_add=None by=None
+
+######## PR #64922 'Emit the files of each checker in a deterministic order' state=MERGED files=10 +466/-29 final_head=114020cf0e
+  files: tsc/internal/compiler/checkerpool.go, tsc/internal/compiler/emitter.go, tsc/internal/compiler/program.go, tsc/testdata/baselines/reference/compiler/noFlakyDeclarationEmitSharedCheckerOrder.js, tsc/testdata/baselines/reference/compiler/noFlakyDeclarationEmitSharedCheckerOrder.symbols, tsc/testdata/baselines/reference/compiler/noFlakyDeclarationEmitSharedCheckerOrder.types, tsc/testdata/baselines/reference/tsc/generateTrace/generateTrace-creates-index-signature-sibling-types-in-a-stable-order.js, tsc/testdata/baselines/reference/tsc/generateTrace/generateTrace-creates-static-index-signature-sibling-types-in-a-stable-order.js, tsc/testdata/baselines/reference/tsc/generateTrace/generateTrace-creates-types-in-a-stable-order.js, tsc/testdata/tests/cases/compiler/noFlakyDeclarationEmitSharedCheckerOrder.ts
+  -- removal 2026-10-29T19:35:58Z reason=failed_checks group_head=0800025c47 added=2026-10-29T19:21:52Z by=jakebailey next_add=2026-10-30T22:05:52Z by=jakebailey
+     run 40939456738 failure 2026-10-29T19:22:10Z..2026-10-29T19:35:37Z in-flight ahead: []
+     job [failure] go-test steps=['Tests without Node.js']
+        | --- FAIL: TestGenerateTrace (0.00s)
+        |     --- FAIL: TestGenerateTrace/tsc/generateTrace_creates_static_index_signature_sibling_types_in_a_stable_order (0.04s)
+        |     --- FAIL: TestGenerateTrace/tsc/generateTrace_creates_index_signature_sibling_types_in_a_stable_order (0.04s)
+        |     --- FAIL: TestGenerateTrace/tsc/generateTrace_creates_types_in_a_stable_order (0.05s)
+     job [cancelled] test (ubuntu-latest) steps=[]
+     job [failure] test (noembed) steps=['Tests', 'Print baseline diff on failure']
+        | === Failed
+        | Error: The command `/home/runner/work/TypeScript/TypeScript/tools/gotestsum --format-hide-empty-pkg --hide-summary skipped -- -tags=noembed ./... --timeout=45m` exited with a non-zero status (1)
+        | Failed tasks: test:tsc
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=a8b94ecb51 pr_head@next_add=114020cf0e changes before re-add: [('commit', '2026-10-30T09:52:59Z', 'f720f22e70', "Merge remote-tracking branch 'origin/main' into emit-grouped-by-checker"), ('commit', '2026-10-30T09:59:22Z', '114020cf0e', 'Accept emitPrint trace events in new generateTrace baselines')]
+     comment 2026-10-29T19:37:04Z jakebailey: Hm, failures on merge: ⏎  ⏎ ``` ⏎ === Failed ⏎ === FAIL: internal/execute/tsctests TestGenerateTrace/tsc/generateTrace_creates_index_signature_sibling_types_in_a_stable_order (0.03s) ⏎     baseline.go:79: the baseline file /home/runner/work/TypeScript/TypeScript/tsc/testdata/baselines/reference/tsc/generateTrace/generateTrace-creates-index-signature-sibling-types-in-a-stable-order.js has changed. (Run `hereby baseline-accept` if the new baseline is correct.) ⏎  ⏎ === FAIL: internal/execute/tsctests TestGenerateTrace/tsc/generateTrace_creates_static_index_signature_sibling_types_in_a_stable_order (0.0
+     comment 2026-10-30T10:23:55Z Andarist: @jakebailey this was benign. I added here `emitPrint` tracing event - and it was missing from the logs in those recently added baselines. I synced with main and resolved this issue so it should be landable now
+     comment 2026-10-30T20:39:36Z jakebailey: I like to be _really_ sure ⏎  ⏎ @typescript-bot perf test this faster
+     comment 2026-10-30T20:39:42Z typescript-automation: Starting jobs; this comment will be updated as builds start and complete. ⏎  ⏎ | Command | Status | Results | ⏎ | ------- | ------ | ------- | ⏎ | `perf test this faster` | [✅ Started](https://typescript.visualstudio.com/cf7ac146-d525-443c-b23c-0d58337efebc/_build/results?buildId=169803) | [👀 Results](https://github.com/microsoft/TypeScript/pull/64922#issuecomment-6533881634) |
+     comment 2026-10-30T21:31:11Z typescript-automation: @jakebailey ⏎ The results of the perf run you requested are in! ⏎ <details><summary> Here they are:</summary><p> ⏎ <h2>tsc</h2> ⏎ <b>Comparison Report - baseline..pr</b> ⏎ <table border="0" cellpadding="0" cellspacing="0" > ⏎ <thead> ⏎ <tr> ⏎ <th align=left><sub>Metric</sub></th> ⏎ <th align=right><sub>baseline</sub></th> ⏎ <th align=right><sub>pr</sub></th> ⏎ <th align=right><sub>Delta</sub></th> ⏎ <th align=right><sub>Best</sub></th> ⏎ <th align=right><sub>Worst</sub></th> ⏎ <th align=right><sub>p-value</sub></th> ⏎ </tr> ⏎ </thead> ⏎ <tr class="group"><th align=left colspan="7"><sub>Compiler-Unions - native</sub></th></tr> ⏎ 
+  -- removal 2026-10-30T22:34:33Z reason=merged group_head=f995d487a1 added=2026-10-30T22:05:52Z by=jakebailey next_add=None by=None
+
+######## PR #64982 'erase decorated abstract properties under experimentalDecorators with define semantics' state=MERGED files=5 +97/-1 final_head=4795480ea4
+  files: tsc/internal/transformers/tstransforms/typeeraser.go, tsc/testdata/baselines/reference/compiler/legacyDecoratorAbstractComputedProperty.js, tsc/testdata/baselines/reference/compiler/legacyDecoratorAbstractPropertyDefine.js, tsc/testdata/tests/cases/compiler/legacyDecoratorAbstractComputedProperty.ts, tsc/testdata/tests/cases/compiler/legacyDecoratorAbstractPropertyDefine.ts
+  -- removal 2026-11-03T20:29:22Z reason=failed_checks group_head=a26507742b added=2026-11-03T20:01:45Z by=jakebailey next_add=2026-11-03T20:32:00Z by=jakebailey
+     run 41708788955 failure 2026-11-03T20:02:04Z..2026-11-03T20:29:02Z in-flight ahead: [(64682, 'success')]
+        ahead #64682 file overlap with #64982: None
+     job [failure] package-feed-proxy steps=['Run npm ci --registry=https://packagefeedproxy.microsoft.io/npm/']
+        | npm error code ECONNRESET
+        | npm error network read ECONNRESET
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=4795480ea4 pr_head@next_add=4795480ea4 changes before re-add: []
+  -- removal 2026-11-03T20:56:42Z reason=merged group_head=bc4b3037a7 added=2026-11-03T20:32:00Z by=jakebailey next_add=None by=None
+
+######## PR #64988 'Add missing Program and Project Methods' state=MERGED files=13 +697/-21 final_head=f22dc74c17
+  files: packages/typescript/scripts/generateSync.ts, packages/typescript/src/api/async/api.ts, packages/typescript/src/api/proto.generated.ts, packages/typescript/src/api/sync/api.ts, packages/typescript/test/async/api.test.ts, packages/typescript/test/sync/api-generators.test.ts, packages/typescript/test/sync/api.test.ts, tsc/internal/api/proto.go, tsc/internal/api/session.go, tsc/internal/api/session_program_test.go, tsc/internal/checker/exports.go, tsc/internal/checker/types.go ...
+  -- removal 2026-11-06T01:51:06Z reason=failed_checks group_head=90ff53dfe3 added=2026-11-06T01:23:46Z by=iisaduan next_add=2026-11-06T06:49:25Z by=iisaduan
+     run 42143585849 failure 2026-11-06T01:24:04Z..2026-11-06T01:50:44Z in-flight ahead: []
+     job [failure] package-feed-proxy steps=['Run npm ci --registry=https://packagefeedproxy.microsoft.io/npm/']
+        | npm error code ECONNRESET
+        | npm error network read ECONNRESET
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=f22dc74c17 pr_head@next_add=f22dc74c17 changes before re-add: []
+  -- removal 2026-11-06T07:05:16Z reason=merged group_head=ee71fb304a added=2026-11-06T06:49:25Z by=iisaduan next_add=None by=None
+
+######## PR #65012 'fix: keep JSON.parse reviver optional in es2026' state=MERGED files=4 +256/-3 final_head=8df1067044
+  files: tsc/internal/bundled/libs/lib.es2026.json.d.ts, tsc/testdata/baselines/reference/conformance/jsonParseWithSource.symbols, tsc/testdata/baselines/reference/conformance/jsonParseWithSource.types, tsc/testdata/tests/cases/conformance/es2026/jsonParseWithSource.ts
+  -- removal 2026-10-29T19:50:09Z reason=merged group_head=96cbb3af6c added=2026-10-29T19:31:03Z by=jakebailey next_add=None by=None
+
+######## PR #65024 'Add lint rule requiring SAFETY comments on unsafe operations' state=MERGED files=25 +2231/-1 final_head=e25caf126e
+  files: .github/workflows/ci.yml, Herebyfile.mjs, tools/customlint/plugin.go, tools/customlint/testdata/protectedfield/record/record.go, tools/customlint/testdata/protectedfield/record/record.go.golden, tools/customlint/testdata/unsafesafety/dotimport.go, tools/customlint/testdata/unsafesafety/dotimport.go.golden, tools/customlint/testdata/unsafesafety/unsafesafety.go, tools/customlint/testdata/unsafesafety/unsafesafety.go.golden, tools/customlint/unsafesafety.go, tools/scripts/tsc/generate-go-ast.ts, tsc/internal/ast/ast.go ...
+  -- removal 2026-10-30T16:01:43Z reason=merged group_head=f2c93ea868 added=2026-10-30T15:10:51Z by=jakebailey next_add=None by=None
+
+######## PR #65027 'Report overflow when ReadDirectoryChangesW returns zero bytes' state=MERGED files=2 +28/-3 final_head=6b4250a663
+  files: tsc/internal/fswatch/windows.go, tsc/internal/fswatch/windows_test.go
+  -- removal 2026-10-30T16:01:43Z reason=merged group_head=02ae10dee1 added=2026-10-30T15:10:22Z by=jakebailey next_add=None by=None
+
+######## PR #65050 'Update localization files' state=MERGED files=13 +0/-13 final_head=c6b89abad1
+  files: tsc/internal/diagnostics/loc/cs-CZ.generated.json, tsc/internal/diagnostics/loc/de-DE.generated.json, tsc/internal/diagnostics/loc/es-ES.generated.json, tsc/internal/diagnostics/loc/fr-FR.generated.json, tsc/internal/diagnostics/loc/it-IT.generated.json, tsc/internal/diagnostics/loc/ja-JP.generated.json, tsc/internal/diagnostics/loc/ko-KR.generated.json, tsc/internal/diagnostics/loc/pl-PL.generated.json, tsc/internal/diagnostics/loc/pt-BR.generated.json, tsc/internal/diagnostics/loc/ru-RU.generated.json, tsc/internal/diagnostics/loc/tr-TR.generated.json, tsc/internal/diagnostics/loc/zh-CN.generated.json ...
+  -- removal 2026-10-30T15:07:51Z reason=failed_checks group_head=d40817ae55 added=2026-10-30T14:38:26Z by=jakebailey next_add=2026-10-30T15:09:29Z by=jakebailey
+     run 41073440668 failure 2026-10-30T14:38:47Z..2026-10-30T15:07:44Z in-flight ahead: [(64789, 'success'), (65031, 'success')]
+        ahead #64789 file overlap with #65050: None
+        ahead #65031 file overlap with #65050: None
+     job [failure] go-test steps=['Tests without Node.js']
+        | --- FAIL: TestGenerateLocalizations (10.33s)
+        |     diagnostics_test.go:259: assertion failed: error is not nil: exit status 1: go: downloading github.com/klauspost/compress v1.20.0
+        | ##[error]        generate.go:23:2: github.com/klauspost/compress@v1.20.0: Get "https://storage.googleapis.com/proxy-golang-org-prod/cad58d59a1ab2996-github.com:klauspost:compress-v1.20.0.zip?Expires=1793452758&GoogleAccessId=gcs-urlsigner-p
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=c6b89abad1 pr_head@next_add=c6b89abad1 changes before re-add: []
+  -- removal 2026-10-30T15:55:40Z reason=merged group_head=b2cfccf252 added=2026-10-30T15:09:29Z by=jakebailey next_add=None by=None
+
+######## PR #65291 'Add order dependence tests' state=MERGED files=964 +87662/-38 final_head=64d1197f9c
+  files: tsc/internal/compiler/checkerpool.go, tsc/internal/compiler/program.go, tsc/internal/testrunner/compiler_runner.go, tsc/internal/testutil/baseline/baseline.go, tsc/internal/testutil/harnessutil/checkorderfuzz.go, tsc/internal/testutil/harnessutil/checkorderfuzz_ls.go, tsc/internal/testutil/harnessutil/harnessutil.go, tsc/testdata/baselines/reference/compiler/baseConstraintDepthCheckOrder(checkorder=default).errors.txt, tsc/testdata/baselines/reference/compiler/baseConstraintDepthCheckOrder(checkorder=default).symbols, tsc/testdata/baselines/reference/compiler/baseConstraintDepthCheckOrder(checkorder=default).types, tsc/testdata/baselines/reference/compiler/baseConstraintDepthCheckOrder(checkorder=typesfirst).symbols, tsc/testdata/baselines/reference/compiler/baseConstraintDepthCheckOrder(checkorder=typesfirst).types ...
+  -- removal 2026-11-19T18:20:22Z reason=manual group_head=f25fb64123 added=2026-11-19T17:58:18Z by=jakebailey next_add=2026-11-19T18:23:17Z by=jakebailey
+  -- removal 2026-11-19T18:24:42Z reason=manual group_head=e49a525ba9 added=2026-11-19T18:23:17Z by=jakebailey next_add=2026-11-19T20:59:40Z by=jakebailey
+  -- removal 2026-11-19T21:16:51Z reason=merged group_head=c71814e7d5 added=2026-11-19T20:59:40Z by=jakebailey next_add=None by=None
+
+######## PR #65393 'Avoid recursive LSP watches on macOS home-directory roots' state=MERGED files=2 +42/-2 final_head=a8efcecd07
+  files: tsc/internal/project/watch.go, tsc/internal/project/watch_test.go
+  -- removal 2026-11-09T18:58:15Z reason=merged group_head=24e587ab1a added=2026-11-09T18:20:58Z by=jakebailey next_add=None by=None
+
+######## PR #65397 'Bump the github-actions group with 3 updates' state=MERGED files=2 +3/-3 final_head=256c530729
+  files: .github/workflows/codeql.yml, .github/workflows/scorecard.yml
+  -- removal 2026-11-09T18:31:50Z reason=failed_checks group_head=a856bee1ea added=2026-11-09T18:16:24Z by=jakebailey next_add=2026-11-09T19:00:06Z by=jakebailey
+     run 42672622736 failure 2026-11-09T18:16:40Z..2026-11-09T18:31:45Z in-flight ahead: [(65408, 'success'), (65407, 'success')]
+        ahead #65408 file overlap with #65397: None
+        ahead #65407 file overlap with #65397: None
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=256c530729 pr_head@next_add=256c530729 changes before re-add: []
+  -- removal 2026-11-09T19:27:59Z reason=merged group_head=46ce96f5ed added=2026-11-09T19:00:06Z by=jakebailey next_add=None by=None
+
+######## PR #65499 'Fix JSDoc node types' state=MERGED files=11 +102/-33 final_head=cc40e9dd74
+  files: packages/typescript/src/ast/ast.generated.ts, packages/typescript/src/ast/factory.generated.ts, packages/typescript/src/ast/is.generated.ts, packages/typescript/src/ast/visitor.generated.ts, packages/typescript/test/sync/ast.test.ts, tools/scripts/tsc/ast.json, tools/scripts/tsc/generate-ts-ast.ts, tools/scripts/tsc/schema.ts, tsc/internal/ast/ast_generated.go, tsc/internal/ast/utilities.go, tsc/internal/parser/reparser.go
+  -- removal 2026-11-17T21:17:27Z reason=failed_checks group_head=cb66b62936 added=2026-11-17T20:59:08Z by=jakebailey next_add=2026-11-17T21:19:32Z by=jakebailey
+     run 44175056042 failure 2026-11-17T20:59:28Z..2026-11-17T21:17:12Z in-flight ahead: [(64385, 'success')]
+        ahead #64385 file overlap with #65499: None
+     job [failure] package-feed-proxy steps=['Run npm ci --registry=https://packagefeedproxy.microsoft.io/npm/']
+        | npm error code ECONNRESET
+        | npm error network read ECONNRESET
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=cc40e9dd74 pr_head@next_add=cc40e9dd74 changes before re-add: []
+  -- removal 2026-11-17T21:36:35Z reason=merged group_head=10eae76e23 added=2026-11-17T21:19:32Z by=jakebailey next_add=None by=None
+
+######## PR #65562 'Cache homomorphic mapped type constituent instantiations under their re-instantiation key' state=MERGED files=9 +639/-4 final_head=a3a7aaed41
+  files: tsc/internal/checker/checker.go, tsc/testdata/baselines/reference/compiler/declarationEmitUnserializableTypes.types, tsc/testdata/baselines/reference/compiler/homomorphicMappedTypeReinstantiation.symbols, tsc/testdata/baselines/reference/compiler/homomorphicMappedTypeReinstantiation.types, tsc/testdata/baselines/reference/compiler/homomorphicMappedTypeReinstantiationOverlappingParameters.symbols, tsc/testdata/baselines/reference/compiler/homomorphicMappedTypeReinstantiationOverlappingParameters.types, tsc/testdata/tests/cases/compiler/homomorphicMappedTypeReinstantiation.ts, tsc/testdata/tests/cases/compiler/homomorphicMappedTypeReinstantiationLargeUnion.ts, tsc/testdata/tests/cases/compiler/homomorphicMappedTypeReinstantiationOverlappingParameters.ts
+  -- removal 2026-11-19T18:05:55Z reason=failed_checks group_head=4658b88487 added=2026-11-19T17:54:03Z by=RyanCavanaugh next_add=2026-11-19T22:49:51Z by=jakebailey
+     run 44582103893 failure 2026-11-19T17:54:10Z..2026-11-19T18:05:53Z in-flight ahead: []
+     job [failure] go-test steps=['Tests without Node.js']
+        | --- FAIL: TestLocal (1.03s)
+        |     --- FAIL: TestLocal/declarationEmitUnserializableTypes.ts (0.06s)
+        |         --- FAIL: TestLocal/declarationEmitUnserializableTypes.ts/type (0.01s)
+     job [cancelled] test (noembed) steps=[]
+     job [failure] test (ubuntu-latest) steps=['Tests', 'Print baseline diff on failure']
+        | === Failed
+        | Error: The command `/home/runner/work/TypeScript/TypeScript/tools/gotestsum --format-hide-empty-pkg --hide-summary skipped -- ./... --timeout=45m` exited with a non-zero status (1)
+        | Failed tasks: test:tsc
+     job [failure] required steps=['Check required jobs']
+     pr_head@attempt=f095ef4506 pr_head@next_add=a3a7aaed41 changes before re-add: [('commit', '2026-11-19T21:33:22Z', '7c09c29de9', 'Merge main into copilot/report-typescript-bug'), ('commit', '2026-11-19T21:50:52Z', 'a3a7aaed41', 'Update baseline after merging main')]
+     comment 2026-11-19T19:03:22Z jakebailey: This needs a merge from main and baseline reaccept
+  -- removal 2026-11-19T23:06:49Z reason=merged group_head=58fb153dbe added=2026-11-19T22:49:51Z by=jakebailey next_add=None by=None
+
+######## failed/cancelled runs not tied to a failed_checks removal
+  run 40940807282 PR #65012 failure attempt=1 2026-10-29T19:31:10Z..2026-10-29T19:42:27Z ahead=[(64922, 'failure')] removal_for_this_head=[] failed_jobs=['go-test', 'test (noembed)', 'required']
+  run 41074182209 PR #64410 failure attempt=1 2026-10-30T14:43:40Z..2026-10-30T15:12:05Z ahead=[(64871, 'success'), (65050, 'failure'), (64789, 'success'), (65031, 'success')] removal_for_this_head=[] failed_jobs=['lint (ubuntu-latest)', 'go-test-wasm', 'go-test', 'test (noembed)', 'required']
+  run 41078118316 PR #65050 failure attempt=1 2026-10-30T15:09:44Z..2026-10-30T15:37:46Z ahead=[(64410, 'failure'), (64871, 'success')] removal_for_this_head=[] failed_jobs=['test (noembed)', 'go-test-wasm', 'go-test', 'lint (ubuntu-latest)', 'required']
+  run 41078268975 PR #65027 failure attempt=1 2026-10-30T15:10:42Z..2026-10-30T15:37:29Z ahead=[(65050, 'failure'), (64410, 'failure'), (64871, 'success')] removal_for_this_head=[] failed_jobs=['go-test', 'test (noembed)', 'go-test-wasm', 'lint (ubuntu-latest)', 'required']
+  run 41078342887 PR #65024 failure attempt=1 2026-10-30T15:11:10Z..2026-10-30T15:38:58Z ahead=[(65027, 'failure'), (65050, 'failure'), (64410, 'failure'), (64871, 'success')] removal_for_this_head=[] failed_jobs=['go-test-wasm', 'go-test', 'test (noembed)', 'lint (ubuntu-latest)', 'required']
+  run 41888214796 PR #64193 failure attempt=1 2026-11-04T18:32:50Z..2026-11-04T18:53:01Z ahead=[(64910, 'failure'), (64989, 'success')] removal_for_this_head=[] failed_jobs=['format', 'required']
+  run 42673295675 PR #65393 failure attempt=1 2026-11-09T18:21:18Z..2026-11-09T18:48:43Z ahead=[(65397, 'failure'), (65408, 'success'), (65407, 'success')] removal_for_this_head=[] failed_jobs=['required']
+  run 44582836593 PR #65291 failure attempt=1 2026-11-19T17:58:26Z..2026-11-19T18:12:18Z ahead=[(65562, 'failure')] removal_for_this_head=[] failed_jobs=['go-test', 'test (ubuntu-latest)', 'required']

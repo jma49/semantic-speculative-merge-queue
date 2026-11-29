@@ -1,0 +1,2850 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 3345,
+  "db_response_time_ms": 125,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (An analysis of merge conflicts \"and\" resolutions in git-based open source projects) in the title, abstract, or full text",
+   "x_new_oql": "get works with (An analysis of merge conflicts \"and\" resolutions in git-based open source projects) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "An analysis of merge conflicts and resolutions in git-based open source projects",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:An analysis of merge conflicts and resolutions in git-based open source projects&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2804507477",
+   "doi": "https://doi.org/10.1007/s10606-018-9323-3",
+   "title": "An Analysis of Merge Conflicts and Resolutions in Git-Based Open Source Projects",
+   "display_name": "An Analysis of Merge Conflicts and Resolutions in Git-Based Open Source Projects",
+   "alternate_titles": [],
+   "relevance_score": 394.3054,
+   "publication_year": 2018,
+   "publication_date": "2018-05-23",
+   "ids": {
+    "openalex": "https://openalex.org/W2804507477",
+    "doi": "https://doi.org/10.1007/s10606-018-9323-3",
+    "mag": "2804507477"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/s10606-018-9323-3",
+    "doi": "https://doi.org/10.1007/s10606-018-9323-3",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s10606-018-9323-3",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S177586587",
+     "display_name": "Computer Supported Cooperative Work (CSCW)",
+     "issn_l": "0925-9724",
+     "issn": [
+      "0925-9724",
+      "1573-7551"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "abdc-b",
+      "anvur-scientific",
+      "ccf-b",
+      "cwts-core",
+      "dongbi-c",
+      "fnege-4",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computer Supported Cooperative Work (CSCW)",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2804507477"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://hal.science/hal-01917249",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5016822185",
+      "display_name": "Hoai Le Nguyen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2978-5249",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2978-5249"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1294671590",
+       "display_name": "Centre National de la Recherche Scientifique",
+       "ror": "https://ror.org/02feahw73",
+       "country_code": "FR",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1294671590"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I1326498283",
+       "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+       "ror": "https://ror.org/02kvxyf05",
+       "country_code": "FR",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1326498283"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210121838",
+       "display_name": "Laboratoire Lorrain de Recherche en Informatique et ses Applications",
+       "ror": "https://ror.org/02vnf0c38",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I277688954",
+        "https://openalex.org/I4210107720",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I4210159245",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405260335",
+       "display_name": "COAST: Web Scale Trustworthy Collaborative Service Systems",
+       "ror": "https://ror.org/03kdymn35",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I277688954",
+        "https://openalex.org/I4210107720",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I4210127166",
+        "https://openalex.org/I4210159245",
+        "https://openalex.org/I4405260335",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I90183372",
+       "display_name": "Universit\u00e9 de Lorraine",
+       "ror": "https://ror.org/04vfs2w97",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Hoai Le Nguyen",
+     "raw_affiliation_strings": [
+      "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000, Nancy, France",
+      "COAST - Web Scale Trustworthy Collaborative Service Systems (France)"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2978-5249",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000, Nancy, France",
+       "institution_ids": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "raw_affiliation_string": "COAST - Web Scale Trustworthy Collaborative Service Systems (France)",
+       "institution_ids": [
+        "https://openalex.org/I4405260335"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5041714643",
+      "display_name": "Claudia\u2010Lavinia Ignat",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0487-6128",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0487-6128"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1294671590",
+       "display_name": "Centre National de la Recherche Scientifique",
+       "ror": "https://ror.org/02feahw73",
+       "country_code": "FR",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1294671590"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I1326498283",
+       "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+       "ror": "https://ror.org/02kvxyf05",
+       "country_code": "FR",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1326498283"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210121838",
+       "display_name": "Laboratoire Lorrain de Recherche en Informatique et ses Applications",
+       "ror": "https://ror.org/02vnf0c38",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I277688954",
+        "https://openalex.org/I4210107720",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I4210159245",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405260335",
+       "display_name": "COAST: Web Scale Trustworthy Collaborative Service Systems",
+       "ror": "https://ror.org/03kdymn35",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I277688954",
+        "https://openalex.org/I4210107720",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I4210127166",
+        "https://openalex.org/I4210159245",
+        "https://openalex.org/I4405260335",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I90183372",
+       "display_name": "Universit\u00e9 de Lorraine",
+       "ror": "https://ror.org/04vfs2w97",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Claudia-Lavinia Ignat",
+     "raw_affiliation_strings": [
+      "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000, Nancy, France",
+      "COAST - Web Scale Trustworthy Collaborative Service Systems (France)"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000, Nancy, France",
+       "institution_ids": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I1326498283",
+        "https://openalex.org/I4210121838",
+        "https://openalex.org/I90183372"
+       ]
+      },
+      {
+       "raw_affiliation_string": "COAST - Web Scale Trustworthy Collaborative Service Systems (France)",
+       "institution_ids": [
+        "https://openalex.org/I4405260335"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 5,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5016822185"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I1294671590",
+    "https://openalex.org/I1326498283",
+    "https://openalex.org/I4210121838",
+    "https://openalex.org/I4405260335",
+    "https://openalex.org/I90183372"
+   ],
+   "apc_list": {
+    "value": 3190,
+    "currency": "USD",
+    "value_usd": 3190
+   },
+   "apc_paid": null,
+   "fwci": 3.7988,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 41,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.93781721,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 93,
+    "max": 98
+   },
+   "biblio": {
+    "volume": "27",
+    "issue": "3-6",
+    "first_page": "741",
+    "last_page": "765"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.6317999958992004,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.6317999958992004,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.26660001277923584,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11675",
+     "display_name": "Open Source Software Innovations",
+     "score": 0.09889999777078629,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1706",
+      "display_name": "Computer Science Applications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.9819999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/git",
+     "display_name": "Git",
+     "score": 0.8769999742507935
+    },
+    {
+     "id": "https://openalex.org/keywords/version-control",
+     "display_name": "version control",
+     "score": 0.652999997138977
+    },
+    {
+     "id": "https://openalex.org/keywords/open-source-software",
+     "display_name": "open source software",
+     "score": 0.8180000185966492
+    },
+    {
+     "id": "https://openalex.org/keywords/conflict-resolution",
+     "display_name": "conflict resolution",
+     "score": 0.6909999847412109
+    },
+    {
+     "id": "https://openalex.org/keywords/concurrency",
+     "display_name": "concurrency",
+     "score": 0.44999998807907104
+    },
+    {
+     "id": "https://openalex.org/keywords/development-life-cycle",
+     "display_name": "development life cycle",
+     "score": 0.5899999737739563
+    },
+    {
+     "id": "https://openalex.org/keywords/rollback",
+     "display_name": "rollback",
+     "score": 0.5910000205039978
+    },
+    {
+     "id": "https://openalex.org/keywords/collaborative-software-development",
+     "display_name": "collaborative software development",
+     "score": 0.5839999914169312
+    },
+    {
+     "id": "https://openalex.org/keywords/railway-rails",
+     "display_name": "rails",
+     "score": 0.5090000033378601
+    },
+    {
+     "id": "https://openalex.org/keywords/samba",
+     "display_name": "samba",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/linux-kernel",
+     "display_name": "Linux kernel",
+     "score": 0.9760000109672546
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.7193924784660339
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7110364437103271
+    },
+    {
+     "id": "https://openalex.org/C193702766",
+     "wikidata": "https://www.wikidata.org/wiki/Q1414548",
+     "display_name": "Concurrency",
+     "level": 2,
+     "score": 0.5788185596466064
+    },
+    {
+     "id": "https://openalex.org/C174220543",
+     "wikidata": "https://www.wikidata.org/wiki/Q395307",
+     "display_name": "Rollback",
+     "level": 3,
+     "score": 0.4937919080257416
+    },
+    {
+     "id": "https://openalex.org/C3018397939",
+     "wikidata": "https://www.wikidata.org/wiki/Q3644502",
+     "display_name": "Open source",
+     "level": 3,
+     "score": 0.4937773644924164
+    },
+    {
+     "id": "https://openalex.org/C98045186",
+     "wikidata": "https://www.wikidata.org/wiki/Q205663",
+     "display_name": "Process (computing)",
+     "level": 2,
+     "score": 0.4530661702156067
+    },
+    {
+     "id": "https://openalex.org/C84511453",
+     "wikidata": "https://www.wikidata.org/wiki/Q2914952",
+     "display_name": "Concurrency control",
+     "level": 3,
+     "score": 0.43481141328811646
+    },
+    {
+     "id": "https://openalex.org/C2522767166",
+     "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+     "display_name": "Data science",
+     "level": 1,
+     "score": 0.3999215066432953
+    },
+    {
+     "id": "https://openalex.org/C195094911",
+     "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+     "display_name": "Process management",
+     "level": 1,
+     "score": 0.37447524070739746
+    },
+    {
+     "id": "https://openalex.org/C136764020",
+     "wikidata": "https://www.wikidata.org/wiki/Q466",
+     "display_name": "World Wide Web",
+     "level": 1,
+     "score": 0.36335432529449463
+    },
+    {
+     "id": "https://openalex.org/C115903868",
+     "wikidata": "https://www.wikidata.org/wiki/Q80993",
+     "display_name": "Software engineering",
+     "level": 1,
+     "score": 0.3498040437698364
+    },
+    {
+     "id": "https://openalex.org/C120314980",
+     "wikidata": "https://www.wikidata.org/wiki/Q180634",
+     "display_name": "Distributed computing",
+     "level": 1,
+     "score": 0.30310797691345215
+    },
+    {
+     "id": "https://openalex.org/C77088390",
+     "wikidata": "https://www.wikidata.org/wiki/Q8513",
+     "display_name": "Database",
+     "level": 1,
+     "score": 0.2002013623714447
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.18008509278297424
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.17247667908668518
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.1494678556919098
+    },
+    {
+     "id": "https://openalex.org/C75949130",
+     "wikidata": "https://www.wikidata.org/wiki/Q848010",
+     "display_name": "Database transaction",
+     "level": 2,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "doi:10.1007/s10606-018-9323-3",
+     "doi": "https://doi.org/10.1007/s10606-018-9323-3",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s10606-018-9323-3",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S177586587",
+      "display_name": "Computer Supported Cooperative Work (CSCW)",
+      "issn_l": "0925-9724",
+      "issn": [
+       "0925-9724",
+       "1573-7551"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "abdc-b",
+       "anvur-scientific",
+       "ccf-b",
+       "cwts-core",
+       "dongbi-c",
+       "fnege-4",
+       "jufo-3",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computer Supported Cooperative Work (CSCW)",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:HAL:hal-01917249v1",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://hal.science/hal-01917249",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402512",
+      "display_name": "HAL",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4405252976",
+      "host_organization_name": "Centre pour la Communication Scientifique Directe",
+      "host_organization_lineage": [
+       "https://openalex.org/I4405252976"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Computer Supported Cooperative Work, 2018, 27 (3-6), pp.741-765. &#x27E8;10.1007/s10606-018-9323-3&#x27E9;",
+     "raw_type": "info:eu-repo/semantics/article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:HAL:hal-01917249v1",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hal.science/hal-01917249",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405252976",
+     "host_organization_name": "Centre pour la Communication Scientifique Directe",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405252976"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Computer Supported Cooperative Work, 2018, 27 (3-6), pp.741-765. &#x27E8;10.1007/s10606-018-9323-3&#x27E9;",
+    "raw_type": "info:eu-repo/semantics/article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 22,
+   "referenced_works": [
+    "https://openalex.org/W182346126",
+    "https://openalex.org/W1038420441",
+    "https://openalex.org/W1522748430",
+    "https://openalex.org/W1995935241",
+    "https://openalex.org/W1996993752",
+    "https://openalex.org/W2032843080",
+    "https://openalex.org/W2076866478",
+    "https://openalex.org/W2109962300",
+    "https://openalex.org/W2116821290",
+    "https://openalex.org/W2121668868",
+    "https://openalex.org/W2125981604",
+    "https://openalex.org/W2126101048",
+    "https://openalex.org/W2128903497",
+    "https://openalex.org/W2139092060",
+    "https://openalex.org/W2152845748",
+    "https://openalex.org/W2154007683",
+    "https://openalex.org/W2167626029",
+    "https://openalex.org/W2297048691",
+    "https://openalex.org/W2767854151",
+    "https://openalex.org/W3144106047",
+    "https://openalex.org/W6604628081",
+    "https://openalex.org/W7034810336"
+   ],
+   "related_works": [
+    "https://openalex.org/W2781544761",
+    "https://openalex.org/W7098874421",
+    "https://openalex.org/W7120449524",
+    "https://openalex.org/W2971732167",
+    "https://openalex.org/W4392228361",
+    "https://openalex.org/W4296534848",
+    "https://openalex.org/W1996119332",
+    "https://openalex.org/W2890081359",
+    "https://openalex.org/W6930662710",
+    "https://openalex.org/W2125981604"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2804507477",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 8
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 6
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 6
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2018,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-11-23T12:01:36.302904",
+   "created_date": "2018-06-01T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4386805386",
+   "doi": "https://doi.org/10.1016/j.infsof.2023.107332",
+   "title": "Towards accurate recommendations of merge conflicts resolution strategies",
+   "display_name": "Towards accurate recommendations of merge conflicts resolution strategies",
+   "alternate_titles": [],
+   "relevance_score": 61.994133,
+   "publication_year": 2023,
+   "publication_date": "2023-09-16",
+   "ids": {
+    "openalex": "https://openalex.org/W4386805386",
+    "doi": "https://doi.org/10.1016/j.infsof.2023.107332"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1016/j.infsof.2023.107332",
+    "doi": "https://doi.org/10.1016/j.infsof.2023.107332",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.infsof.2023.107332",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S205010575",
+     "display_name": "Information and Software Technology",
+     "issn_l": "0950-5849",
+     "issn": [
+      "0950-5849",
+      "1873-6025"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "ccf-b",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Information and Software Technology",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4386805386"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.2139/ssrn.4327366",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5102784364",
+      "display_name": "Paulo Elias",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8515-621X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8515-621X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161127581",
+       "display_name": "Universidade Federal Fluminense",
+       "ror": "https://ror.org/02rjhbb08",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Paulo Elias",
+     "raw_affiliation_strings": [
+      "Universidade Federal Fluminense, Niter\u00f3i, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-8515-621X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal Fluminense, Niter\u00f3i, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021761918",
+      "display_name": "Heleno de S. Campos",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5541-0021",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5541-0021"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161127581",
+       "display_name": "Universidade Federal Fluminense",
+       "ror": "https://ror.org/02rjhbb08",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Heleno de S. Campos",
+     "raw_affiliation_strings": [
+      "Universidade Federal Fluminense, Niter\u00f3i, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5541-0021",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal Fluminense, Niter\u00f3i, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027399495",
+      "display_name": "Eduardo Ogasawara",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0466-0626",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0466-0626"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I158509141",
+       "display_name": "Federal Center for Technological Education Celso Suckow da Fonseca",
+       "ror": "https://ror.org/03j8tnm47",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I1293487690",
+        "https://openalex.org/I158509141",
+        "https://openalex.org/I2801200668"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Eduardo Ogasawara",
+     "raw_affiliation_strings": [
+      "Centro Federal de Educa\u00e7\u00e3o Tecnol\u00f3gica Celso Suckow da Fonseca (CEFET/RJ), Rio de Janeiro, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0466-0626",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro Federal de Educa\u00e7\u00e3o Tecnol\u00f3gica Celso Suckow da Fonseca (CEFET/RJ), Rio de Janeiro, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I158509141"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5102931782",
+      "display_name": "Leonardo Murta",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5173-1247",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5173-1247"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161127581",
+       "display_name": "Universidade Federal Fluminense",
+       "ror": "https://ror.org/02rjhbb08",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Leonardo Gresta Paulino Murta",
+     "raw_affiliation_strings": [
+      "Universidade Federal Fluminense, Niter\u00f3i, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-5173-1247",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidade Federal Fluminense, Niter\u00f3i, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I161127581"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5102784364"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I161127581"
+   ],
+   "apc_list": {
+    "value": 3350,
+    "currency": "USD",
+    "value_usd": 3350
+   },
+   "apc_paid": null,
+   "fwci": 2.1118,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 16,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.8778165,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 92,
+    "max": 99
+   },
+   "biblio": {
+    "volume": "164",
+    "issue": null,
+    "first_page": "107332",
+    "last_page": "107332"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.9984999895095825,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.00139999995008111,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11675",
+     "display_name": "Open Source Software Innovations",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1706",
+      "display_name": "Computer Science Applications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.9660000205039978
+    },
+    {
+     "id": "https://openalex.org/keywords/conflict-resolution-strategies",
+     "display_name": "conflict resolution strategies",
+     "score": 0.7609999775886536
+    },
+    {
+     "id": "https://openalex.org/keywords/recommender-systems",
+     "display_name": "recommender systems",
+     "score": 0.6740000247955322
+    },
+    {
+     "id": "https://openalex.org/keywords/mestre",
+     "display_name": "Mestre",
+     "score": 0.7170000076293945
+    },
+    {
+     "id": "https://openalex.org/keywords/git",
+     "display_name": "Git",
+     "score": 0.453000009059906
+    },
+    {
+     "id": "https://openalex.org/keywords/version-control",
+     "display_name": "version control",
+     "score": 0.4410000145435333
+    },
+    {
+     "id": "https://openalex.org/keywords/open-source-projects",
+     "display_name": "open source projects",
+     "score": 0.5199999809265137
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.7906883358955383
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7179555892944336
+    },
+    {
+     "id": "https://openalex.org/C21711469",
+     "wikidata": "https://www.wikidata.org/wiki/Q1194317",
+     "display_name": "Conflict resolution",
+     "level": 2,
+     "score": 0.613443911075592
+    },
+    {
+     "id": "https://openalex.org/C124101348",
+     "wikidata": "https://www.wikidata.org/wiki/Q172491",
+     "display_name": "Data mining",
+     "level": 1,
+     "score": 0.4128292500972748
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.40775617957115173
+    },
+    {
+     "id": "https://openalex.org/C119857082",
+     "wikidata": "https://www.wikidata.org/wiki/Q2539",
+     "display_name": "Machine learning",
+     "level": 1,
+     "score": 0.3302454650402069
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.2953261733055115
+    },
+    {
+     "id": "https://openalex.org/C199539241",
+     "wikidata": "https://www.wikidata.org/wiki/Q7748",
+     "display_name": "Law",
+     "level": 1,
+     "score": 0.07955363392829895
+    },
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "doi:10.1016/j.infsof.2023.107332",
+     "doi": "https://doi.org/10.1016/j.infsof.2023.107332",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.infsof.2023.107332",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S205010575",
+      "display_name": "Information and Software Technology",
+      "issn_l": "0950-5849",
+      "issn": [
+       "0950-5849",
+       "1873-6025"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Information and Software Technology",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "doi:10.2139/ssrn.4327366",
+     "doi": "https://doi.org/10.2139/ssrn.4327366",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.2139/ssrn.4327366",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210172589",
+      "display_name": "SSRN Electronic Journal",
+      "issn_l": "1556-5068",
+      "issn": [
+       "1556-5068"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_name": "RELX Group (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.2139/ssrn.4327366",
+    "doi": "https://doi.org/10.2139/ssrn.4327366",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2139/ssrn.4327366",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [
+    {
+     "id": "https://openalex.org/G1331708578",
+     "display_name": null,
+     "funder_award_id": "E\u201026/200.591/2021",
+     "funder_id": "https://openalex.org/F4320322749",
+     "funder_display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro"
+    },
+    {
+     "id": "https://openalex.org/G2472561246",
+     "display_name": null,
+     "funder_award_id": "309631/2021-1",
+     "funder_id": "https://openalex.org/F4320322025",
+     "funder_display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico"
+    },
+    {
+     "id": "https://openalex.org/G5017199544",
+     "display_name": null,
+     "funder_award_id": "E26/010.002285/2019",
+     "funder_id": "https://openalex.org/F4320322749",
+     "funder_display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro"
+    },
+    {
+     "id": "https://openalex.org/G564001178",
+     "display_name": null,
+     "funder_award_id": "E-26/010.101250/2018",
+     "funder_id": "https://openalex.org/F4320322749",
+     "funder_display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro"
+    },
+    {
+     "id": "https://openalex.org/G6286622532",
+     "display_name": null,
+     "funder_award_id": "311955/2020-7",
+     "funder_id": "https://openalex.org/F4320322025",
+     "funder_display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico"
+    },
+    {
+     "id": "https://openalex.org/G7177916376",
+     "display_name": null,
+     "funder_award_id": "E-26/201.304/2021",
+     "funder_id": "https://openalex.org/F4320322749",
+     "funder_display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro"
+    },
+    {
+     "id": "https://openalex.org/G7308432186",
+     "display_name": null,
+     "funder_award_id": "E26/201.038/2021",
+     "funder_id": "https://openalex.org/F4320322749",
+     "funder_display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320322025",
+     "display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+     "ror": "https://ror.org/03swz6y49"
+    },
+    {
+     "id": "https://openalex.org/F4320322749",
+     "display_name": "Funda\u00e7\u00e3o Carlos Chagas Filho de Amparo \u00e0 Pesquisa do Estado do Rio de Janeiro",
+     "ror": "https://ror.org/03kk0s825"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 46,
+   "referenced_works": [
+    "https://openalex.org/W1913262293",
+    "https://openalex.org/W1964962870",
+    "https://openalex.org/W1984575083",
+    "https://openalex.org/W2007267771",
+    "https://openalex.org/W2049134176",
+    "https://openalex.org/W2088946319",
+    "https://openalex.org/W2096800101",
+    "https://openalex.org/W2101234009",
+    "https://openalex.org/W2117162841",
+    "https://openalex.org/W2125981604",
+    "https://openalex.org/W2126101048",
+    "https://openalex.org/W2133215822",
+    "https://openalex.org/W2155951198",
+    "https://openalex.org/W2167626029",
+    "https://openalex.org/W2295598076",
+    "https://openalex.org/W2297048691",
+    "https://openalex.org/W2396912093",
+    "https://openalex.org/W2548378638",
+    "https://openalex.org/W2585240214",
+    "https://openalex.org/W2755680275",
+    "https://openalex.org/W2761459579",
+    "https://openalex.org/W2767854151",
+    "https://openalex.org/W2776762819",
+    "https://openalex.org/W2795143051",
+    "https://openalex.org/W2883343426",
+    "https://openalex.org/W2890081359",
+    "https://openalex.org/W2898225668",
+    "https://openalex.org/W2912237649",
+    "https://openalex.org/W2922062834",
+    "https://openalex.org/W2946767412",
+    "https://openalex.org/W2957211096",
+    "https://openalex.org/W2971732167",
+    "https://openalex.org/W2971805582",
+    "https://openalex.org/W3000437183",
+    "https://openalex.org/W3034221392",
+    "https://openalex.org/W3036538895",
+    "https://openalex.org/W3115619035",
+    "https://openalex.org/W3144106047",
+    "https://openalex.org/W3146893295",
+    "https://openalex.org/W3161853930",
+    "https://openalex.org/W3162620983",
+    "https://openalex.org/W4206814005",
+    "https://openalex.org/W4233909901",
+    "https://openalex.org/W4285490371",
+    "https://openalex.org/W4296534829",
+    "https://openalex.org/W4296938538"
+   ],
+   "related_works": [
+    "https://openalex.org/W4386495954",
+    "https://openalex.org/W2890081359",
+    "https://openalex.org/W4296534829",
+    "https://openalex.org/W4206814005",
+    "https://openalex.org/W4312312843",
+    "https://openalex.org/W4399668119",
+    "https://openalex.org/W4404584331",
+    "https://openalex.org/W3161853930",
+    "https://openalex.org/W4296938538",
+    "https://openalex.org/W3090703383"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386805386",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 10
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-11-26T09:34:50.682384",
+   "created_date": "2023-09-17T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W7120449524",
+   "doi": null,
+   "title": "An analysis of git\u2019s private life and its merge conflicts",
+   "display_name": "An analysis of git\u2019s private life and its merge conflicts",
+   "alternate_titles": [],
+   "relevance_score": 53.38633,
+   "publication_year": 2023,
+   "publication_date": "2023-08-31",
+   "ids": {
+    "openalex": "https://openalex.org/W7120449524"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:repositorio.ufpe.br:123456789/54306",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/54306",
+    "pdf_url": "https://repositorio.ufpe.br/bitstream/123456789/54306/1/DISSERTA%c3%87%c3%83O%20Marcela%20Bandeira%20Cunha.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402641",
+     "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4383465926",
+     "host_organization_name": "LA Referencia",
+     "host_organization_lineage": [
+      "https://openalex.org/I4383465926"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "instacron:UFPE",
+    "raw_type": "info:eu-repo/semantics/masterThesis"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W7120449524"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "dissertation",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://repositorio.ufpe.br/bitstream/123456789/54306/1/DISSERTA%c3%87%c3%83O%20Marcela%20Bandeira%20Cunha.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5145197115",
+      "display_name": "Marcela Bandeira CUNHA",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "CUNHA, Marcela Bandeira",
+     "raw_affiliation_strings": [
+      "Centro de Inform\u00e1tica, Universidade Federal de Pernambuco"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Inform\u00e1tica, Universidade Federal de Pernambuco",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5145197115"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I25112270"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.9247999787330627,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.9247999787330627,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.07339999824762344,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11675",
+     "display_name": "Open Source Software Innovations",
+     "score": 0.0007999999797903001,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1706",
+      "display_name": "Computer Science Applications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.9340000152587891
+    },
+    {
+     "id": "https://openalex.org/keywords/git",
+     "display_name": "Git",
+     "score": 0.8230000138282776
+    },
+    {
+     "id": "https://openalex.org/keywords/local-repository",
+     "display_name": "local repository",
+     "score": 0.6489999890327454
+    },
+    {
+     "id": "https://openalex.org/keywords/code-integration",
+     "display_name": "code integration",
+     "score": 0.5289999842643738
+    },
+    {
+     "id": "https://openalex.org/keywords/collaborative-software-development",
+     "display_name": "collaborative software development",
+     "score": 0.7570000290870667
+    },
+    {
+     "id": "https://openalex.org/keywords/developer-productivity",
+     "display_name": "developer productivity",
+     "score": 0.5649999976158142
+    },
+    {
+     "id": "https://openalex.org/keywords/conflict-frequency",
+     "display_name": "conflict frequency",
+     "score": 0.3149999976158142
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.8253999948501587
+    },
+    {
+     "id": "https://openalex.org/C153180980",
+     "wikidata": "https://www.wikidata.org/wiki/Q19776675",
+     "display_name": "Commit",
+     "level": 2,
+     "score": 0.7427999973297119
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7146000266075134
+    },
+    {
+     "id": "https://openalex.org/C150292731",
+     "wikidata": "https://www.wikidata.org/wiki/Q1342704",
+     "display_name": "Code review",
+     "level": 5,
+     "score": 0.5771999955177307
+    },
+    {
+     "id": "https://openalex.org/C120936955",
+     "wikidata": "https://www.wikidata.org/wiki/Q2155640",
+     "display_name": "Empirical research",
+     "level": 2,
+     "score": 0.5077000260353088
+    },
+    {
+     "id": "https://openalex.org/C2522767166",
+     "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+     "display_name": "Data science",
+     "level": 1,
+     "score": 0.47589999437332153
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.4431999921798706
+    },
+    {
+     "id": "https://openalex.org/C2776760102",
+     "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+     "display_name": "Code (set theory)",
+     "level": 3,
+     "score": 0.42879998683929443
+    },
+    {
+     "id": "https://openalex.org/C38652104",
+     "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+     "display_name": "Computer security",
+     "level": 1,
+     "score": 0.41690000891685486
+    },
+    {
+     "id": "https://openalex.org/C72634772",
+     "wikidata": "https://www.wikidata.org/wiki/Q386824",
+     "display_name": "Data integration",
+     "level": 2,
+     "score": 0.37130001187324524
+    },
+    {
+     "id": "https://openalex.org/C43126263",
+     "wikidata": "https://www.wikidata.org/wiki/Q128751",
+     "display_name": "Source code",
+     "level": 2,
+     "score": 0.3598000109195709
+    },
+    {
+     "id": "https://openalex.org/C185874996",
+     "wikidata": "https://www.wikidata.org/wiki/Q269699",
+     "display_name": "Interdependence",
+     "level": 2,
+     "score": 0.3407999873161316
+    },
+    {
+     "id": "https://openalex.org/C115903868",
+     "wikidata": "https://www.wikidata.org/wiki/Q80993",
+     "display_name": "Software engineering",
+     "level": 1,
+     "score": 0.3368000090122223
+    },
+    {
+     "id": "https://openalex.org/C166052673",
+     "wikidata": "https://www.wikidata.org/wiki/Q83021",
+     "display_name": "Empirical evidence",
+     "level": 2,
+     "score": 0.3206000030040741
+    },
+    {
+     "id": "https://openalex.org/C133237599",
+     "wikidata": "https://www.wikidata.org/wiki/Q2295111",
+     "display_name": "Code smell",
+     "level": 5,
+     "score": 0.31630000472068787
+    },
+    {
+     "id": "https://openalex.org/C199519371",
+     "wikidata": "https://www.wikidata.org/wiki/Q942695",
+     "display_name": "Source lines of code",
+     "level": 3,
+     "score": 0.31040000915527344
+    },
+    {
+     "id": "https://openalex.org/C136764020",
+     "wikidata": "https://www.wikidata.org/wiki/Q466",
+     "display_name": "World Wide Web",
+     "level": 1,
+     "score": 0.30880001187324524
+    },
+    {
+     "id": "https://openalex.org/C2779965156",
+     "wikidata": "https://www.wikidata.org/wiki/Q5227350",
+     "display_name": "Data sharing",
+     "level": 3,
+     "score": 0.2840999960899353
+    },
+    {
+     "id": "https://openalex.org/C56739046",
+     "wikidata": "https://www.wikidata.org/wiki/Q192060",
+     "display_name": "Knowledge management",
+     "level": 1,
+     "score": 0.2639000117778778
+    },
+    {
+     "id": "https://openalex.org/C184356942",
+     "wikidata": "https://www.wikidata.org/wiki/Q830382",
+     "display_name": "Best practice",
+     "level": 2,
+     "score": 0.25760000944137573
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "pmh:oai:repositorio.ufpe.br:123456789/54306",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/54306",
+     "pdf_url": "https://repositorio.ufpe.br/bitstream/123456789/54306/1/DISSERTA%c3%87%c3%83O%20Marcela%20Bandeira%20Cunha.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402641",
+      "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4383465926",
+      "host_organization_name": "LA Referencia",
+      "host_organization_lineage": [
+       "https://openalex.org/I4383465926"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "instacron:UFPE",
+     "raw_type": "info:eu-repo/semantics/masterThesis"
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:repositorio.ufpe.br:123456789/54306",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/54306",
+    "pdf_url": "https://repositorio.ufpe.br/bitstream/123456789/54306/1/DISSERTA%c3%87%c3%83O%20Marcela%20Bandeira%20Cunha.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402641",
+     "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4383465926",
+     "host_organization_name": "LA Referencia",
+     "host_organization_lineage": [
+      "https://openalex.org/I4383465926"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "instacron:UFPE",
+    "raw_type": "info:eu-repo/semantics/masterThesis"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W7120449524.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W7120449524.grobid-xml"
+   },
+   "referenced_works_count": 33,
+   "referenced_works": [
+    "https://openalex.org/W1913262293",
+    "https://openalex.org/W1981796233",
+    "https://openalex.org/W1995969252",
+    "https://openalex.org/W1996993752",
+    "https://openalex.org/W2049134176",
+    "https://openalex.org/W2087160026",
+    "https://openalex.org/W2121668868",
+    "https://openalex.org/W2125981604",
+    "https://openalex.org/W2148025389",
+    "https://openalex.org/W2155951198",
+    "https://openalex.org/W2167626029",
+    "https://openalex.org/W2297048691",
+    "https://openalex.org/W2396912093",
+    "https://openalex.org/W2408634597",
+    "https://openalex.org/W2755680275",
+    "https://openalex.org/W2761459579",
+    "https://openalex.org/W2767854151",
+    "https://openalex.org/W2773906175",
+    "https://openalex.org/W2781544761",
+    "https://openalex.org/W2804507477",
+    "https://openalex.org/W2883343426",
+    "https://openalex.org/W2888688605",
+    "https://openalex.org/W2890081359",
+    "https://openalex.org/W2894732341",
+    "https://openalex.org/W3000085978",
+    "https://openalex.org/W3000437183",
+    "https://openalex.org/W3000457305",
+    "https://openalex.org/W3004836869",
+    "https://openalex.org/W3097717691",
+    "https://openalex.org/W3146893295",
+    "https://openalex.org/W3202010586",
+    "https://openalex.org/W4221045018",
+    "https://openalex.org/W4240966066"
+   ],
+   "related_works": [
+    "https://openalex.org/W4296534848",
+    "https://openalex.org/W2971732167",
+    "https://openalex.org/W2804507477",
+    "https://openalex.org/W7006591235",
+    "https://openalex.org/W7171524654",
+    "https://openalex.org/W7015929319",
+    "https://openalex.org/W2776762819",
+    "https://openalex.org/W2900508109",
+    "https://openalex.org/W4312794465",
+    "https://openalex.org/W3000437183"
+   ],
+   "abstract_inverted_index": {
+    "Collaborative": [
+     0
+    ],
+    "development": [
+     1
+    ],
+    "is": [
+     2,
+     318
+    ],
+    "an": [
+     3,
+     151
+    ],
+    "essential": [
+     4
+    ],
+    "practice": [
+     5
+    ],
+    "for": [
+     6
+    ],
+    "the": [
+     7,
+     32,
+     71,
+     99,
+     107,
+     129,
+     162,
+     195,
+     203,
+     206,
+     283,
+     289,
+     300,
+     307,
+     333,
+     337,
+     353
+    ],
+    "success": [
+     8
+    ],
+    "of": [
+     9,
+     73,
+     101,
+     109,
+     128,
+     165,
+     168,
+     208,
+     302,
+     309,
+     327,
+     336
+    ],
+    "most": [
+     10
+    ],
+    "nontriv-": [
+     11
+    ],
+    "ial": [
+     12
+    ],
+    "software": [
+     13
+    ],
+    "projects.": [
+     14
+    ],
+    "However,": [
+     15,
+     65
+    ],
+    "merge": [
+     16
+    ],
+    "conflicts": [
+     17,
+     38
+    ],
+    "might": [
+     18,
+     122,
+     275
+    ],
+    "occur": [
+     19
+    ],
+    "when": [
+     20
+    ],
+    "a": [
+     21,
+     25,
+     166,
+     295,
+     321,
+     348
+    ],
+    "developer": [
+     22,
+     349
+    ],
+    "integrates,": [
+     23
+    ],
+    "through": [
+     24
+    ],
+    "remote": [
+     26,
+     102,
+     272
+    ],
+    "shared": [
+     27,
+     75,
+     103,
+     273
+    ],
+    "repository,": [
+     28
+    ],
+    "their": [
+     29
+    ],
+    "changes": [
+     30,
+     33
+    ],
+    "with": [
+     31,
+     332
+    ],
+    "from": [
+     34,
+     98,
+     150,
+     161,
+     236
+    ],
+    "other": [
+     35
+    ],
+    "developers.": [
+     36,
+     169,
+     239
+    ],
+    "Such": [
+     37
+    ],
+    "may": [
+     39
+    ],
+    "impair": [
+     40
+    ],
+    "developers\u2019": [
+     41,
+     303
+    ],
+    "productivity": [
+     42
+    ],
+    "and": [
+     43,
+     56,
+     134,
+     197,
+     212,
+     306
+    ],
+    "introduce": [
+     44
+    ],
+    "unexpected": [
+     45
+    ],
+    "defects.": [
+     46
+    ],
+    "Pre-": [
+     47
+    ],
+    "vious": [
+     48
+    ],
+    "empirical": [
+     49,
+     152
+    ],
+    "studies": [
+     50,
+     67,
+     121,
+     268
+    ],
+    "have": [
+     51
+    ],
+    "analyzed": [
+     52
+    ],
+    "such": [
+     53,
+     111
+    ],
+    "conflict": [
+     54,
+     258,
+     278
+    ],
+    "characteristics": [
+     55
+    ],
+    "proposed": [
+     57
+    ],
+    "different": [
+     58,
+     238
+    ],
+    "approaches": [
+     59
+    ],
+    "to": [
+     60,
+     70,
+     106,
+     141,
+     360
+    ],
+    "avoid": [
+     61
+    ],
+    "or": [
+     62
+    ],
+    "resolve": [
+     63
+    ],
+    "them.": [
+     64
+    ],
+    "these": [
+     66,
+     215,
+     226
+    ],
+    "are": [
+     68,
+     95,
+     228,
+     248,
+     330
+    ],
+    "limited": [
+     69
+    ],
+    "analysis": [
+     72
+    ],
+    "code": [
+     74,
+     91,
+     131,
+     211,
+     245,
+     304,
+     351,
+     355
+    ],
+    "in": [
+     76,
+     189,
+     218,
+     261,
+     313
+    ],
+    "public": [
+     77,
+     184
+    ],
+    "repositories.": [
+     78
+    ],
+    "This": [
+     79,
+     170,
+     220,
+     316
+    ],
+    "way": [
+     80,
+     171
+    ],
+    "they": [
+     81
+    ],
+    "ignore": [
+     82
+    ],
+    "local": [
+     83,
+     163,
+     285
+    ],
+    "(developer": [
+     84
+    ],
+    "private)": [
+     85
+    ],
+    "reposi-": [
+     86,
+     185
+    ],
+    "tory": [
+     87,
+     186
+    ],
+    "actions": [
+     88
+    ],
+    "and,": [
+     89
+    ],
+    "consequently,": [
+     90
+    ],
+    "integration": [
+     92,
+     132,
+     176,
+     199,
+     246,
+     277,
+     305,
+     310,
+     356
+    ],
+    "scenarios": [
+     93,
+     133,
+     177,
+     216,
+     247,
+     311
+    ],
+    "that": [
+     94,
+     154,
+     178,
+     243,
+     267,
+     269,
+     346
+    ],
+    "often": [
+     96
+    ],
+    "omitted": [
+     97
+    ],
+    "history": [
+     100,
+     158
+    ],
+    "repositories": [
+     104,
+     164,
+     274
+    ],
+    "due": [
+     105
+    ],
+    "use": [
+     108
+    ],
+    "commands": [
+     110
+    ],
+    "as": [
+     112,
+     188
+    ],
+    "git": [
+     113
+    ],
+    "rebase,": [
+     114
+    ],
+    "which": [
+     115
+    ],
+    "rewrite": [
+     116
+    ],
+    "Git": [
+     117,
+     156,
+     233
+    ],
+    "commit": [
+     118
+    ],
+    "history.": [
+     119
+    ],
+    "These": [
+     120
+    ],
+    "then": [
+     123
+    ],
+    "be": [
+     124,
+     180
+    ],
+    "examining": [
+     125
+    ],
+    "only": [
+     126,
+     271
+    ],
+    "part": [
+     127
+    ],
+    "actual": [
+     130
+    ],
+    "conflicts.": [
+     135,
+     219
+    ],
+    "To": [
+     136
+    ],
+    "assess": [
+     137
+    ],
+    "that,": [
+     138
+    ],
+    "we": [
+     139,
+     172,
+     201,
+     222,
+     344
+    ],
+    "aim": [
+     140
+    ],
+    "shed": [
+     142
+    ],
+    "light": [
+     143
+    ],
+    "on": [
+     144
+    ],
+    "this": [
+     145
+    ],
+    "issue": [
+     146
+    ],
+    "by": [
+     147,
+     182,
+     280,
+     320
+    ],
+    "bringing": [
+     148
+    ],
+    "evidence": [
+     149,
+     265
+    ],
+    "study": [
+     153,
+     341
+    ],
+    "analyzes": [
+     155
+    ],
+    "command": [
+     157
+    ],
+    "data": [
+     159,
+     187,
+     227,
+     279
+    ],
+    "extracted": [
+     160
+    ],
+    "number": [
+     167
+    ],
+    "can": [
+     173,
+     223
+    ],
+    "access": [
+     174
+    ],
+    "hidden": [
+     175,
+     198,
+     244
+    ],
+    "cannot": [
+     179
+    ],
+    "accessed": [
+     181
+    ],
+    "analyzing": [
+     183
+    ],
+    "GitHub": [
+     190
+    ],
+    "based": [
+     191
+    ],
+    "studies.": [
+     192,
+     263
+    ],
+    "After": [
+     193
+    ],
+    "identifying": [
+     194
+    ],
+    "visible": [
+     196,
+     252
+    ],
+    "scenarios,": [
+     200
+    ],
+    "investigate": [
+     202
+    ],
+    "relationship": [
+     204,
+     298,
+     317
+    ],
+    "between": [
+     205,
+     299
+    ],
+    "frequency": [
+     207,
+     301,
+     308,
+     357
+    ],
+    "developers": [
+     209
+    ],
+    "integrating": [
+     210
+    ],
+    "how": [
+     213
+    ],
+    "frequently": [
+     214
+    ],
+    "result": [
+     217
+    ],
+    "way,": [
+     221
+    ],
+    "understand": [
+     224
+    ],
+    "if": [
+     225,
+     347
+    ],
+    "correlated.": [
+     229
+    ],
+    "We": [
+     230,
+     254
+    ],
+    "analyze": [
+     231
+    ],
+    "95": [
+     232
+    ],
+    "reflog": [
+     234
+    ],
+    "files": [
+     235
+    ],
+    "61": [
+     237
+    ],
+    "Our": [
+     240,
+     264
+    ],
+    "results": [
+     241,
+     293
+    ],
+    "indicate": [
+     242,
+     294
+    ],
+    "more": [
+     249
+    ],
+    "frequent": [
+     250
+    ],
+    "than": [
+     251,
+     260
+    ],
+    "ones.": [
+     253
+    ],
+    "also": [
+     255
+    ],
+    "find": [
+     256
+    ],
+    "higher": [
+     257,
+     325
+    ],
+    "rates": [
+     259
+    ],
+    "previous": [
+     262
+    ],
+    "suggests": [
+     266
+    ],
+    "consider": [
+     270
+    ],
+    "miss": [
+     276
+    ],
+    "not": [
+     281
+    ],
+    "considering": [
+     282
+    ],
+    "developer\u2019s": [
+     284
+    ],
+    "repository": [
+     286
+    ],
+    "actions.": [
+     287
+    ],
+    "Regarding": [
+     288
+    ],
+    "correlation": [
+     290,
+     323
+    ],
+    "study,": [
+     291
+    ],
+    "our": [
+     292,
+     340
+    ],
+    "statistically": [
+     296
+    ],
+    "significant": [
+     297
+    ],
+    "resulting": [
+     312
+    ],
+    "con-": [
+     314
+    ],
+    "flicts.": [
+     315
+    ],
+    "represented": [
+     319
+    ],
+    "negative": [
+     322
+    ],
+    "(the": [
+     324
+    ],
+    "values": [
+     326,
+     335
+    ],
+    "one": [
+     328
+    ],
+    "event": [
+     329
+    ],
+    "associated": [
+     331
+    ],
+    "lower": [
+     334
+    ],
+    "other).": [
+     338
+    ],
+    "From": [
+     339
+    ],
+    "sample": [
+     342
+    ],
+    "result,": [
+     343
+    ],
+    "suggest": [
+     345
+    ],
+    "integrates": [
+     350
+    ],
+    "often,": [
+     352
+    ],
+    "failed": [
+     354
+    ],
+    "will": [
+     358
+    ],
+    "tend": [
+     359
+    ],
+    "decrease.": [
+     361
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7120449524",
+   "counts_by_year": [],
+   "updated_date": "2026-11-25T09:40:18.809321",
+   "created_date": "2026-01-10T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=An%20analysis%20of%20merge%20conflicts%20and%20resolutions%20in%20git-based%20open%20source%20projects&per-page=3"
+}

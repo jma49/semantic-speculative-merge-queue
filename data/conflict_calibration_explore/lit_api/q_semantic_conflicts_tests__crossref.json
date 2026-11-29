@@ -1,0 +1,1018 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 883321,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       30
+      ]
+     ],
+     "date-time": "2026-01-30T00:27:17Z",
+     "timestamp": 1769732837411,
+     "version": "3.49.0"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 19,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         7,
+         15
+        ]
+       ],
+       "date-time": "2015-07-15T00:00:00Z",
+       "timestamp": 1436918400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       15
+      ]
+     ]
+    },
+    "DOI": "10.1145/2811237.2811299",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       11,
+       30
+      ]
+     ],
+     "date-time": "2015-11-30T19:03:51Z",
+     "timestamp": 1448910231000
+    },
+    "page": "1-6",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "DeltaImpactFinder"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "given": "Mart\u00edn",
+      "family": "Dias",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "RMoD Inria Lille--Nord Europe --- University of Lille --- CRIStAL, France"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Guillermo",
+      "family": "Polito",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "RMoD Inria Lille--Nord Europe --- University of Lille --- CRIStAL, France"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Damien",
+      "family": "Cassou",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "RMoD Inria Lille--Nord Europe --- University of Lille --- CRIStAL, France"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "St\u00e9phane",
+      "family": "Ducasse",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "RMoD Inria Lille--Nord Europe --- University of Lille --- CRIStAL, France"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       15
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/518900.795271"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1062455.1062534"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "volume-title": "Software Change Impact Analysis",
+      "author": "Bohner Shawn A.",
+      "year": "1996",
+      "unstructured": "Shawn A. Bohner and Robert S. Arnold . Software Change Impact Analysis . IEEE Computer Society Press , 1996 . Shawn A. Bohner and Robert S. Arnold. Software Change Impact Analysis. IEEE Computer Society Press, 1996."
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SANER.2015.7081833"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/METRICS.2005.28"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "INRIA Lille",
+      "author": "Dias Martin",
+      "year": "2014",
+      "unstructured": "Martin Dias , Ver\u00f3nica Uquillas-Gomez , Damien Cassou , and St\u00e9phane Ducasse . Software integration questions: A quantitative survey. Technical report , INRIA Lille , 2014 . Martin Dias, Ver\u00f3nica Uquillas-Gomez, Damien Cassou, and St\u00e9phane Ducasse. Software integration questions: A quantitative survey. Technical report, INRIA Lille, 2014."
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-006-9006-4"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "volume-title": "Dynamic program slicing methods. Information & Software Technology, 40(11--12):647--659",
+      "author": "Korel Bogdan",
+      "year": "1998",
+      "unstructured": "Bogdan Korel and Juergen Rilling . Dynamic program slicing methods. Information & Software Technology, 40(11--12):647--659 , 1998 . Bogdan Korel and Juergen Rilling. Dynamic program slicing methods. Information & Software Technology, 40(11--12):647--659, 1998."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "volume-title": "A survey of code-based change impact analysis techniques. Software Testing, Verification and Reliability, 613--646",
+      "author": "Li Bixin",
+      "year": "2013",
+      "unstructured": "Bixin Li , Xiaobing Sun , Hareton Leung , and Sai Zhang . A survey of code-based change impact analysis techniques. Software Testing, Verification and Reliability, 613--646 , 2013 . Bixin Li, Xiaobing Sun, Hareton Leung, and Sai Zhang. A survey of code-based change impact analysis techniques. Software Testing, Verification and Reliability, 613--646, 2013."
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "volume-title": "Mikhajlov and Emil Sekerinski. A Study of the Fragile Base Class Problem. In Proceedings of the European Conference on Object-Oriented Programming, 355--383",
+      "author": "Leonid",
+      "year": "1998",
+      "unstructured": "Leonid Mikhajlov and Emil Sekerinski. A Study of the Fragile Base Class Problem. In Proceedings of the European Conference on Object-Oriented Programming, 355--383 . Springer-Verlag , 1998 . Leonid Mikhajlov and Emil Sekerinski. A Study of the Fragile Base Class Problem. In Proceedings of the European Conference on Object-Oriented Programming, 355--383. Springer-Verlag, 1998."
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPC.2009.5090023"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1984642.1984645"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/COMPSAC.2010.45"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "volume-title": "Smalltalks'2010",
+      "author": "G\u00f3mez Ver\u00f3nica Uquillas",
+      "year": "2010",
+      "unstructured": "Ver\u00f3nica Uquillas G\u00f3mez , St\u00e9phane Ducasse , and Theo D'Hondt . Meta-models and infrastructure for smalltalk omnipresent history . In Smalltalks'2010 , 2010 . Ver\u00f3nica Uquillas G\u00f3mez, St\u00e9phane Ducasse, and Theo D'Hondt. Meta-models and infrastructure for smalltalk omnipresent history. In Smalltalks'2010, 2010."
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cl.2011.11.001"
+     },
+     {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scico.2014.07.012"
+     },
+     {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.1984.5010248"
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "first-page": "60",
+      "volume-title": "Ripple effect analysis of software maintenance",
+      "author": "Yau Stephen S.",
+      "year": "1978",
+      "unstructured": "Stephen S. Yau , J. S. Collofello , and T. MacGregor . Ripple effect analysis of software maintenance . In The IEEE Computer Society's Second International Computer Software and Applications Conference, pages 60 -- 65 . IEEE Press , 1978 . Stephen S. Yau, J. S. Collofello, and T. MacGregor. Ripple effect analysis of software maintenance. In The IEEE Computer Society's Second International Computer Software and Applications Conference, pages 60--65. IEEE Press, 1978."
+     }
+    ],
+    "event": {
+     "name": "IWST '15: International Workshop On Smalltalk Technologies",
+     "location": "Brescia Italy",
+     "acronym": "IWST '15",
+     "sponsor": [
+      "ESUG",
+      "SIGPLAN ACM Special Interest Group on Programming Languages"
+     ]
+    },
+    "container-title": [
+     "Proceedings of the International Workshop on Smalltalk Technologies"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/2811237.2811299",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/2811237.2811299",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T05:48:49Z",
+     "timestamp": 1750225729000
+    },
+    "score": 26.84455,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/2811237.2811299"
+     }
+    },
+    "subtitle": [
+     "Assessing Semantic Merge Conflicts with Dependency Analysis"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       15
+      ]
+     ]
+    },
+    "references-count": 19,
+    "alternative-id": [
+     "10.1145/2811237.2811299",
+     "10.1145/2811237"
+    ],
+    "URL": "https://doi.org/10.1145/2811237.2811299",
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       15
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2015-07-15",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       13
+      ]
+     ],
+     "date-time": "2026-03-13T04:12:40Z",
+     "timestamp": 1773375160418,
+     "version": "3.50.1"
+    },
+    "reference-count": 47,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         10,
+         2
+        ]
+       ],
+       "date-time": "2023-10-02T00:00:00Z",
+       "timestamp": 1696204800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         10,
+         2
+        ]
+       ],
+       "date-time": "2023-10-02T00:00:00Z",
+       "timestamp": 1696204800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1109/scam59687.2023.00028",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       12,
+       20
+      ]
+     ],
+     "date-time": "2023-12-20T19:19:29Z",
+     "timestamp": 1703099969000
+    },
+    "page": "186-197",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Symbolic Execution to Detect Semantic Merge Conflicts"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Ward",
+      "family": "Muylaert",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Vrije Universiteit Brussel,Software Languages Lab,Brussels,Belgium"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Johannes",
+      "family": "H\u00e4rtel",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Vrije Universiteit Brussel,Software Languages Lab,Brussels,Belgium"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Coen",
+      "family": "De Roover",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Vrije Universiteit Brussel,Software Languages Lab,Brussels,Belgium"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "ref2",
+      "article-title": "Modern information retrieval",
+      "volume": "463",
+      "author": "Baeza-Yates",
+      "year": "2011",
+      "journal-title": "Pearson Education"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-28872-2_22"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09735-4"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3377811.3380344"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/3-540-60578-9_14"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2408776.2408795"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2019.00097"
+     },
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME46990.2020.00026"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CHASE.2009.5071408"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-78800-3_24"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/C-M.1978.218136"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2022.3183955"
+     },
+     {
+      "key": "ref15",
+      "volume-title": "Problem 1: Multiples of 3 or 5",
+      "author": "Euler"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2642937.2642982"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3524842.3527960"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-023-10370-3"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s100090050043"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tse.2022.3215289"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/65979.65980"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2610384.2628053"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/360248.360252"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2000.883028"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2017.40"
+     },
+     {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/scam.2018.00030"
+     },
+     {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-018-9674-x"
+     },
+     {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3377811.3380363"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2884781.2884845"
+     },
+     {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE43902.2021.00077"
+     },
+     {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1390630.1390635"
+     },
+     {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3106237.3106296"
+     },
+     {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1453101.1453131"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1984642.1984645"
+     },
+     {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1987875.1987890"
+     },
+     {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2884781.2884848"
+     },
+     {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2372251.2372305"
+     },
+     {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1083142.1083147"
+     },
+     {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3276535"
+     },
+     {
+      "key": "ref41",
+      "article-title": "Report on the need for and provision of an \u201cideal\u201d information retrieval test collection",
+      "author": "Sp\u00a8arck Jones",
+      "year": "1975"
+     },
+     {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3377813.3381362"
+     },
+     {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3540250.3549163"
+     },
+     {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3551349.3556950"
+     },
+     {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568315"
+     },
+     {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111071"
+     },
+     {
+      "key": "ref47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST46399.2020.00043"
+     }
+    ],
+    "event": {
+     "name": "2023 IEEE 23rd International Working Conference on Source Code Analysis and Manipulation (SCAM)",
+     "location": "Bogot\u00e1, Colombia",
+     "start": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        2
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        3
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2023 IEEE 23rd International Working Conference on Source Code Analysis and Manipulation (SCAM)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/10356389/10356393/10356710.pdf?arnumber=10356710",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       12
+      ]
+     ],
+     "date-time": "2024-01-12T21:31:07Z",
+     "timestamp": 1705095067000
+    },
+    "score": 26.144989,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/10356710/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       2
+      ]
+     ]
+    },
+    "references-count": 47,
+    "URL": "https://doi.org/10.1109/scam59687.2023.00028",
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       11
+      ]
+     ],
+     "date-time": "2024-07-11T11:51:30Z",
+     "timestamp": 1720698690831
+    },
+    "reference-count": 3,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2012,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2012-10-01T00:00:00Z",
+       "timestamp": 1349049600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2013,
+         7,
+         16
+        ]
+       ],
+       "date-time": "2013-07-16T00:00:00Z",
+       "timestamp": 1373932800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 288,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Procedia - Social and Behavioral Sciences"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2012,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.sbspro.2012.10.083",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       1,
+       10
+      ]
+     ],
+     "date-time": "2013-01-10T02:02:43Z",
+     "timestamp": 1357783363000
+    },
+    "page": "68-69",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+     "Semantic Interference in Aging"
+    ],
+    "prefix": "10.1016",
+    "volume": "61",
+    "author": [
+     {
+      "given": "S.",
+      "family": "Cheimariou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Gordon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "reference": [
+     {
+      "key": "10.1016/j.sbspro.2012.10.083_bib0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "464",
+      "DOI": "10.1016/j.cognition.2005.02.006",
+      "article-title": "Cumulative semantic inhibition in picture naming: Experimental and computational studies",
+      "volume": "100",
+      "author": "Howard",
+      "year": "2006",
+      "journal-title": "Cognition"
+     },
+     {
+      "issue": "1",
+      "key": "10.1016/j.sbspro.2012.10.083_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "34",
+      "DOI": "10.1037/0882-7974.8.1.34",
+      "article-title": "Why do semantic priming effects increase in old age?. A meta-analysis",
+      "volume": "8",
+      "author": "Laver",
+      "year": "1993",
+      "journal-title": "Psychology and Aging"
+     },
+     {
+      "issue": "2",
+      "key": "10.1016/j.sbspro.2012.10.083_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "199",
+      "DOI": "10.1016/j.jml.2005.10.002",
+      "article-title": "Semantic interference during blocked-cyclic naming: Evidence from aphasia",
+      "volume": "54",
+      "author": "Schnur",
+      "year": "2006",
+      "journal-title": "Journal of Memory and Language"
+     }
+    ],
+    "container-title": [
+     "Procedia - Social and Behavioral Sciences"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1877042812048318?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1877042812048318?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       19
+      ]
+     ],
+     "date-time": "2018-10-19T11:54:47Z",
+     "timestamp": 1539950087000
+    },
+    "score": 24.42098,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1877042812048318"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2012,
+       10
+      ]
+     ]
+    },
+    "references-count": 3,
+    "alternative-id": [
+     "S1877042812048318"
+    ],
+    "URL": "https://doi.org/10.1016/j.sbspro.2012.10.083",
+    "ISSN": [
+     "1877-0428"
+    ],
+    "issn-type": [
+     {
+      "value": "1877-0428",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       10
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=semantic%20conflicts%20merge%20scenarios%20behavioral%20interference&rows=3"
+}

@@ -1,0 +1,494 @@
+{
+ "exploratory": true,
+ "labels": {
+  "TypeScript": {
+   "64396@2026-11-13T19:53:43Z": [
+    "infra_flake",
+    null,
+    "npm ci ECONNRESET on package-feed-proxy; same head re-queued 2 min later and merged"
+   ],
+   "64410@2026-10-30T15:30:45Z": [
+    "interaction_with_landed",
+    null,
+    "build error: unknown field InlayHints in lsutil.UserPreferences; maintainer: 'needs a merge with main'; fixed by merge + 'Adapt tuple hint tests to flattened user preferences'. Partner not uniquely identified (201 landed commits since merge base)"
+   ],
+   "64910@2026-11-04T18:44:52Z": [
+    "interaction_with_landed",
+    64046,
+    "dprint check: own new file 'Text differed by line endings'; same head passed format on PR CI (2026-10-21); #64046 'Flip files from CRLF to LF' changed .dprint.jsonc 2 h before the attempt; fixed by merge main + fmt"
+   ],
+   "64922@2026-10-29T19:35:58Z": [
+    "interaction_with_landed",
+    64979,
+    "generateTrace baselines added by #64979 lack the emitPrint trace event this PR adds; author: 'benign... synced with main'; fixed by baseline accept"
+   ],
+   "64982@2026-11-03T20:29:22Z": [
+    "infra_flake",
+    null,
+    "npm ci ECONNRESET; same head re-queued 3 min later and merged"
+   ],
+   "64988@2026-11-06T01:51:06Z": [
+    "infra_flake",
+    null,
+    "npm ci ECONNRESET; same head later merged"
+   ],
+   "65050@2026-10-30T15:07:51Z": [
+    "infra_flake",
+    null,
+    "Go module download from proxy storage failed in TestGenerateLocalizations; same head re-queued 2 min later and merged"
+   ],
+   "65397@2026-11-09T18:31:50Z": [
+    "infra_flake",
+    null,
+    "only the 'required' aggregator job failed, no test failure; same head merged on re-queue"
+   ],
+   "65499@2026-11-17T21:17:27Z": [
+    "infra_flake",
+    null,
+    "npm ci ECONNRESET; same head re-queued 2 min later and merged"
+   ],
+   "65562@2026-11-19T18:05:55Z": [
+    "interaction_with_landed",
+    65567,
+    "declarationEmitUnserializableTypes.types baseline mismatch; the only landed commit touching that baseline since the merge base is #65567 (a revert of a declaration-emit change); maintainer: 'needs a merge from main and baseline reaccept'"
+   ]
+  },
+  "cargo": {
+   "17518@2026-11-14T02:44:31Z": [
+    "interaction_with_landed",
+    17691,
+    "snapshot failure in profile_settings::strip_debuginfo_for_build_script_and_proc_macro (test added by #17689/#17691, host-dep strip logic) vs this PR's new dev-profile debug default; reproduced on retry"
+   ],
+   "17518@2026-11-14T02:57:45Z": [
+    "interaction_with_landed",
+    17691,
+    "identical failure on retry with the same head and base; maintainer: 'snapshot need to be blessed again (and rebase onto master)'"
+   ],
+   "17620@2026-11-19T13:55:24Z": [
+    "infra_flake",
+    null,
+    "Windows gnu nightly test failure unrelated to the 2-line target change; author: 'Maybe spurious'"
+   ],
+   "17620@2026-11-20T14:26:53Z": [
+    "infra_flake",
+    null,
+    "different Windows gnu nightly test failure ('failed to run rustc'); same head merged on third attempt"
+   ],
+   "17663@2026-10-30T00:28:39Z": [
+    "base_or_env_breakage",
+    null,
+    "docs-only PR; testsuite fails to compile ('custom attribute panicked') on macOS"
+   ],
+   "17663@2026-10-30T01:19:09Z": [
+    "base_or_env_breakage",
+    null,
+    "same compile failure on a newer base; same head merged 11 h later"
+   ],
+   "17665@2026-11-02T14:52:48Z": [
+    "base_or_env_breakage",
+    null,
+    "https self-signed tests fail on changed TLS error text (runner git/openssl drift) + linkchecker API rate limit; PR rebased"
+   ],
+   "17689@2026-11-10T01:35:14Z": [
+    "infra_flake",
+    null,
+    "run cancelled (attempt 2); same head re-queued 2 min later and merged"
+   ],
+   "17708@2026-11-11T16:55:08Z": [
+    "infra_flake",
+    null,
+    "apt DNS failure resolving ports.ubuntu.com; same head merged"
+   ],
+   "17714@2026-11-12T19:06:33Z": [
+    "interaction_with_landed",
+    17713,
+    "config.schema.json snapshot mismatch on StringOrVec after #17713 ('fix(schema)!: Track the original type for StringOrVec'); maintainer: 'not sure why CI passed before'. Co-occurring toolchain drift (clippy warnings, semver doc test; fixed on master by #17719)"
+   ],
+   "17714@2026-11-12T19:41:49Z": [
+    "interaction_with_landed",
+    17713,
+    "identical failure on retry with the same head and base"
+   ],
+   "17719@2026-11-12T23:01:11Z": [
+    "infra_flake",
+    null,
+    "run cancelled (attempt 2); same head re-queued and merged"
+   ],
+   "17724@2026-11-13T02:04:47Z": [
+    "infra_flake",
+    null,
+    "linkchecker hit unauthenticated GitHub API rate limit"
+   ],
+   "17731@2026-11-13T13:14:02Z": [
+    "unknown",
+    null,
+    "no failed CI run for the group head is visible (only a 15 s successful auxiliary run); same head merged"
+   ],
+   "17736@2026-11-14T14:12:48Z": [
+    "infra_flake",
+    null,
+    "Windows gnu nightly 'failed to run rustc to learn about target-specific information'"
+   ],
+   "17736@2026-11-14T14:42:14Z": [
+    "infra_flake",
+    null,
+    "different Windows gnu nightly failure (fix::non_edition_lint_migration); PR then rebased without content change visible in data"
+   ],
+   "17742@2026-11-15T15:56:48Z": [
+    "infra_flake",
+    null,
+    "linkchecker GitHub API rate limit"
+   ],
+   "17742@2026-11-15T17:25:16Z": [
+    "infra_flake",
+    null,
+    "Windows gnu nightly 'could not compile'; same head merged 2 min later"
+   ],
+   "17806@2026-11-26T15:48:44Z": [
+    "interaction_with_landed",
+    17798,
+    "new test's expected 'Finished' line predates #17798 ('Differentiate levels of debug info', changes that message)"
+   ],
+   "17806@2026-11-26T16:12:19Z": [
+    "interaction_with_landed",
+    17798,
+    "identical failure on retry; maintainer: 'rebase onto master to get snapshot up to date'"
+   ],
+   "17818@2026-11-26T23:15:35Z": [
+    "infra_flake",
+    null,
+    "Windows gnu stack overflow; maintainer: 'windows-gnu stack overflowed again ... requeuing'"
+   ]
+  }
+ },
+ "TypeScript": {
+  "repo": "microsoft/TypeScript",
+  "removal_reasons": {
+   "merged": 203,
+   "failed_checks": 10,
+   "manual": 3,
+   "merge_conflict": 1
+  },
+  "failed_checks_events_by_class": {
+   "infra_flake": 6,
+   "interaction_with_landed": 4
+  },
+  "failed_checks_prs_by_class": {
+   "infra_flake": 6,
+   "interaction_with_landed": 4
+  },
+  "admissions": 216,
+  "distinct_admitted_prs": 202,
+  "admissions_head_time_fallback_to_pr_creation": 0,
+  "interacting_prs": [
+   64410,
+   64910,
+   64922,
+   65562
+  ],
+  "interaction_detail": [
+   {
+    "pr": 64410,
+    "partner": null,
+    "partner_in_untested_set": null,
+    "untested_partners": 195,
+    "share_dir": null,
+    "share_file": null
+   },
+   {
+    "pr": 64910,
+    "partner": 64046,
+    "partner_in_untested_set": true,
+    "untested_partners": 80,
+    "share_dir": true,
+    "share_file": false
+   },
+   {
+    "pr": 64922,
+    "partner": 64979,
+    "partner_in_untested_set": true,
+    "untested_partners": 41,
+    "share_dir": null,
+    "share_file": null
+   },
+   {
+    "pr": 65562,
+    "partner": 65567,
+    "partner_in_untested_set": true,
+    "untested_partners": 20,
+    "share_dir": true,
+    "share_file": true
+   }
+  ],
+  "per_admitted_pr": {
+   "k": 4,
+   "n": 202,
+   "rate": 0.019801980198019802,
+   "cp95": [
+    0.005421093012356104,
+    0.049922205823632326
+   ]
+  },
+  "per_admission_event_rate": {
+   "k": 4,
+   "n": 216
+  },
+  "untested_pairs": 4112,
+  "untested_pairs_per_pr": {
+   "median": 5.0,
+   "mean": 20.356435643564357
+  },
+  "staleness_hours": {
+   "median": 15.016527777799638,
+   "p90": 216.945555555576
+  },
+  "per_untested_pair": {
+   "k": 4,
+   "n": 4112,
+   "rate": 0.0009727626459143969,
+   "poisson95": [
+    0.0002650450811348069,
+    0.002490658724563156
+   ]
+  },
+  "pairs_with_files": 2960,
+  "share_parent_dir": 661,
+  "share_file": 215,
+  "landings_indexed": 539
+ },
+ "cargo": {
+  "repo": "rust-lang/cargo",
+  "removal_reasons": {
+   "merged": 94,
+   "failed_checks": 21,
+   "manual": 1,
+   "checks_timed_out": 1,
+   "merge_conflict": 2
+  },
+  "failed_checks_events_by_class": {
+   "interaction_with_landed": 6,
+   "infra_flake": 11,
+   "base_or_env_breakage": 3,
+   "unknown": 1
+  },
+  "failed_checks_prs_by_class": {
+   "interaction_with_landed": 3,
+   "infra_flake": 8,
+   "base_or_env_breakage": 2,
+   "unknown": 1
+  },
+  "admissions": 120,
+  "distinct_admitted_prs": 95,
+  "admissions_head_time_fallback_to_pr_creation": 4,
+  "interacting_prs": [
+   17518,
+   17714,
+   17806
+  ],
+  "interaction_detail": [
+   {
+    "pr": 17518,
+    "partner": 17691,
+    "partner_in_untested_set": true,
+    "untested_partners": 51,
+    "share_dir": true,
+    "share_file": true
+   },
+   {
+    "pr": 17714,
+    "partner": 17713,
+    "partner_in_untested_set": true,
+    "untested_partners": 2,
+    "share_dir": false,
+    "share_file": false
+   },
+   {
+    "pr": 17806,
+    "partner": 17798,
+    "partner_in_untested_set": true,
+    "untested_partners": 2,
+    "share_dir": true,
+    "share_file": true
+   }
+  ],
+  "per_admitted_pr": {
+   "k": 3,
+   "n": 95,
+   "rate": 0.031578947368421054,
+   "cp95": [
+    0.00656029175015832,
+    0.08952249798690998
+   ]
+  },
+  "per_admission_event_rate": {
+   "k": 6,
+   "n": 120
+  },
+  "untested_pairs": 266,
+  "untested_pairs_per_pr": {
+   "median": 0,
+   "mean": 2.8
+  },
+  "staleness_hours": {
+   "median": 1.467777777754236,
+   "p90": 28.933333333348855
+  },
+  "per_untested_pair": {
+   "k": 3,
+   "n": 266,
+   "rate": 0.011278195488721804,
+   "poisson95": [
+    0.002325835048479701,
+    0.03295967319452003
+   ]
+  },
+  "pairs_with_files": 252,
+  "share_parent_dir": 81,
+  "share_file": 33,
+  "landings_indexed": 282
+ },
+ "pooled_per_untested_pair": {
+  "k": 7,
+  "n": 4378,
+  "rate": 0.0015989036089538603,
+  "poisson95": [
+   0.0006428421771402155,
+   0.0032943525266565504
+  ]
+ },
+ "pooled_per_admitted_pr": {
+  "k": 7,
+  "n": 297,
+  "rate": 0.02356902356902357,
+  "cp95": [
+   0.009527287932996342,
+   0.047956153935447554
+  ]
+ },
+ "inflight_pairs": {
+  "TypeScript": {
+   "distinct_inflight_pairs": 138,
+   "interactions_attributed": 0
+  },
+  "cargo": {
+   "distinct_inflight_pairs": 17,
+   "interactions_attributed": 0
+  }
+ },
+ "mapping_per_pr_moment": {
+  "kubernetes": {
+   "q_source": "pooled TypeScript+Cargo (transported)",
+   "q": 0.02356902356902357,
+   "q_cp95": [
+    0.009527287932996342,
+    0.047956153935447554
+   ],
+   "nominal_cone_overlap": {
+    "f_elig": 0.6853691275167785,
+    "p_point": 0.0004615946644932153,
+    "p_cp95": [
+     0.00018659004960823233,
+     0.0009392117887866737
+    ],
+    "expected_pairs_at_0.005": 38.294999999999995,
+    "expected_pairs_calibrated": 3.5353535353535355
+   },
+   "directory_proxy": {
+    "f_elig": 0.10970917225950783,
+    "p_point": 0.0028836488869115294,
+    "p_cp95": [
+     0.001165655130464479,
+     0.005867392406457694
+    ],
+    "expected_pairs_at_0.005": 6.13,
+    "expected_pairs_calibrated": 3.5353535353535355
+   },
+   "uniform": {
+    "f_elig": 1.0,
+    "p_point": 0.00031636273247011504,
+    "p_cp95": [
+     0.0001278830595033066,
+     0.0006437067642341953
+    ],
+    "expected_pairs_at_0.005": 55.875,
+    "expected_pairs_calibrated": 3.5353535353535355
+   }
+  },
+  "typescript": {
+   "q_source": "TypeScript queue30",
+   "q": 0.019801980198019802,
+   "q_cp95": [
+    0.005421093012356104,
+    0.049922205823632326
+   ],
+   "nominal_cone_overlap": {
+    "f_elig": 0.9239373601789709,
+    "p_point": 0.0002876800997291013,
+    "p_cp95": [
+     7.875679921098457e-05,
+     0.000725262070076983
+    ],
+    "expected_pairs_at_0.005": 51.625,
+    "expected_pairs_calibrated": 2.9702970297029703
+   },
+   "directory_proxy": {
+    "f_elig": 0.2247874720357942,
+    "p_point": 0.0011824430850728386,
+    "p_cp95": [
+     0.00032371176427285655,
+     0.0029810234369207203
+    ],
+    "expected_pairs_at_0.005": 12.560000000000002,
+    "expected_pairs_calibrated": 2.9702970297029703
+   },
+   "uniform": {
+    "f_elig": 1.0,
+    "p_point": 0.0002657983919197289,
+    "p_cp95": [
+     7.276634915914234e-05,
+     0.0006700967224648634
+    ],
+    "expected_pairs_at_0.005": 55.875,
+    "expected_pairs_calibrated": 2.9702970297029703
+   }
+  },
+  "nextjs": {
+   "q_source": "pooled TypeScript+Cargo (transported)",
+   "q": 0.02356902356902357,
+   "q_cp95": [
+    0.009527287932996342,
+    0.047956153935447554
+   ],
+   "nominal_cone_overlap": {
+    "f_elig": 0.5907829977628636,
+    "p_point": 0.0005354973546430681,
+    "p_cp95": [
+     0.0002164636761510832,
+     0.001089582412953216
+    ],
+    "expected_pairs_at_0.005": 33.010000000000005,
+    "expected_pairs_calibrated": 3.5353535353535355
+   },
+   "directory_proxy": {
+    "f_elig": 0.07731543624161073,
+    "p_point": 0.004091844369622148,
+    "p_cp95": [
+     0.0016540430439229762,
+     0.008325721169348535
+    ],
+    "expected_pairs_at_0.005": 4.32,
+    "expected_pairs_calibrated": 3.5353535353535355
+   },
+   "uniform": {
+    "f_elig": 1.0,
+    "p_point": 0.00031636273247011504,
+    "p_cp95": [
+     0.0001278830595033066,
+     0.0006437067642341953
+    ],
+    "expected_pairs_at_0.005": 55.875,
+    "expected_pairs_calibrated": 3.5353535353535355
+   }
+  }
+ }
+}

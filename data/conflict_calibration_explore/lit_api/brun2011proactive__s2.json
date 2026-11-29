@@ -1,0 +1,5 @@
+{
+ "error": "HTTP Error 429: ",
+ "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=Proactive%20detection%20of%20collaboration%20conflicts&limit=3&fields=title,year,venue,authors,externalIds,abstract,tldr,openAccessPdf",
+ "_query_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=Proactive%20detection%20of%20collaboration%20conflicts&limit=3&fields=title,year,venue,authors,externalIds,abstract,tldr,openAccessPdf"
+}

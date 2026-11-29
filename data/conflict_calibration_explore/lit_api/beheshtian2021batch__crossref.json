@@ -1,0 +1,1160 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 142941,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       3
+      ]
+     ],
+     "date-time": "2026-11-03T10:24:13Z",
+     "timestamp": 1793701453211,
+     "version": "4.5.1"
+    },
+    "reference-count": 69,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "8",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2022-08-01T00:00:00Z",
+       "timestamp": 1659312000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100000038",
+      "name": "Natural Sciences and Engineering Research Council of Canada",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "CRDPJ 502012-16"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "CRDPJ 502012-16"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100000038",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IIEEE Trans. Software Eng."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2022,
+       8,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1109/tse.2021.3070269",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       3,
+       31
+      ]
+     ],
+     "date-time": "2021-03-31T19:54:11Z",
+     "timestamp": 1617220451000
+    },
+    "page": "2784-2801",
+    "source": "Crossref",
+    "is-referenced-by-count": 26,
+    "title": [
+     "Software Batch Testing to Save Build Test Resources and to Reduce Feedback Time"
+    ],
+    "prefix": "10.1109",
+    "volume": "48",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-4589-8374",
+      "authenticated-orcid": false,
+      "given": "Mohammad Javad",
+      "family": "Beheshtian",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Department of Computer Science and Software Engineering, Concordia University, Montr&#x00E9;al, QC, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Amir Hossein",
+      "family": "Bavand",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Department of Computer Science and Software Engineering, Concordia University, Montr&#x00E9;al, QC, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1137-4297",
+      "authenticated-orcid": false,
+      "given": "Peter C.",
+      "family": "Rigby",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Department of Computer Science and Software Engineering, Concordia University, Montr&#x00E9;al, QC, Canada"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref1",
+      "article-title": "Replication package",
+      "author": "Beheshtian",
+      "year": "2021"
+     },
+     {
+      "key": "ref2",
+      "article-title": "BatchBuilder GitHub App",
+      "author": "Beheshtian",
+      "year": "2020"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.66"
+     },
+     {
+      "key": "ref4",
+      "volume-title": "Agile Testing: A Practical Guide for Testers and Agile Teams",
+      "author": "Crispin",
+      "year": "2009"
+     },
+     {
+      "key": "ref5",
+      "volume-title": "Continuous Integration: Improving Software Quality and Reducing Risk",
+      "author": "Duvall",
+      "year": "2007"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3338906.3338944"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.13"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.16"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2017.62"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2017.24"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2019.00044"
+     },
+     {
+      "key": "ref13",
+      "article-title": "Successfully merging the work of 1000+ developers [at Shopify]",
+      "author": "Li",
+      "year": "2019"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SCAM.2018.00009"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-24622-0_17"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1214/aoms/1177731363"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1294948.1294954"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2006.23"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10115-007-0114-2"
+     },
+     {
+      "key": "ref20",
+      "article-title": "Ricardo cruz.",
+      "author": "Cruz"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-015-9401-9"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11390-019-1953-5"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MS.2015.50"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CCEM.2015.29"
+     },
+     {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2950290.2983952"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-319-97925-0_33"
+     },
+     {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/stvr.430"
+     },
+     {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tse.2003.1245299"
+     },
+     {
+      "issue": "3",
+      "key": "ref29",
+      "first-page": "135",
+      "article-title": "Dividing strategies for the optimization of a test suite",
+      "volume-title": "Inf. Process. Lett.",
+      "volume": "60",
+      "author": "Chen",
+      "year": "1996"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1108768.1108802"
+     },
+     {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/spe.2263"
+     },
+     {
+      "issue": "5",
+      "key": "ref32",
+      "first-page": "1839",
+      "article-title": "A genetic algorithm for regression test case prioritization using code coverage",
+      "volume": "3",
+      "author": "Kaur",
+      "year": "2011",
+      "journal-title": "Int. J. Comput. Sci. Eng."
+     },
+     {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ECTICon.2015.7207103"
+     },
+     {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CMPSAC.1989.65142"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/compsac.2006.80"
+     },
+     {
+      "key": "ref36",
+      "first-page": "201",
+      "article-title": "A framework for evaluating regression test selection techniques",
+      "volume-title": "Proc. 16th Int. Conf. Softw. Eng.",
+      "author": "Rothermel"
+     },
+     {
+      "key": "ref37",
+      "article-title": "Specification-based regression test selection with risk analysis",
+      "volume-title": "Proc. Conf. Centre Adv. Stud. Collaborative Res.",
+      "author": "Chen"
+     },
+     {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.measurement.2019.107139"
+     },
+     {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3127005.3127006"
+     },
+     {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3106237.3106258"
+     },
+     {
+      "key": "ref41",
+      "article-title": "Test prioritization based on change sensitivity: An industrial case study",
+      "author": "Nguyen",
+      "year": "2014"
+     },
+     {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-319-39083-3_6"
+     },
+     {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2685614"
+     },
+     {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/581339.581357"
+     },
+     {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2635868.2635910"
+     },
+     {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2019.00031"
+     },
+     {
+      "key": "ref47",
+      "first-page": "81",
+      "article-title": "Prioritization of regression tests using singular value decomposition with empirical change records",
+      "volume-title": "Proc. 18th IEEE Int. Symp. Softw. Rel.",
+      "author": "Sherriff"
+     },
+     {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2018.00016"
+     },
+     {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ISSRE.2012.31"
+     },
+     {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1390630.1390641"
+     },
+     {
+      "key": "ref51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST.2019.00038"
+     },
+     {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2011.103"
+     },
+     {
+      "key": "ref53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2014.2322358"
+     },
+     {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2017.2720603"
+     },
+     {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2016.2616306"
+     },
+     {
+      "key": "ref56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2007.70773"
+     },
+     {
+      "key": "ref57",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2012.70"
+     },
+     {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/COMPSAC.2017.65"
+     },
+     {
+      "key": "ref59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/QRS.2015.14"
+     },
+     {
+      "key": "ref60",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.eswa.2019.113085"
+     },
+     {
+      "key": "ref61",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2013.02.009"
+     },
+     {
+      "key": "ref62",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/32.295895"
+     },
+     {
+      "key": "ref63",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2019.00018"
+     },
+     {
+      "key": "ref64",
+      "article-title": "Test bundling and batching optimizations",
+      "volume-title": "Patent App. 16/206,311",
+      "author": "Alexeevich",
+      "year": "2019"
+     },
+     {
+      "key": "ref65",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3141128.3141145"
+     },
+     {
+      "key": "ref66",
+      "article-title": "git-bisect manual page",
+      "year": "2015"
+     },
+     {
+      "key": "ref67",
+      "article-title": "Optimal multi-stage group partition for efficient coronavirus screening",
+      "author": "Gajpal"
+     },
+     {
+      "key": "ref68",
+      "article-title": "A note on double pooling tests",
+      "author": "Broder",
+      "year": "2020"
+     },
+     {
+      "key": "ref69",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1101/2020.04.16.20067603",
+      "article-title": "Increased PCR screening capacity using a multi-replicate pooling scheme",
+      "author": "Viehweger",
+      "year": "2020"
+     },
+     {
+      "key": "ref70",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/jmv.25929"
+     }
+    ],
+    "container-title": [
+     "IEEE Transactions on Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/32/9857502/09392370.pdf?arnumber=9392370",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2024-09-01T04:14:30Z",
+     "timestamp": 1725164070000
+    },
+    "score": 62.191963,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9392370/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       8,
+       1
+      ]
+     ]
+    },
+    "references-count": 69,
+    "journal-issue": {
+     "issue": "8"
+    },
+    "URL": "https://doi.org/10.1109/tse.2021.3070269",
+    "ISSN": [
+     "0098-5589",
+     "1939-3520",
+     "2326-3881"
+    ],
+    "issn-type": [
+     {
+      "value": "0098-5589",
+      "type": "print"
+     },
+     {
+      "value": "1939-3520",
+      "type": "electronic"
+     },
+     {
+      "value": "2326-3881",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       8,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       3
+      ]
+     ],
+     "date-time": "2022-04-03T08:43:42Z",
+     "timestamp": 1648975422319
+    },
+    "posted": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       17
+      ]
+     ]
+    },
+    "reference-count": 0,
+    "publisher": "Morressier",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.26226/morressier.613b5418842293c031b5b5db",
+    "type": "posted-content",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2021-09-22T17:05:00Z",
+     "timestamp": 1632330300000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Mining Historical Test Failures to Dynamically Batch Tests to Save CI Resources"
+    ],
+    "prefix": "10.26226",
+    "author": [
+     {
+      "given": "Bavand",
+      "family": "Amir",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Rigby",
+      "family": "Peter",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "22980",
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2021-09-22T17:05:00Z",
+     "timestamp": 1632330300000
+    },
+    "score": 35.022015,
+    "resource": {
+     "primary": {
+      "URL": "https://www.morressier.com/article/613b5418842293c031b5b5db"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       17
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.26226/morressier.613b5418842293c031b5b5db",
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       17
+      ]
+     ]
+    },
+    "subtype": "other"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       17
+      ]
+     ],
+     "date-time": "2026-07-17T14:59:44Z",
+     "timestamp": 1784300384556,
+     "version": "3.55.0"
+    },
+    "reference-count": 39,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2021-09-01T00:00:00Z",
+       "timestamp": 1630454400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2021-09-01T00:00:00Z",
+       "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2021-09-01T00:00:00Z",
+       "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1109/icsme52107.2021.00026",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       11,
+       24
+      ]
+     ],
+     "date-time": "2021-11-24T20:40:55Z",
+     "timestamp": 1637786455000
+    },
+    "page": "217-226",
+    "source": "Crossref",
+    "is-referenced-by-count": 7,
+    "title": [
+     "Mining Historical Test Failures to Dynamically Batch Tests to Save CI Resources"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Amir Hossein",
+      "family": "Bavand",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Peter C.",
+      "family": "Rigby",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/jmv.25929"
+     },
+     {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2139/ssrn.3591961"
+     },
+     {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597073.2597084"
+     },
+     {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST.2011.38"
+     },
+     {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3092703.3092709"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3180155.3180198"
+     },
+     {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE-SEIP.2017.13"
+     },
+     {
+      "key": "ref36",
+      "year": "2015",
+      "journal-title": "git-bisect manual page"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICST.2009.25"
+     },
+     {
+      "key": "ref34",
+      "first-page": "55",
+      "article-title": "Adaptive batching scheme for realtime data transfers in iot environment",
+      "author": "cho",
+      "year": "0",
+      "journal-title": "Proceedings of the 2017 International Conference on Cloud and Big Data Computing"
+     },
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSR.2017.24"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2010.5609736"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227209"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2017.71"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.133"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-319-97925-0_33"
+     },
+     {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2950290.2983952"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CCEM.2015.29"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MS.2015.50"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2015.66"
+     },
+     {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CMPSAC.1989.65142"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/248233.248262"
+     },
+     {
+      "key": "ref27",
+      "first-page": "14",
+      "volume": "52",
+      "author": "engstr\u00f6m",
+      "year": "2010",
+      "journal-title": "A systematic review on regression test selection techniques"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3338906.3338944"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1214/aoms/1177731363"
+     },
+     {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/COMPSAC.2006.80"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2018.00016"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2021.3070269"
+     },
+     {
+      "key": "ref7",
+      "author": "broder",
+      "year": "2020",
+      "journal-title": "A note on double pooling tests"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2635868.2635910"
+     },
+     {
+      "key": "ref9",
+      "article-title": "Hierarchical group testing for multiple infections",
+      "volume": "73",
+      "author": "peijie",
+      "year": "2016",
+      "journal-title": "Biometrics"
+     },
+     {
+      "key": "ref1",
+      "author": "bavand",
+      "year": "2021",
+      "journal-title": "Replication Package"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2021.3070549"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/32.962562"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2018.00016"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1108768.1108802"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2003.1245299"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/32.536955"
+     },
+     {
+      "key": "ref25",
+      "first-page": "135",
+      "volume": "60",
+      "author": "chen",
+      "year": "1996",
+      "journal-title": "Dividing strategies for the optimization of a test suite"
+     }
+    ],
+    "event": {
+     "name": "2021 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+     "location": "Luxembourg",
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        27
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2021,
+        10,
+        1
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2021 IEEE International Conference on Software Maintenance and Evolution (ICSME)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/9607589/9609104/09609234.pdf?arnumber=9609234",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       5,
+       10
+      ]
+     ],
+     "date-time": "2022-05-10T16:51:49Z",
+     "timestamp": 1652201509000
+    },
+    "score": 34.646442,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9609234/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       9
+      ]
+     ]
+    },
+    "references-count": 39,
+    "URL": "https://doi.org/10.1109/icsme52107.2021.00026",
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       9
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=Software%20batch%20testing%20to%20save%20build%20test%20resources%20and%20to%20reduce%20feedback%20time&rows=3"
+}

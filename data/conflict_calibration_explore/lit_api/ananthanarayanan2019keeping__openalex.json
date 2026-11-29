@@ -1,0 +1,2624 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 290739,
+  "db_response_time_ms": 201,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (Keeping master green at scale) in the title, abstract, or full text",
+   "x_new_oql": "get works with (Keeping master green at scale) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "Keeping master green at scale",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:Keeping master green at scale&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2933249718",
+   "doi": "https://doi.org/10.1145/3302424.3303970",
+   "title": "Keeping Master Green at Scale",
+   "display_name": "Keeping Master Green at Scale",
+   "alternate_titles": [],
+   "relevance_score": 228.64186,
+   "publication_year": 2019,
+   "publication_date": "2019-03-25",
+   "ids": {
+    "openalex": "https://openalex.org/W2933249718",
+    "doi": "https://doi.org/10.1145/3302424.3303970",
+    "mag": "2933249718"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1145/3302424.3303970",
+    "doi": "https://doi.org/10.1145/3302424.3303970",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+    "source": {
+     "id": "https://openalex.org/S4306418317",
+     "display_name": "European Conference on Computer Systems",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4244652618",
+     "display_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+     "relationship": "volume",
+     "link_type": "volume"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2933249718",
+    "https://openalex.org/W4244652618"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031778534",
+      "display_name": "Sundaram Ananthanarayanan",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sundaram Ananthanarayanan",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071587981",
+      "display_name": "Masoud Saeida Ardekani",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8396-3149",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8396-3149"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Masoud Saeida Ardekani",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5069206388",
+      "display_name": "Denis Haenikel",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Denis Haenikel",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5056623034",
+      "display_name": "Balaji Varadarajan",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Balaji Varadarajan",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5086017724",
+      "display_name": "Simon Soriano",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Simon Soriano",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Dhaval Patel",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Dhaval Patel",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5007158460",
+      "display_name": "Ali-Reza Adl-Tabatabai",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2946016260",
+       "display_name": "Uber AI (United States)",
+       "ror": "https://ror.org/05vm0ed18",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ali-Reza Adl-Tabatabai",
+     "raw_affiliation_strings": [
+      "Uber Technologies"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Uber Technologies",
+       "institution_ids": [
+        "https://openalex.org/I2946016260"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I2946016260"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.1924,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 21,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.78424267,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 87,
+    "max": 98
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "15"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10430",
+    "display_name": "Software Engineering Techniques and Practices",
+    "score": 0.864300012588501,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.864300012588501,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.10809999704360962,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12127",
+     "display_name": "Software System Performance and Reliability",
+     "score": 0.021800000220537186,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1705",
+      "display_name": "Computer Networks and Communications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.6449999809265137
+    },
+    {
+     "id": "https://openalex.org/keywords/large-scale-software-development",
+     "display_name": "large-scale software development",
+     "score": 0.49799999594688416
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C153180980",
+     "wikidata": "https://www.wikidata.org/wiki/Q19776675",
+     "display_name": "Commit",
+     "level": 2,
+     "score": 0.8420097827911377
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6702917814254761
+    },
+    {
+     "id": "https://openalex.org/C157764524",
+     "wikidata": "https://www.wikidata.org/wiki/Q1383412",
+     "display_name": "Throughput",
+     "level": 3,
+     "score": 0.6061517596244812
+    },
+    {
+     "id": "https://openalex.org/C51929080",
+     "wikidata": "https://www.wikidata.org/wiki/Q2425187",
+     "display_name": "Codebase",
+     "level": 3,
+     "score": 0.6017841696739197
+    },
+    {
+     "id": "https://openalex.org/C20454292",
+     "wikidata": "https://www.wikidata.org/wiki/Q735523",
+     "display_name": "Master/slave",
+     "level": 2,
+     "score": 0.5756227374076843
+    },
+    {
+     "id": "https://openalex.org/C2776760102",
+     "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+     "display_name": "Code (set theory)",
+     "level": 3,
+     "score": 0.5187221169471741
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.4634295403957367
+    },
+    {
+     "id": "https://openalex.org/C26517878",
+     "wikidata": "https://www.wikidata.org/wiki/Q228039",
+     "display_name": "Key (lock)",
+     "level": 2,
+     "score": 0.4633199870586395
+    },
+    {
+     "id": "https://openalex.org/C14185376",
+     "wikidata": "https://www.wikidata.org/wiki/Q30232",
+     "display_name": "Agile software development",
+     "level": 2,
+     "score": 0.43950676918029785
+    },
+    {
+     "id": "https://openalex.org/C115903868",
+     "wikidata": "https://www.wikidata.org/wiki/Q80993",
+     "display_name": "Software engineering",
+     "level": 1,
+     "score": 0.40336668491363525
+    },
+    {
+     "id": "https://openalex.org/C38652104",
+     "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+     "display_name": "Computer security",
+     "level": 1,
+     "score": 0.3368295729160309
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.2719357907772064
+    },
+    {
+     "id": "https://openalex.org/C77088390",
+     "wikidata": "https://www.wikidata.org/wiki/Q8513",
+     "display_name": "Database",
+     "level": 1,
+     "score": 0.15685033798217773
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.1203475296497345
+    },
+    {
+     "id": "https://openalex.org/C177264268",
+     "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+     "display_name": "Set (abstract data type)",
+     "level": 2,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C555944384",
+     "wikidata": "https://www.wikidata.org/wiki/Q249",
+     "display_name": "Wireless",
+     "level": 2,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1145/3302424.3303970",
+     "doi": "https://doi.org/10.1145/3302424.3303970",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+     "source": {
+      "id": "https://openalex.org/S4306418317",
+      "display_name": "European Conference on Computer Systems",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.1145/3302424.3303970",
+    "doi": "https://doi.org/10.1145/3302424.3303970",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3302424.3303970",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303970",
+    "source": {
+     "id": "https://openalex.org/S4306418317",
+     "display_name": "European Conference on Computer Systems",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the Fourteenth EuroSys Conference 2019",
+    "raw_type": "proceedings-article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2933249718.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2933249718.grobid-xml"
+   },
+   "referenced_works_count": 33,
+   "referenced_works": [
+    "https://openalex.org/W1655956671",
+    "https://openalex.org/W1845494277",
+    "https://openalex.org/W1985896931",
+    "https://openalex.org/W2013409485",
+    "https://openalex.org/W2019817607",
+    "https://openalex.org/W2020538887",
+    "https://openalex.org/W2046368282",
+    "https://openalex.org/W2060440895",
+    "https://openalex.org/W2066787289",
+    "https://openalex.org/W2079027980",
+    "https://openalex.org/W2096800101",
+    "https://openalex.org/W2105691657",
+    "https://openalex.org/W2110026634",
+    "https://openalex.org/W2116821290",
+    "https://openalex.org/W2123511529",
+    "https://openalex.org/W2126166995",
+    "https://openalex.org/W2143426320",
+    "https://openalex.org/W2147386665",
+    "https://openalex.org/W2150874999",
+    "https://openalex.org/W2154007683",
+    "https://openalex.org/W2167626029",
+    "https://openalex.org/W2469513535",
+    "https://openalex.org/W2589663975",
+    "https://openalex.org/W2591823109",
+    "https://openalex.org/W2740675210",
+    "https://openalex.org/W2794497357",
+    "https://openalex.org/W2807713652",
+    "https://openalex.org/W2897352130",
+    "https://openalex.org/W2898817152",
+    "https://openalex.org/W3146893295",
+    "https://openalex.org/W4233319527",
+    "https://openalex.org/W4251803824",
+    "https://openalex.org/W4300810260"
+   ],
+   "related_works": [
+    "https://openalex.org/W2102212651",
+    "https://openalex.org/W7099463388",
+    "https://openalex.org/W3006477540",
+    "https://openalex.org/W7172023563",
+    "https://openalex.org/W1968745662",
+    "https://openalex.org/W2401468146",
+    "https://openalex.org/W6941240023",
+    "https://openalex.org/W2937328785",
+    "https://openalex.org/W6911894594",
+    "https://openalex.org/W3133143587"
+   ],
+   "abstract_inverted_index": {
+    "Giant": [
+     0
+    ],
+    "monolithic": [
+     1,
+     176
+    ],
+    "source-code": [
+     2
+    ],
+    "repositories": [
+     3
+    ],
+    "are": [
+     4
+    ],
+    "one": [
+     5
+    ],
+    "of": [
+     6,
+     10,
+     24,
+     131,
+     171
+    ],
+    "the": [
+     7,
+     11,
+     67,
+     127
+    ],
+    "fundamental": [
+     8
+    ],
+    "pillars": [
+     9
+    ],
+    "back": [
+     12
+    ],
+    "end": [
+     13,
+     112
+    ],
+    "infrastructure": [
+     14
+    ],
+    "in": [
+     15,
+     160
+    ],
+    "large": [
+     16
+    ],
+    "and": [
+     17,
+     31,
+     47,
+     62,
+     89,
+     129,
+     166
+    ],
+    "fast-paced": [
+     18
+    ],
+    "software": [
+     19
+    ],
+    "companies.": [
+     20
+    ],
+    "The": [
+     21
+    ],
+    "sheer": [
+     22
+    ],
+    "volume": [
+     23
+    ],
+    "everyday": [
+     25
+    ],
+    "code": [
+     26,
+     83
+    ],
+    "changes": [
+     27
+    ],
+    "demands": [
+     28
+    ],
+    "a": [
+     29,
+     55,
+     81,
+     93,
+     97,
+     116,
+     164
+    ],
+    "reliable": [
+     30
+    ],
+    "efficient": [
+     32
+    ],
+    "change": [
+     33
+    ],
+    "management": [
+     34
+    ],
+    "system": [
+     35
+    ],
+    "with": [
+     36
+    ],
+    "three": [
+     37
+    ],
+    "uncompromisable": [
+     38
+    ],
+    "key": [
+     39
+    ],
+    "requirements": [
+     40
+    ],
+    "---": [
+     41
+    ],
+    "always": [
+     42,
+     59,
+     136
+    ],
+    "green": [
+     43,
+     137
+    ],
+    "master,": [
+     44
+    ],
+    "high": [
+     45
+    ],
+    "throughput,": [
+     46
+    ],
+    "low": [
+     48
+    ],
+    "commit": [
+     49,
+     84,
+     155
+    ],
+    "turnaround": [
+     50
+    ],
+    "time.": [
+     51
+    ],
+    "Green": [
+     52
+    ],
+    "refers": [
+     53
+    ],
+    "to": [
+     54,
+     76,
+     86,
+     169,
+     174
+    ],
+    "master": [
+     56,
+     73,
+     95,
+     138
+    ],
+    "branch": [
+     57,
+     139
+    ],
+    "that": [
+     58,
+     100,
+     118
+    ],
+    "successfully": [
+     60,
+     151
+    ],
+    "compiles": [
+     61
+    ],
+    "passes": [
+     63
+    ],
+    "all": [
+     64,
+     142
+    ],
+    "build": [
+     65,
+     143
+    ],
+    "steps,": [
+     66
+    ],
+    "opposite": [
+     68
+    ],
+    "being": [
+     69
+    ],
+    "red.": [
+     70
+    ],
+    "A": [
+     71
+    ],
+    "broken": [
+     72
+    ],
+    "(red)": [
+     74
+    ],
+    "leads": [
+     75
+    ],
+    "delayed": [
+     77
+    ],
+    "feature": [
+     78
+    ],
+    "rollouts": [
+     79
+    ],
+    "because": [
+     80
+    ],
+    "faulty": [
+     82
+    ],
+    "needs": [
+     85
+    ],
+    "be": [
+     87,
+     121
+    ],
+    "detected": [
+     88
+    ],
+    "rolled": [
+     90,
+     122
+    ],
+    "backed.": [
+     91
+    ],
+    "Additionally,": [
+     92
+    ],
+    "red": [
+     94
+    ],
+    "has": [
+     96,
+     158
+    ],
+    "cascading": [
+     98
+    ],
+    "effect": [
+     99
+    ],
+    "hampers": [
+     101
+    ],
+    "developer": [
+     102
+    ],
+    "productivity---": [
+     103
+    ],
+    "developers": [
+     104
+    ],
+    "might": [
+     105,
+     111
+    ],
+    "face": [
+     106
+    ],
+    "local": [
+     107
+    ],
+    "test/build": [
+     108
+    ],
+    "failures,": [
+     109
+    ],
+    "or": [
+     110
+    ],
+    "up": [
+     113
+    ],
+    "working": [
+     114
+    ],
+    "on": [
+     115
+    ],
+    "codebase": [
+     117
+    ],
+    "will": [
+     119
+    ],
+    "eventually": [
+     120
+    ],
+    "back.": [
+     123
+    ],
+    "This": [
+     124
+    ],
+    "paper": [
+     125
+    ],
+    "presents": [
+     126
+    ],
+    "design": [
+     128
+    ],
+    "implementation": [
+     130
+    ],
+    "SubmitQueue.": [
+     132
+    ],
+    "It": [
+     133
+    ],
+    "guarantees": [
+     134
+    ],
+    "an": [
+     135
+    ],
+    "at": [
+     140
+    ],
+    "scale:": [
+     141
+    ],
+    "steps": [
+     144
+    ],
+    "(e.g.,": [
+     145
+    ],
+    "compilation,": [
+     146
+    ],
+    "unit": [
+     147
+    ],
+    "tests,": [
+     148
+    ],
+    "UI": [
+     149
+    ],
+    "tests)": [
+     150
+    ],
+    "execute": [
+     152
+    ],
+    "for": [
+     153,
+     162
+    ],
+    "every": [
+     154
+    ],
+    "point.": [
+     156
+    ],
+    "SubmitQueue": [
+     157
+    ],
+    "been": [
+     159
+    ],
+    "production": [
+     161
+    ],
+    "over": [
+     163
+    ],
+    "year,": [
+     165
+    ],
+    "can": [
+     167
+    ],
+    "scale": [
+     168
+    ],
+    "thousands": [
+     170
+    ],
+    "daily": [
+     172
+    ],
+    "commits": [
+     173
+    ],
+    "giant": [
+     175
+    ],
+    "repositories.": [
+     177
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2933249718",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-25T09:40:18.809321",
+   "created_date": "2019-04-11T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2492415203",
+   "doi": "https://doi.org/10.5962/bhl.title.36395",
+   "title": "Bee-keeping / by \"The Times\" bee-master.",
+   "display_name": "Bee-keeping / by \"The Times\" bee-master.",
+   "alternate_titles": [],
+   "relevance_score": 24.168756,
+   "publication_year": 1864,
+   "publication_date": "1864-01-01",
+   "ids": {
+    "openalex": "https://openalex.org/W2492415203",
+    "doi": "https://doi.org/10.5962/bhl.title.36395",
+    "mag": "2492415203"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.5962/bhl.title.36395",
+    "doi": "https://doi.org/10.5962/bhl.title.36395",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5962/bhl.title.36395",
+    "pdf_url": "https://www.biodiversitylibrary.org/itempdf/82150",
+    "source": {
+     "id": "https://openalex.org/S4306402618",
+     "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I103187081",
+     "host_organization_name": "Smithsonian Institution",
+     "host_organization_lineage": [
+      "https://openalex.org/I103187081"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "monograph"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2492415203"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "book",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.biodiversitylibrary.org/itempdf/82150",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5071124840",
+      "display_name": "John H. Cumming",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0080-6437",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0080-6437"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "John Cumming",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5071124840"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 1,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10702",
+    "display_name": "Insect and Arachnid Ecology and Behavior",
+    "score": 0.4796999990940094,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1109",
+     "display_name": "Insect Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10702",
+     "display_name": "Insect and Arachnid Ecology and Behavior",
+     "score": 0.4796999990940094,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1109",
+      "display_name": "Insect Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11641",
+     "display_name": "Insect and Pesticide Research",
+     "score": 0.4066999852657318,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1109",
+      "display_name": "Insect Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11386",
+     "display_name": "Bee Products Chemical Analysis",
+     "score": 0.08139999955892563,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1109",
+      "display_name": "Insect Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/beekeeping",
+     "display_name": "beekeeping",
+     "score": 0.9810000061988831
+    },
+    {
+     "id": "https://openalex.org/keywords/honey-harvesting",
+     "display_name": "honey harvesting",
+     "score": 0.9409999847412109
+    },
+    {
+     "id": "https://openalex.org/keywords/apis-mellifera",
+     "display_name": "Apis mellifera",
+     "score": 0.5559999942779541
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C44872808",
+     "wikidata": "https://www.wikidata.org/wiki/Q169822",
+     "display_name": "Bee pollen",
+     "level": 3,
+     "score": 0.4436037242412567
+    },
+    {
+     "id": "https://openalex.org/C2777907900",
+     "wikidata": "https://www.wikidata.org/wiki/Q102857",
+     "display_name": "Honey bee",
+     "level": 2,
+     "score": 0.42079412937164307
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.3743552565574646
+    },
+    {
+     "id": "https://openalex.org/C90856448",
+     "wikidata": "https://www.wikidata.org/wiki/Q431",
+     "display_name": "Zoology",
+     "level": 1,
+     "score": 0.306013822555542
+    },
+    {
+     "id": "https://openalex.org/C18903297",
+     "wikidata": "https://www.wikidata.org/wiki/Q7150",
+     "display_name": "Ecology",
+     "level": 1,
+     "score": 0.22210294008255005
+    },
+    {
+     "id": "https://openalex.org/C2780618852",
+     "wikidata": "https://www.wikidata.org/wiki/Q79932",
+     "display_name": "Pollen",
+     "level": 2,
+     "score": 0.09129193425178528
+    }
+   ],
+   "mesh": [],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "doi:10.5962/bhl.title.36395",
+     "doi": "https://doi.org/10.5962/bhl.title.36395",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5962/bhl.title.36395",
+     "pdf_url": "https://www.biodiversitylibrary.org/itempdf/82150",
+     "source": {
+      "id": "https://openalex.org/S4306402618",
+      "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I103187081",
+      "host_organization_name": "Smithsonian Institution",
+      "host_organization_lineage": [
+       "https://openalex.org/I103187081"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": null,
+     "raw_type": "monograph"
+    },
+    {
+     "id": "pmh:oai:biodiversitylibrary.org:item/82150",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.biodiversitylibrary.org/item/82150",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402618",
+      "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I103187081",
+      "host_organization_name": "Smithsonian Institution",
+      "host_organization_lineage": [
+       "https://openalex.org/I103187081"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Book"
+    },
+    {
+     "id": "pmh:oai:biodiversitylibrary.org:title/36395",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.biodiversitylibrary.org/bibliography/36395",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402618",
+      "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I103187081",
+      "host_organization_name": "Smithsonian Institution",
+      "host_organization_lineage": [
+       "https://openalex.org/I103187081"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Book"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.5962/bhl.title.36395",
+    "doi": "https://doi.org/10.5962/bhl.title.36395",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5962/bhl.title.36395",
+    "pdf_url": "https://www.biodiversitylibrary.org/itempdf/82150",
+    "source": {
+     "id": "https://openalex.org/S4306402618",
+     "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I103187081",
+     "host_organization_name": "Smithsonian Institution",
+     "host_organization_lineage": [
+      "https://openalex.org/I103187081"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "monograph"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2492415203.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2492415203.grobid-xml"
+   },
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W4250677392",
+    "https://openalex.org/W637950014",
+    "https://openalex.org/W2492154421",
+    "https://openalex.org/W7070928230",
+    "https://openalex.org/W2486029427",
+    "https://openalex.org/W2482397158",
+    "https://openalex.org/W7066075781",
+    "https://openalex.org/W4299580908",
+    "https://openalex.org/W2476757926",
+    "https://openalex.org/W4214582425"
+   ],
+   "abstract_inverted_index": {
+    "follows": [
+     0
+    ],
+    ":": [
+     1
+    ],
+    "-I": [
+     2
+    ],
+    "sent": [
+     3
+    ],
+    "TJie": [
+     4
+    ],
+    "Times": [
+     5
+    ],
+    "an": [
+     6
+    ],
+    "account": [
+     7
+    ],
+    "of": [
+     8,
+     17,
+     25,
+     45,
+     61,
+     65,
+     71,
+     79
+    ],
+    "a": [
+     9
+    ],
+    "very": [
+     10
+    ],
+    "successful": [
+     11
+    ],
+    "honey": [
+     12,
+     47
+    ],
+    "harvest": [
+     13
+    ],
+    "about": [
+     14
+    ],
+    "the": [
+     15,
+     23,
+     28,
+     34,
+     40,
+     69,
+     77,
+     80
+    ],
+    "end": [
+     16
+    ],
+    "July,": [
+     18
+    ],
+    "containing": [
+     19
+    ],
+    "some": [
+     20
+    ],
+    "observations": [
+     21
+    ],
+    "on": [
+     22
+    ],
+    "treatment": [
+     24
+    ],
+    "bees,": [
+     26
+    ],
+    "and": [
+     27,
+     42
+    ],
+    "profits": [
+     29
+    ],
+    "that": [
+     30,
+     85
+    ],
+    "might": [
+     31
+    ],
+    "accrue": [
+     32
+    ],
+    "to": [
+     33,
+     38,
+     54,
+     68
+    ],
+    "cottager": [
+     35
+    ],
+    "were": [
+     36
+    ],
+    "he": [
+     37
+    ],
+    "take": [
+     39
+    ],
+    "right": [
+     41
+    ],
+    "humane": [
+     43
+    ],
+    "way": [
+     44
+    ],
+    "taking": [
+     46
+    ],
+    "from": [
+     48
+    ],
+    "his": [
+     49
+    ],
+    "hives.": [
+     50
+    ],
+    "This": [
+     51
+    ],
+    "communication": [
+     52
+    ],
+    "appears": [
+     53
+    ],
+    "have": [
+     55
+    ],
+    "interested": [
+     56
+    ],
+    "many,": [
+     57
+    ],
+    "for": [
+     58
+    ],
+    "in": [
+     59,
+     75,
+     83
+    ],
+    "consequence": [
+     60
+    ],
+    "it,": [
+     62
+    ],
+    "persons": [
+     63
+    ],
+    "desirous": [
+     64
+    ],
+    "information": [
+     66
+    ],
+    "wrote": [
+     67
+    ],
+    "Editor": [
+     70
+    ],
+    "The": [
+     72
+    ],
+    "Times,": [
+     73
+    ],
+    "requesting": [
+     74
+    ],
+    "confidence": [
+     76
+    ],
+    "name": [
+     78
+    ],
+    "Bee-": [
+     81
+    ],
+    "master,": [
+     82
+    ],
+    "order": [
+     84
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2492415203",
+   "counts_by_year": [],
+   "updated_date": "2026-11-28T09:27:14.034486",
+   "created_date": "2016-08-23T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W388333285",
+   "doi": null,
+   "title": "Raising the Roof: Keeping it Green in the Garden State",
+   "display_name": "Raising the Roof: Keeping it Green in the Garden State",
+   "alternate_titles": [],
+   "relevance_score": 21.783506,
+   "publication_year": 2013,
+   "publication_date": "2013-01-01",
+   "ids": {
+    "openalex": "https://openalex.org/W388333285",
+    "mag": "388333285"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:scholarship.shu.edu:shlj-1057",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://scholarship.shu.edu/shlj/vol37/iss2/9",
+    "pdf_url": "https://scholarship.shu.edu/cgi/viewcontent.cgi?article=1057&context=shlj",
+    "source": {
+     "id": "https://openalex.org/S4306401142",
+     "display_name": "Seton Hall University eRepository (Seton Hall University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I12524447",
+     "host_organization_name": "Seton Hall University",
+     "host_organization_lineage": [
+      "https://openalex.org/I12524447"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Seton Hall Journal of Legislation and Public Policy",
+    "raw_type": "text"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W388333285"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://scholarship.shu.edu/cgi/viewcontent.cgi?article=1057&context=shlj",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5073521342",
+      "display_name": "Christopher Mendenhall",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Christopher Mendenhall",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5073521342"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 1,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 87,
+    "max": 92
+   },
+   "biblio": {
+    "volume": "37",
+    "issue": "2",
+    "first_page": "9",
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10766",
+    "display_name": "Urban Heat Island Mitigation",
+    "score": 0.9580000042915344,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2305",
+     "display_name": "Environmental Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/23",
+     "display_name": "Environmental Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10766",
+     "display_name": "Urban Heat Island Mitigation",
+     "score": 0.9580000042915344,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2305",
+      "display_name": "Environmental Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11119",
+     "display_name": "Urban Stormwater Management Solutions",
+     "score": 0.021299999207258224,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2305",
+      "display_name": "Environmental Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12253",
+     "display_name": "Urban Agriculture and Sustainability",
+     "score": 0.013199999928474426,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3322",
+      "display_name": "Urban Studies"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/green-roofs",
+     "display_name": "green roofs",
+     "score": 1.0
+    },
+    {
+     "id": "https://openalex.org/keywords/new-jersey",
+     "display_name": "New Jersey",
+     "score": 0.6669999957084656
+    },
+    {
+     "id": "https://openalex.org/keywords/water-management",
+     "display_name": "water management",
+     "score": 0.6119999885559082
+    },
+    {
+     "id": "https://openalex.org/keywords/water-quality",
+     "display_name": "water quality",
+     "score": 0.9860000014305115
+    },
+    {
+     "id": "https://openalex.org/keywords/cost-benefit-analysis",
+     "display_name": "cost-benefit analysis",
+     "score": 0.7960000038146973
+    },
+    {
+     "id": "https://openalex.org/keywords/urban-stormwater-runoff",
+     "display_name": "urban stormwater runoff",
+     "score": 0.7089999914169312
+    },
+    {
+     "id": "https://openalex.org/keywords/green-roof-construction",
+     "display_name": "green roof construction",
+     "score": 0.47600001096725464
+    },
+    {
+     "id": "https://openalex.org/keywords/environmental-policy",
+     "display_name": "environmental policy",
+     "score": 0.38999998569488525
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C2780589192",
+     "wikidata": "https://www.wikidata.org/wiki/Q7285140",
+     "display_name": "Raising (metalworking)",
+     "level": 2,
+     "score": 0.9604430198669434
+    },
+    {
+     "id": "https://openalex.org/C2776748203",
+     "wikidata": "https://www.wikidata.org/wiki/Q83180",
+     "display_name": "Roof",
+     "level": 2,
+     "score": 0.7651273012161255
+    },
+    {
+     "id": "https://openalex.org/C48103436",
+     "wikidata": "https://www.wikidata.org/wiki/Q599031",
+     "display_name": "State (computer science)",
+     "level": 2,
+     "score": 0.5114723443984985
+    },
+    {
+     "id": "https://openalex.org/C144133560",
+     "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+     "display_name": "Business",
+     "level": 0,
+     "score": 0.44050851464271545
+    },
+    {
+     "id": "https://openalex.org/C170154142",
+     "wikidata": "https://www.wikidata.org/wiki/Q150737",
+     "display_name": "Architectural engineering",
+     "level": 1,
+     "score": 0.3323267102241516
+    },
+    {
+     "id": "https://openalex.org/C205649164",
+     "wikidata": "https://www.wikidata.org/wiki/Q1071",
+     "display_name": "Geography",
+     "level": 0,
+     "score": 0.20699405670166016
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.16760775446891785
+    },
+    {
+     "id": "https://openalex.org/C166957645",
+     "wikidata": "https://www.wikidata.org/wiki/Q23498",
+     "display_name": "Archaeology",
+     "level": 1,
+     "score": 0.13983434438705444
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.12374550104141235
+    },
+    {
+     "id": "https://openalex.org/C78519656",
+     "wikidata": "https://www.wikidata.org/wiki/Q101333",
+     "display_name": "Mechanical engineering",
+     "level": 1,
+     "score": 0.06146612763404846
+    },
+    {
+     "id": "https://openalex.org/C11413529",
+     "wikidata": "https://www.wikidata.org/wiki/Q8366",
+     "display_name": "Algorithm",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "pmh:oai:scholarship.shu.edu:shlj-1057",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://scholarship.shu.edu/shlj/vol37/iss2/9",
+     "pdf_url": "https://scholarship.shu.edu/cgi/viewcontent.cgi?article=1057&context=shlj",
+     "source": {
+      "id": "https://openalex.org/S4306401142",
+      "display_name": "Seton Hall University eRepository (Seton Hall University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I12524447",
+      "host_organization_name": "Seton Hall University",
+      "host_organization_lineage": [
+       "https://openalex.org/I12524447"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Seton Hall Journal of Legislation and Public Policy",
+     "raw_type": "text"
+    },
+    {
+     "id": "mag:388333285",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://scholarship.shu.edu/cgi/viewcontent.cgi?article=1057&context=shlj",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764790414",
+      "display_name": "Seton Hall legislative journal",
+      "issn_l": "0361-8951",
+      "issn": [
+       "0361-8951"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Seton Hall legislative journal",
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:scholarship.shu.edu:shlj-1057",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://scholarship.shu.edu/shlj/vol37/iss2/9",
+    "pdf_url": "https://scholarship.shu.edu/cgi/viewcontent.cgi?article=1057&context=shlj",
+    "source": {
+     "id": "https://openalex.org/S4306401142",
+     "display_name": "Seton Hall University eRepository (Seton Hall University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I12524447",
+     "host_organization_name": "Seton Hall University",
+     "host_organization_lineage": [
+      "https://openalex.org/I12524447"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Seton Hall Journal of Legislation and Public Policy",
+    "raw_type": "text"
+   },
+   "sustainable_development_goals": [
+    {
+     "display_name": "Climate action",
+     "id": "https://metadata.un.org/sdg/13",
+     "score": 0.821399986743927
+    },
+    {
+     "display_name": "Sustainable cities and communities",
+     "id": "https://metadata.un.org/sdg/11",
+     "score": 0.7250000238418579
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W388333285.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W388333285.grobid-xml"
+   },
+   "referenced_works_count": 2,
+   "referenced_works": [
+    "https://openalex.org/W2044193894",
+    "https://openalex.org/W4231736634"
+   ],
+   "related_works": [
+    "https://openalex.org/W2970685989",
+    "https://openalex.org/W2537148038",
+    "https://openalex.org/W6982087751",
+    "https://openalex.org/W2092041795",
+    "https://openalex.org/W185440938",
+    "https://openalex.org/W7019333870",
+    "https://openalex.org/W2379970917",
+    "https://openalex.org/W2735547641",
+    "https://openalex.org/W15643143",
+    "https://openalex.org/W1650181101"
+   ],
+   "abstract_inverted_index": {
+    "water": [
+     0,
+     3
+    ],
+    "management": [
+     1
+    ],
+    "and": [
+     2,
+     8,
+     15,
+     31,
+     55,
+     77,
+     90,
+     104,
+     120
+    ],
+    "quality.Part": [
+     4
+    ],
+    "II": [
+     5
+    ],
+    "summarizes": [
+     6
+    ],
+    "past": [
+     7
+    ],
+    "current": [
+     9
+    ],
+    "green": [
+     10,
+     22,
+     74,
+     83,
+     93,
+     112,
+     125
+    ],
+    "roof": [
+     11,
+     23,
+     75,
+     84,
+     94,
+     113,
+     126
+    ],
+    "legislation": [
+     12,
+     127
+    ],
+    "in": [
+     13,
+     25,
+     39,
+     128
+    ],
+    "cities": [
+     14
+    ],
+    "countries": [
+     16
+    ],
+    "throughout": [
+     17
+    ],
+    "the": [
+     18,
+     35,
+     40,
+     49,
+     59,
+     62,
+     67,
+     88,
+     107,
+     110,
+     122
+    ],
+    "world.The": [
+     19
+    ],
+    "discussion": [
+     20,
+     47
+    ],
+    "includes": [
+     21,
+     45,
+     78
+    ],
+    "laws": [
+     24
+    ],
+    "Chicago,": [
+     26
+    ],
+    "Seattle,": [
+     27
+    ],
+    "New": [
+     28,
+     41,
+     98,
+     129
+    ],
+    "York,": [
+     29
+    ],
+    "Germany,": [
+     30
+    ],
+    "Canada.Part": [
+     32
+    ],
+    "III": [
+     33
+    ],
+    "introduces": [
+     34
+    ],
+    "bills": [
+     36
+    ],
+    "currently": [
+     37
+    ],
+    "pending": [
+     38,
+     111
+    ],
+    "Jersey": [
+     42,
+     99
+    ],
+    "legislature.This": [
+     43
+    ],
+    "section": [
+     44
+    ],
+    "a": [
+     46,
+     79
+    ],
+    "of": [
+     48,
+     52,
+     73,
+     82,
+     87,
+     92,
+     109,
+     124,
+     137
+    ],
+    "potential": [
+     50
+    ],
+    "drawbacks": [
+     51
+    ],
+    "each": [
+     53
+    ],
+    "bill": [
+     54
+    ],
+    "speculates": [
+     56
+    ],
+    "as": [
+     57
+    ],
+    "to": [
+     58,
+     65
+    ],
+    "reasons": [
+     60
+    ],
+    "behind": [
+     61
+    ],
+    "legislature's": [
+     63
+    ],
+    "reluctance": [
+     64
+    ],
+    "enact": [
+     66
+    ],
+    "legislation.Part": [
+     68,
+     114
+    ],
+    "IV": [
+     69
+    ],
+    "reviews": [
+     70
+    ],
+    "recent": [
+     71
+    ],
+    "studies": [
+     72
+    ],
+    "technology,": [
+     76
+    ],
+    "cost-benefit": [
+     80
+    ],
+    "analysis": [
+     81,
+     86
+    ],
+    "implementation.An": [
+     85
+    ],
+    "advantages": [
+     89
+    ],
+    "disadvantages": [
+     91
+    ],
+    "construction": [
+     95
+    ],
+    "confirms": [
+     96
+    ],
+    "that": [
+     97
+    ],
+    "would": [
+     100
+    ],
+    "benefit": [
+     101
+    ],
+    "both": [
+     102
+    ],
+    "economically": [
+     103
+    ],
+    "environmentally": [
+     105
+    ],
+    "from": [
+     106
+    ],
+    "passage": [
+     108,
+     123
+    ],
+    "V": [
+     115
+    ],
+    "discusses": [
+     116
+    ],
+    "other": [
+     117
+    ],
+    "arguments": [
+     118
+    ],
+    "for": [
+     119
+    ],
+    "against": [
+     121
+    ],
+    "Jersey.9": [
+     130
+    ],
+    "Vegetation": [
+     131
+    ],
+    "is": [
+     132
+    ],
+    "then": [
+     133
+    ],
+    "planted": [
+     134
+    ],
+    "on": [
+     135
+    ],
+    "top": [
+     136
+    ],
+    "this": [
+     138
+    ],
+    "growing": [
+     139
+    ],
+    "medium.": [
+     140
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W388333285",
+   "counts_by_year": [
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-16T12:05:36.265796",
+   "created_date": "2016-06-24T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=Keeping%20master%20green%20at%20scale&per-page=3"
+}

@@ -1,0 +1,1100 @@
+{
+ "id": "https://openalex.org/W4415746174",
+ "doi": "https://doi.org/10.1109/icsme64153.2025.00057",
+ "title": "Improving Merge Pipeline Throughput in Continuous Integration via Pull Request Prioritization",
+ "display_name": "Improving Merge Pipeline Throughput in Continuous Integration via Pull Request Prioritization",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-09-07",
+ "ids": {
+  "openalex": "https://openalex.org/W4415746174",
+  "doi": "https://doi.org/10.1109/icsme64153.2025.00057",
+  "arxiv": "https://arxiv.org/abs/2508.08342"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/icsme64153.2025.00057",
+  "doi": "https://doi.org/10.1109/icsme64153.2025.00057",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/icsme64153.2025.00057",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210174939",
+   "display_name": "IEEE International Conference on Software Maintenance (ICSM)",
+   "issn_l": "1063-6773",
+   "issn": [
+    "1063-6773",
+    "2576-3148"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2025 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4415743813",
+   "display_name": "2025 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4415746174",
+  "https://openalex.org/W4415743813"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "crossref",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://arxiv.org/pdf/2508.08342",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5115997598",
+    "display_name": "Maximilian Jungwirth",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0003-7061-8391",
+    "observed_orcids": [
+     "https://orcid.org/0009-0003-7061-8391"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1283382300",
+     "display_name": "BMW (Germany)",
+     "ror": "https://ror.org/05vs9tj88",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210156768",
+     "display_name": "BMW Group (Germany)",
+     "ror": "https://ror.org/044kkbh92",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Maximilian Jungwirth",
+   "raw_affiliation_strings": [
+    "BMW Group,Munich,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "BMW Group,Munich,Germany",
+     "institution_ids": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009504242",
+    "display_name": "Martin Gr\u016fber",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0447-1224",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0447-1224"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1283382300",
+     "display_name": "BMW (Germany)",
+     "ror": "https://ror.org/05vs9tj88",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210156768",
+     "display_name": "BMW Group (Germany)",
+     "ror": "https://ror.org/044kkbh92",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Gruber",
+   "raw_affiliation_strings": [
+    "BMW Group,Munich,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "BMW Group,Munich,Germany",
+     "institution_ids": [
+      "https://openalex.org/I1283382300",
+      "https://openalex.org/I4210156768"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5141046613",
+    "display_name": "Gordon Fraser",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I186354981",
+     "display_name": "University of Passau",
+     "ror": "https://ror.org/05ydjnb78",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I186354981"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Gordon Fraser",
+   "raw_affiliation_strings": [
+    "University of Passau,Munich,Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Passau,Munich,Germany",
+     "institution_ids": [
+      "https://openalex.org/I186354981"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 1.2188,
+ "has_fulltext": true,
+ "cited_by_count": 4,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.8361456,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 96,
+  "max": 97
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "565",
+  "last_page": "575"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10430",
+  "display_name": "Software Engineering Techniques and Practices",
+  "score": 0.8901000022888184,
+  "subfield": {
+   "id": "https://openalex.org/subfields/1710",
+   "display_name": "Information Systems"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/17",
+   "display_name": "Computer Science"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10430",
+   "display_name": "Software Engineering Techniques and Practices",
+   "score": 0.8901000022888184,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10260",
+   "display_name": "Software Engineering Research",
+   "score": 0.10649999976158142,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12127",
+   "display_name": "Software System Performance and Reliability",
+   "score": 0.002899999963119626,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/continuous-integration",
+   "display_name": "continuous integration",
+   "score": 0.9649999737739563
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.7490000128746033
+  },
+  {
+   "id": "https://openalex.org/C197129107",
+   "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+   "display_name": "Merge (version control)",
+   "level": 2,
+   "score": 0.7075999975204468
+  },
+  {
+   "id": "https://openalex.org/C175309249",
+   "wikidata": "https://www.wikidata.org/wiki/Q725864",
+   "display_name": "Pipeline transport",
+   "level": 2,
+   "score": 0.6557000279426575
+  },
+  {
+   "id": "https://openalex.org/C2777615720",
+   "wikidata": "https://www.wikidata.org/wiki/Q11888847",
+   "display_name": "Prioritization",
+   "level": 2,
+   "score": 0.5724999904632568
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.5407000184059143
+  },
+  {
+   "id": "https://openalex.org/C120314980",
+   "wikidata": "https://www.wikidata.org/wiki/Q180634",
+   "display_name": "Distributed computing",
+   "level": 1,
+   "score": 0.4648999869823456
+  },
+  {
+   "id": "https://openalex.org/C188198153",
+   "wikidata": "https://www.wikidata.org/wiki/Q1613840",
+   "display_name": "Limiting",
+   "level": 2,
+   "score": 0.4440000057220459
+  },
+  {
+   "id": "https://openalex.org/C124101348",
+   "wikidata": "https://www.wikidata.org/wiki/Q172491",
+   "display_name": "Data mining",
+   "level": 1,
+   "score": 0.41510000824928284
+  },
+  {
+   "id": "https://openalex.org/C48044578",
+   "wikidata": "https://www.wikidata.org/wiki/Q727490",
+   "display_name": "Scalability",
+   "level": 2,
+   "score": 0.38429999351501465
+  },
+  {
+   "id": "https://openalex.org/C105339364",
+   "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+   "display_name": "Software deployment",
+   "level": 2,
+   "score": 0.37929999828338623
+  },
+  {
+   "id": "https://openalex.org/C27158222",
+   "wikidata": "https://www.wikidata.org/wiki/Q5532422",
+   "display_name": "Generalizability theory",
+   "level": 2,
+   "score": 0.33469998836517334
+  },
+  {
+   "id": "https://openalex.org/C140086265",
+   "wikidata": "https://www.wikidata.org/wiki/Q11341754",
+   "display_name": "Merge algorithm",
+   "level": 4,
+   "score": 0.27219998836517334
+  },
+  {
+   "id": "https://openalex.org/C149091818",
+   "wikidata": "https://www.wikidata.org/wiki/Q2429814",
+   "display_name": "Software system",
+   "level": 3,
+   "score": 0.2669999897480011
+  },
+  {
+   "id": "https://openalex.org/C529173508",
+   "wikidata": "https://www.wikidata.org/wiki/Q638608",
+   "display_name": "Software development",
+   "level": 3,
+   "score": 0.2648000121116638
+  },
+  {
+   "id": "https://openalex.org/C115903868",
+   "wikidata": "https://www.wikidata.org/wiki/Q80993",
+   "display_name": "Software engineering",
+   "level": 1,
+   "score": 0.2646999955177307
+  },
+  {
+   "id": "https://openalex.org/C79403827",
+   "wikidata": "https://www.wikidata.org/wiki/Q3988",
+   "display_name": "Real-time computing",
+   "level": 1,
+   "score": 0.2574000060558319
+  },
+  {
+   "id": "https://openalex.org/C121704057",
+   "wikidata": "https://www.wikidata.org/wiki/Q352070",
+   "display_name": "Collision",
+   "level": 2,
+   "score": 0.25380000472068787
+  },
+  {
+   "id": "https://openalex.org/C117447612",
+   "wikidata": "https://www.wikidata.org/wiki/Q1412670",
+   "display_name": "Software quality",
+   "level": 4,
+   "score": 0.25290000438690186
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1109/icsme64153.2025.00057",
+   "doi": "https://doi.org/10.1109/icsme64153.2025.00057",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/icsme64153.2025.00057",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210174939",
+    "display_name": "IEEE International Conference on Software Maintenance (ICSM)",
+    "issn_l": "1063-6773",
+    "issn": [
+     "1063-6773",
+     "2576-3148"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+   "raw_type": "proceedings-article"
+  },
+  {
+   "id": "pmh:oai:arXiv.org:2508.08342",
+   "doi": "https://doi.org/10.48550/arxiv.2508.08342",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2508.08342",
+   "pdf_url": "https://arxiv.org/pdf/2508.08342",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:arXiv.org:2508.08342",
+  "doi": "https://doi.org/10.48550/arxiv.2508.08342",
+  "is_oa": true,
+  "landing_page_url": "http://arxiv.org/abs/2508.08342",
+  "pdf_url": "https://arxiv.org/pdf/2508.08342",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 0.4943999946117401
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4415746174.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4415746174.grobid-xml"
+ },
+ "referenced_works_count": 27,
+ "referenced_works": [
+  "https://openalex.org/W1965335252",
+  "https://openalex.org/W2095354281",
+  "https://openalex.org/W2101728371",
+  "https://openalex.org/W2146338950",
+  "https://openalex.org/W2295598076",
+  "https://openalex.org/W2469513535",
+  "https://openalex.org/W2604254957",
+  "https://openalex.org/W2726948491",
+  "https://openalex.org/W2772064075",
+  "https://openalex.org/W2882319491",
+  "https://openalex.org/W2897352130",
+  "https://openalex.org/W2898124301",
+  "https://openalex.org/W2933249718",
+  "https://openalex.org/W3001461005",
+  "https://openalex.org/W3059397974",
+  "https://openalex.org/W3091592993",
+  "https://openalex.org/W3124882526",
+  "https://openalex.org/W4233415207",
+  "https://openalex.org/W4236586490",
+  "https://openalex.org/W4256561644",
+  "https://openalex.org/W4311349067",
+  "https://openalex.org/W4400582991",
+  "https://openalex.org/W4402050968",
+  "https://openalex.org/W4403799501",
+  "https://openalex.org/W4409495245",
+  "https://openalex.org/W4410537740",
+  "https://openalex.org/W4413349716"
+ ],
+ "related_works": [
+  "https://openalex.org/W7168500273",
+  "https://openalex.org/W4226254681",
+  "https://openalex.org/W2793878264",
+  "https://openalex.org/W2884905421",
+  "https://openalex.org/W7126014672",
+  "https://openalex.org/W908730347",
+  "https://openalex.org/W4406559376",
+  "https://openalex.org/W3111440463",
+  "https://openalex.org/W4403212818",
+  "https://openalex.org/W4382771527"
+ ],
+ "abstract_inverted_index": {
+  "Integrating": [
+   0
+  ],
+  "changes": [
+   1,
+   54
+  ],
+  "into": [
+   2,
+   184
+  ],
+  "large": [
+   3
+  ],
+  "monolithic": [
+   4
+  ],
+  "software": [
+   5,
+   13,
+   50
+  ],
+  "repositories": [
+   6
+  ],
+  "is": [
+   7,
+   64,
+   173
+  ],
+  "a": [
+   8,
+   149
+  ],
+  "critical": [
+   9
+  ],
+  "step": [
+   10
+  ],
+  "in": [
+   11,
+   101,
+   125
+  ],
+  "modern": [
+   12
+  ],
+  "development": [
+   14,
+   33
+  ],
+  "that": [
+   15,
+   48,
+   68,
+   154
+  ],
+  "substantially": [
+   16
+  ],
+  "impacts": [
+   17
+  ],
+  "the": [
+   18,
+   23,
+   26,
+   29,
+   37,
+   40,
+   53,
+   59,
+   73,
+   97,
+   120,
+   126,
+   176
+  ],
+  "speed": [
+   19
+  ],
+  "of": [
+   20,
+   25,
+   32,
+   39,
+   75,
+   99,
+   122
+  ],
+  "feature": [
+   21
+  ],
+  "delivery,": [
+   22
+  ],
+  "stability": [
+   24,
+   38
+  ],
+  "codebase,": [
+   27
+  ],
+  "and": [
+   28,
+   88,
+   115,
+   180
+  ],
+  "overall": [
+   30
+  ],
+  "productivity": [
+   31
+  ],
+  "teams.": [
+   34
+  ],
+  "To": [
+   35
+  ],
+  "ensure": [
+   36
+  ],
+  "main": [
+   41
+  ],
+  "branch,": [
+   42
+  ],
+  "many": [
+   43
+  ],
+  "organizations": [
+   44
+  ],
+  "use": [
+   45,
+   74
+  ],
+  "merge": [
+   46,
+   62,
+   102,
+   127,
+   187
+  ],
+  "pipelines": [
+   47,
+   63,
+   103
+  ],
+  "test": [
+   49
+  ],
+  "versions": [
+   51
+  ],
+  "before": [
+   52
+  ],
+  "are": [
+   55
+  ],
+  "permanently": [
+   56
+  ],
+  "integrated.": [
+   57
+  ],
+  "However,": [
+   58
+  ],
+  "load": [
+   60
+  ],
+  "on": [
+   61,
+   81,
+   148
+  ],
+  "often": [
+   65
+  ],
+  "so": [
+   66
+  ],
+  "high": [
+   67
+  ],
+  "they": [
+   69
+  ],
+  "become": [
+   70
+  ],
+  "bottlenecks,": [
+   71
+  ],
+  "despite": [
+   72
+  ],
+  "parallelization.": [
+   76
+  ],
+  "Existing": [
+   77
+  ],
+  "optimizations": [
+   78
+  ],
+  "frequently": [
+   79
+  ],
+  "rely": [
+   80
+  ],
+  "specific": [
+   82
+  ],
+  "build": [
+   83,
+   106,
+   111,
+   178
+  ],
+  "systems,": [
+   84
+  ],
+  "limiting": [
+   85
+  ],
+  "their": [
+   86
+  ],
+  "generalizability": [
+   87
+  ],
+  "applicability.": [
+   89
+  ],
+  "In": [
+   90
+  ],
+  "this": [
+   91,
+   138,
+   171
+  ],
+  "paper": [
+   92
+  ],
+  "we": [
+   93
+  ],
+  "propose": [
+   94
+  ],
+  "to": [
+   95,
+   118,
+   175
+  ],
+  "optimize": [
+   96
+  ],
+  "order": [
+   98
+  ],
+  "PRs": [
+   100,
+   134
+  ],
+  "using": [
+   104
+  ],
+  "practical": [
+   105
+  ],
+  "predictions": [
+   107
+  ],
+  "utilizing": [
+   108
+  ],
+  "only": [
+   109
+  ],
+  "historical": [
+   110
+  ],
+  "data,": [
+   112
+  ],
+  "PR": [
+   113
+  ],
+  "metadata,": [
+   114
+  ],
+  "contextual": [
+   116
+  ],
+  "information": [
+   117
+  ],
+  "estimate": [
+   119
+  ],
+  "likelihood": [
+   121
+  ],
+  "successful": [
+   123
+  ],
+  "builds": [
+   124
+  ],
+  "pipeline.": [
+   128
+  ],
+  "By": [
+   129
+  ],
+  "dynamically": [
+   130
+  ],
+  "prioritizing": [
+   131
+  ],
+  "likely": [
+   132
+  ],
+  "passing": [
+   133
+  ],
+  "during": [
+   135
+  ],
+  "peak": [
+   136
+  ],
+  "hours,": [
+   137
+  ],
+  "approach": [
+   139,
+   172
+  ],
+  "maximizes": [
+   140
+  ],
+  "throughput": [
+   141
+  ],
+  "when": [
+   142
+  ],
+  "it": [
+   143
+  ],
+  "matters": [
+   144
+  ],
+  "most.": [
+   145
+  ],
+  "Experiments": [
+   146
+  ],
+  "conducted": [
+   147
+  ],
+  "real-world,": [
+   150
+  ],
+  "large-scale": [
+   151
+  ],
+  "project": [
+   152
+  ],
+  "demonstrate": [
+   153
+  ],
+  "predictive": [
+   155
+  ],
+  "ordering": [
+   156,
+   166
+  ],
+  "significantly": [
+   157
+  ],
+  "outperforms": [
+   158
+  ],
+  "traditional": [
+   159
+  ],
+  "first-in-first-out": [
+   160
+  ],
+  "(FIFO),": [
+   161
+  ],
+  "as": [
+   162,
+   164
+  ],
+  "well": [
+   163
+  ],
+  "non-learning-based": [
+   165
+  ],
+  "strategies.": [
+   167
+  ],
+  "Unlike": [
+   168
+  ],
+  "alternative": [
+   169
+  ],
+  "optimizations,": [
+   170
+  ],
+  "agnostic": [
+   174
+  ],
+  "underlying": [
+   177
+  ],
+  "system": [
+   179
+  ],
+  "thus": [
+   181
+  ],
+  "easily": [
+   182
+  ],
+  "integrable": [
+   183
+  ],
+  "existing": [
+   185
+  ],
+  "automated": [
+   186
+  ],
+  "pipelines.": [
+   188
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415746174",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  }
+ ],
+ "updated_date": "2026-11-24T14:10:38.155754",
+ "created_date": "2025-10-31T00:00:00"
+}

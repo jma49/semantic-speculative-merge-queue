@@ -1,0 +1,1189 @@
+{
+ "pr": 17518,
+ "pr_head": "030ea687f9ca6d2d895e4c1959ba890f15e3abf6",
+ "queue_parent": "382ecb8707b82592bb7176ba62b07590c29dee35",
+ "merge_base": "31d3246e0e8d3a80d4a90b54aa48ff180adb408b",
+ "merge_base_date": "2026-10-27T13:54:39Z",
+ "ahead_by": 185,
+ "files": [
+  ".github/workflows/audit.yml",
+  ".github/workflows/contrib.yml",
+  ".github/workflows/main.yml",
+  ".github/workflows/release-home.yml",
+  ".github/workflows/release.yml",
+  "Cargo.lock",
+  "Cargo.toml",
+  "benches/README.md",
+  "benches/benchsuite/Cargo.toml",
+  "benches/benchsuite/benches/global_cache_tracker.rs",
+  "benches/benchsuite/benches/resolve.rs",
+  "benches/benchsuite/benches/workspace_initialization.rs",
+  "benches/benchsuite/src/lib.rs",
+  "build.rs",
+  "clippy.toml",
+  "crates/cargo-platform/Cargo.toml",
+  "crates/cargo-platform/src/cfg.rs",
+  "crates/cargo-platform/src/lib.rs",
+  "crates/cargo-platform/tests/test_cfg.rs",
+  "crates/cargo-test-macro/Cargo.toml",
+  "crates/cargo-test-macro/src/lib.rs",
+  "crates/cargo-test-support/Cargo.toml",
+  "crates/cargo-util-config/Cargo.toml",
+  "crates/cargo-util-config/LICENSE-APACHE",
+  "crates/cargo-util-config/LICENSE-MIT",
+  "crates/cargo-util-config/README.md",
+  "crates/cargo-util-config/config.schema.json",
+  "crates/cargo-util-config/credentials.schema.json",
+  "crates/cargo-util-config/src/config_store.rs",
+  "crates/cargo-util-config/src/config_value.rs",
+  "crates/cargo-util-config/src/de.rs",
+  "crates/cargo-util-config/src/definition.rs",
+  "crates/cargo-util-config/src/env.rs",
+  "crates/cargo-util-config/src/error.rs",
+  "crates/cargo-util-config/src/key.rs",
+  "crates/cargo-util-config/src/lib.rs",
+  "crates/cargo-util-config/src/reader.rs",
+  "crates/cargo-util-config/src/schema.rs",
+  "crates/cargo-util-config/src/value.rs",
+  "crates/cargo-util-schemas/Cargo.toml",
+  "crates/cargo-util-schemas/benches/fixtures/tokio-1.53.2.toml",
+  "crates/cargo-util-schemas/benches/manifest.rs",
+  "crates/cargo-util-schemas/cargo-sbom.schema.json",
+  "crates/cargo-util-schemas/manifest.schema.json",
+  "crates/cargo-util-schemas/src/core/crate_type.rs",
+  "crates/cargo-util-schemas/src/core/mod.rs",
+  "crates/cargo-util-schemas/src/lib.rs",
+  "crates/cargo-util-schemas/src/manifest/mod.rs",
+  "crates/cargo-util-schemas/src/manifest/rust_version.rs",
+  "crates/cargo-util-schemas/src/sbom.rs",
+  "crates/cargo-util-terminal/Cargo.toml",
+  "crates/cargo-util/Cargo.toml",
+  "crates/cargo-util/src/collections.rs",
+  "crates/cargo-util/src/lib.rs",
+  "crates/cargo-util/src/paths.rs",
+  "crates/crates-io/Cargo.toml",
+  "crates/xtask-bump-check/src/xtask.rs",
+  "credential/cargo-credential-libsecret/Cargo.toml",
+  "credential/cargo-credential-macos-keychain/Cargo.toml",
+  "credential/cargo-credential-wincred/Cargo.toml",
+  "doc/book/src/CHANGELOG.md",
+  "doc/book/src/faq.md",
+  "doc/book/src/reference/config.md",
+  "doc/book/src/reference/semver.md",
+  "doc/book/src/reference/specifying-dependencies.md",
+  "publish.py",
+  "src/bin/cargo/cli.rs",
+  "src/bin/cargo/commands/add.rs",
+  "src/bin/cargo/commands/build.rs",
+  "src/bin/cargo/commands/clean.rs",
+  "src/bin/cargo/commands/install.rs",
+  "src/bin/cargo/commands/package.rs",
+  "src/bin/cargo/commands/publish.rs",
+  "src/bin/cargo/commands/report.rs",
+  "src/bin/cargo/commands/rustc.rs",
+  "src/bin/cargo/commands/tree.rs",
+  "src/bin/cargo/commands/verify_project.rs",
+  "src/bin/cargo/main.rs",
+  "src/compiler/artifact.rs",
+  "src/compiler/build_context/mod.rs",
+  "src/compiler/build_context/target_info.rs",
+  "src/compiler/build_runner/compilation_files.rs",
+  "src/compiler/build_runner/mod.rs",
+  "src/compiler/compilation.rs",
+  "src/compiler/crate_type.rs",
+  "src/compiler/custom_build.rs",
+  "src/compiler/fingerprint/dep_info.rs",
+  "src/compiler/fingerprint/dirty_reason.rs",
+  "src/compiler/fingerprint/mod.rs",
+  "src/compiler/fingerprint/rustdoc.rs",
+  "src/compiler/future_incompat.rs",
+  "src/compiler/job_queue/mod.rs",
+  "src/compiler/layout.rs",
+  "src/compiler/links.rs",
+  "src/compiler/locking.rs",
+  "src/compiler/lto.rs",
+  "src/compiler/mod.rs",
+  "src/compiler/output_depinfo.rs",
+  "src/compiler/output_sbom.rs",
+  "src/compiler/rustdoc.rs",
+  "src/compiler/standard_lib.rs",
+  "src/compiler/timings/mod.rs",
+  "src/compiler/timings/report.rs",
+  "src/compiler/trim_paths.rs",
+  "src/compiler/unit.rs",
+  "src/compiler/unit_dependencies.rs",
+  "src/compiler/unit_graph.rs",
+  "src/compiler/unused_deps.rs",
+  "src/config/mod.rs",
+  "src/context/mod.rs",
+  "src/context/path.rs",
+  "src/context/target.rs",
+  "src/diagnostics/rules/mod.rs",
+  "src/diagnostics/rules/unused_dependencies.rs",
+  "src/diagnostics/rules/unused_workspace_dependencies.rs",
+  "src/diagnostics/rules/unused_workspace_package_fields.rs",
+  "src/lib.rs",
+  "src/ops/cargo_add/mod.rs",
+  "src/ops/cargo_clean.rs",
+  "src/ops/cargo_compile/mod.rs",
+  "src/ops/cargo_compile/unit_generator.rs",
+  "src/ops/cargo_fetch.rs",
+  "src/ops/cargo_fix/mod.rs",
+  "src/ops/cargo_install.rs",
+  "src/ops/cargo_package/mod.rs",
+  "src/ops/cargo_package/verify.rs",
+  "src/ops/cargo_report/rebuilds.rs",
+  "src/ops/cargo_report/timings.rs",
+  "src/ops/cargo_test.rs",
+  "src/ops/cargo_tree/graph.rs",
+  "src/ops/cargo_tree/mod.rs",
+  "src/ops/cargo_update.rs",
+  "src/ops/cargo_vendor.rs",
+  "src/ops/common_for_install_and_uninstall.rs",
+  "src/ops/registry/cargo_info/view.rs",
+  "src/ops/registry/cargo_publish.rs",
+  "src/ops/registry/cargo_search.rs",
+  "src/ops/registry/mod.rs",
+  "src/ops/resolve.rs",
+  "src/resolver/conflict_cache.rs",
+  "src/resolver/context.rs",
+  "src/resolver/dep_cache.rs",
+  "src/resolver/encode.rs",
+  "src/resolver/features.rs",
+  "src/resolver/mod.rs",
+  "src/resolver/resolve.rs",
+  "src/resolver/version_prefs.rs",
+  "src/sources/config.rs",
+  "src/sources/directory.rs",
+  "src/sources/git/known_hosts.rs",
+  "src/sources/git/oxide.rs",
+  "src/sources/overlay.rs",
+  "src/sources/path.rs",
+  "src/sources/registry/http_remote.rs",
+  "src/sources/registry/index/mod.rs",
+  "src/sources/registry/mod.rs",
+  "src/sources/source.rs",
+  "src/util/auth/mod.rs",
+  "src/util/command_prelude.rs",
+  "src/util/dependency_queue.rs",
+  "src/util/diagnostic_server.rs",
+  "src/util/interning.rs",
+  "src/util/local_poll_adapter.rs",
+  "src/util/lockserver.rs",
+  "src/util/mod.rs",
+  "src/util/network/http.rs",
+  "src/util/network/http_async.rs",
+  "src/util/open.rs",
+  "src/util/rustc.rs",
+  "src/workspace/editor/dependency.rs",
+  "src/workspace/global_cache_tracker.rs",
+  "src/workspace/manifest.rs",
+  "src/workspace/package.rs",
+  "src/workspace/package_id.rs",
+  "src/workspace/package_id_spec.rs",
+  "src/workspace/parser/mod.rs",
+  "src/workspace/parser/targets.rs",
+  "src/workspace/profiles.rs",
+  "src/workspace/registry.rs",
+  "src/workspace/source_id.rs",
+  "src/workspace/summary.rs",
+  "src/workspace/workspace.rs",
+  "tests/testsuite/alt_registry.rs",
+  "tests/testsuite/artifact_dep.rs",
+  "tests/testsuite/bad_config.rs",
+  "tests/testsuite/build.rs",
+  "tests/testsuite/build_dir.rs",
+  "tests/testsuite/build_dir_fine_grain_locking.rs",
+  "tests/testsuite/build_dir_legacy.rs",
+  "tests/testsuite/build_script.rs",
+  "tests/testsuite/builtin_dep.rs",
+  "tests/testsuite/cargo_alias_config.rs",
+  "tests/testsuite/cargo_features.rs",
+  "tests/testsuite/cargo_info/specify_version_within_ws_and_match_with_lockfile/stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/direct1-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/direct2-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/transitive1-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/transitive2-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/ws-stdout.term.svg",
+  "tests/testsuite/cargo_info/within_ws/stdout.term.svg",
+  "tests/testsuite/cargo_info/within_ws_without_lockfile/stdout.term.svg",
+  "tests/testsuite/cargo_info/without_requiring_registry_auth/stdout.term.svg",
+  "tests/testsuite/cargo_report_rebuilds/mod.rs",
+  "tests/testsuite/cargo_report_sessions/mod.rs",
+  "tests/testsuite/cargo_report_timings/mod.rs",
+  "tests/testsuite/cargo_tree/dupe/mod.rs",
+  "tests/testsuite/check.rs",
+  "tests/testsuite/clean.rs",
+  "tests/testsuite/clean_legacy_layout.rs",
+  "tests/testsuite/collisions.rs",
+  "tests/testsuite/config.rs",
+  "tests/testsuite/config_cli.rs",
+  "tests/testsuite/cross_compile.rs",
+  "tests/testsuite/directory.rs",
+  "tests/testsuite/doc.rs",
+  "tests/testsuite/features.rs",
+  "tests/testsuite/features2.rs",
+  "tests/testsuite/fix.rs",
+  "tests/testsuite/fix_n_times.rs",
+  "tests/testsuite/flags_without_value.rs",
+  "tests/testsuite/freshness.rs",
+  "tests/testsuite/future_incompat_report.rs",
+  "tests/testsuite/git.rs",
+  "tests/testsuite/git_auth.rs",
+  "tests/testsuite/https.rs",
+  "tests/testsuite/inheritable_workspace_fields.rs",
+  "tests/testsuite/install.rs",
+  "tests/testsuite/lints_table.rs",
+  "tests/testsuite/main.rs",
+  "tests/testsuite/open_namespaces.rs",
+  "tests/testsuite/package.rs",
+  "tests/testsuite/patch.rs",
+  "tests/testsuite/path.rs",
+  "tests/testsuite/profile_overrides.rs",
+  "tests/testsuite/profile_settings.rs",
+  "tests/testsuite/profile_targets.rs",
+  "tests/testsuite/profile_trim_paths.rs",
+  "tests/testsuite/publish.rs",
+  "tests/testsuite/publish_lockfile.rs",
+  "tests/testsuite/registry.rs",
+  "tests/testsuite/replace.rs",
+  "tests/testsuite/rustdocflags.rs",
+  "tests/testsuite/rustflags.rs",
+  "tests/testsuite/rustup.rs",
+  "tests/testsuite/sbom.rs",
+  "tests/testsuite/script/cargo.rs",
+  "tests/testsuite/script/rustc_fixtures/fence-unclosed-4.stderr",
+  "tests/testsuite/source_replacement.rs",
+  "tests/testsuite/ssh.rs",
+  "tests/testsuite/update.rs",
+  "triagebot.toml",
+  "typos.toml"
+ ],
+ "commits": [
+  {
+   "sha": "fc197d8ec3cd64d082cc13d57ff771ca10215e87",
+   "date": "2026-10-27T21:12:38Z",
+   "msg": "perf(windows): Delay-load system DLLs that most commands don't use"
+  },
+  {
+   "sha": "caeadaca7b906895d2bac1e7d36ce6a60cf375d9",
+   "date": "2026-10-27T21:12:38Z",
+   "msg": "chore: Allow secur32 in typos"
+  },
+  {
+   "sha": "5aff6376cdb266187fc15d160b442aafa2ef2f01",
+   "date": "2026-10-28T17:30:12Z",
+   "msg": "test: document dead_code_pub_in_binary behavior across test targets"
+  },
+  {
+   "sha": "53fd05aa62b1e2debec6163f8541302af2dfdd67",
+   "date": "2026-10-28T17:30:20Z",
+   "msg": "Suppress dead_code_pub_in_binary for library test units"
+  },
+  {
+   "sha": "a598f191fb927c94f3d3707e6b42367a99a29ee9",
+   "date": "2026-10-28T18:56:00Z",
+   "msg": "chore: Document the delay-load list and allow unused entries"
+  },
+  {
+   "sha": "00247ca01e36d3f7406210c6742463e6b6c0b781",
+   "date": "2026-10-28T19:44:08Z",
+   "msg": "Suppress `dead_code_pub_in_binary` for library test units (#17608)"
+  },
+  {
+   "sha": "5710c45d834081543a7d6749721b618846085140",
+   "date": "2026-10-28T20:08:08Z",
+   "msg": "chore: Move the delay-load list out of windows_manifest"
+  },
+  {
+   "sha": "06413ecf8cd3ec5b10b93ac2b85f6fad34f8597c",
+   "date": "2026-10-29T01:14:58Z",
+   "msg": "perf(windows): Delay-load system DLLs that most commands don't use (#17623)"
+  },
+  {
+   "sha": "e983aa5249f36911dba5dd013fadc3f16919fc26",
+   "date": "2026-10-29T09:47:26Z",
+   "msg": "just json field-sorting drift"
+  },
+  {
+   "sha": "f86b707c77cfeb565145c1028a5620664582592e",
+   "date": "2026-10-29T21:46:00Z",
+   "msg": "remove deprecated tempdir"
+  },
+  {
+   "sha": "bba6d9396053ead5f46eb5efd250d50b538fd214",
+   "date": "2026-10-29T22:46:35Z",
+   "msg": "doc: update outdated registry function comments"
+  },
+  {
+   "sha": "e2986626c384ded314db019eac1db7fa879c32ed",
+   "date": "2026-10-30T00:35:06Z",
+   "msg": "Update outdated registry function comments (#17664)"
+  },
+  {
+   "sha": "908e92924aa6e802245302593cd87ad7d6afee33",
+   "date": "2026-10-30T02:07:18Z",
+   "msg": "test: probe stable cargo through rustup"
+  },
+  {
+   "sha": "30b8c9e1134fac26970a5e7163acaea9caa35769",
+   "date": "2026-10-30T02:43:08Z",
+   "msg": "test: probe stable cargo through rustup (#17666)"
+  },
+  {
+   "sha": "32e2045d7b83aadcfda2e130c44ed6e04a644fc7",
+   "date": "2026-10-30T03:16:43Z",
+   "msg": "chore(ci): remove Windows rustup PATH workaround"
+  },
+  {
+   "sha": "7e1923c8092d0be52f818eb1a12b592a4c6024bc",
+   "date": "2026-10-30T03:51:07Z",
+   "msg": "chore(ci): remove Windows rustup PATH workaround (#17667)"
+  },
+  {
+   "sha": "3da01bfa5482f7475e358d569a10dd1743bb4618",
+   "date": "2026-10-30T12:24:11Z",
+   "msg": "remove deprecated tempdir (#17663)"
+  },
+  {
+   "sha": "f4c01d8a302761392260dd9100951c8dd58de755",
+   "date": "2026-10-30T16:21:58Z",
+   "msg": "fix json-schema for `StringOrVec`, `TomlOptLevel`, `RustVersion`, `InheritableRustVersion` and `WorkspaceValue`"
+  },
+  {
+   "sha": "809bcc525b6169903fc41aa861a2029ab7388381",
+   "date": "2026-10-30T17:00:37Z",
+   "msg": "Fix manifest schema generation: `TomlOptLevel` and `StringOrVec` (#17660)"
+  },
+  {
+   "sha": "2bcc68066fcf6a2bee385b8ed60724fe8ba0ab67",
+   "date": "2026-11-01T02:30:51Z",
+   "msg": "chore(deps): update actions/deploy-pages action to v5.0.1"
+  },
+  {
+   "sha": "f30b6e43d58afe4a7f22bdd38df4c3bd15aa73c9",
+   "date": "2026-11-01T02:32:11Z",
+   "msg": "chore(deps): update rust-lang/crates-io-auth-action action to v1.0.6"
+  },
+  {
+   "sha": "fd0e449a808b06150b7e766d2852f7dcc7ff56c7",
+   "date": "2026-11-02T00:33:22Z",
+   "msg": "test(trim-paths): show moving `CARGO_HOME` rebuilds deps"
+  },
+  {
+   "sha": "10e559cc3f47c2965dabac946226e9c16b58f907",
+   "date": "2026-11-02T00:33:22Z",
+   "msg": "refactor(trim-paths): extract remap pairs iterator"
+  },
+  {
+   "sha": "d1d8394971a0ee799e5baa4c14c4668f5499f5c2",
+   "date": "2026-11-02T00:33:22Z",
+   "msg": "fix(trim-paths): sanitize absolute source paths in fingerprint"
+  },
+  {
+   "sha": "e38439cd8b167ffba060b3625137595879c6b88e",
+   "date": "2026-11-02T13:35:35Z",
+   "msg": "chore(deps): update actions/deploy-pages action to v5.0.1 (#17669)"
+  },
+  {
+   "sha": "6238f6fd61bffc158aabeb77b779fc16d6e7b5fc",
+   "date": "2026-11-02T13:36:25Z",
+   "msg": "chore(deps): update rust-lang/crates-io-auth-action action to v1.0.6 (#17670)"
+  },
+  {
+   "sha": "c65fa3c68114e8346be51db5b8aae26756092a76",
+   "date": "2026-11-02T22:00:34Z",
+   "msg": "test: Update https certificate failed messages"
+  },
+  {
+   "sha": "a020ca74a26122e5029b51dc27ddbb2a1f3fd1b5",
+   "date": "2026-11-02T22:36:27Z",
+   "msg": "test: Update https certificate failed messages (#17679)"
+  },
+  {
+   "sha": "0d0e3547442e9d9e95325698e93c06d966dd1760",
+   "date": "2026-11-02T23:38:05Z",
+   "msg": "test(profile): inherited strip preserving behavior"
+  },
+  {
+   "sha": "f66be6c89ab6f774ed642d70b4fe75e96e9982cc",
+   "date": "2026-11-02T23:38:06Z",
+   "msg": "fix(profile): preserve inherited strip"
+  },
+  {
+   "sha": "7799cd90542765ce4146ffd8d28b11a4200aca31",
+   "date": "2026-11-02T23:42:46Z",
+   "msg": "Allow `uncommon_codepoints` in confusable test"
+  },
+  {
+   "sha": "2be5575ba36b55a981cec52575e176d786ee77b5",
+   "date": "2026-11-03T00:17:39Z",
+   "msg": "Allow `uncommon_codepoints` in confusable test (#17676)"
+  },
+  {
+   "sha": "d9ab95867623bc416130330f202fb6fc5b68c43a",
+   "date": "2026-11-03T05:39:06Z",
+   "msg": "test: Added test for overwriting hardlinked files"
+  },
+  {
+   "sha": "70f21547e2a78a6bf6bb85568b057e33b61ad92d",
+   "date": "2026-11-03T05:39:06Z",
+   "msg": "fix: Remove unit out dir before building the unit"
+  },
+  {
+   "sha": "d66c42feb39d62402f8b3a49994bba340242549f",
+   "date": "2026-11-03T19:41:17Z",
+   "msg": "refactor: extract cargo search result highlighting"
+  },
+  {
+   "sha": "7e9e3a2f3d6170ba6969804de33a5dc63bbe33cd",
+   "date": "2026-11-03T19:41:17Z",
+   "msg": "feat(search): link to result's crates.io pages"
+  },
+  {
+   "sha": "28c753aa6d43da7b4eb9d24e80f6f6bf9ec5a060",
+   "date": "2026-11-03T20:52:16Z",
+   "msg": "Clean `/out` dir before compilation  (#17675)"
+  },
+  {
+   "sha": "3c747ea3ead23951c1b43a5edfcbdb449135ddeb",
+   "date": "2026-11-03T21:25:31Z",
+   "msg": "Link to `cargo search` result's crates.io pages (#17668)"
+  },
+  {
+   "sha": "c5b1c77334711772195f1ff5ae0b514e4342d99a",
+   "date": "2026-11-04T02:22:31Z",
+   "msg": "test: cover HTTP response code 410 and 451"
+  },
+  {
+   "sha": "ab8bdc8ab5d47f98f600e8efc633ba1268a66963",
+   "date": "2026-11-04T02:22:32Z",
+   "msg": "fix(registry): handle HTTP 410/451 for missing crates"
+  },
+  {
+   "sha": "24de4721844c7a4d839072bab6fb66d41c9bc1f4",
+   "date": "2026-11-04T02:56:21Z",
+   "msg": "fix(registry): handle HTTP 410/451 for missing crates (#17665)"
+  },
+  {
+   "sha": "f5455e274dfc6183d3ddc3712a132f75421900be",
+   "date": "2026-11-04T03:57:47Z",
+   "msg": "book faq.md: remove misplaced `)` in offline section"
+  },
+  {
+   "sha": "46a44395eb1a8ac7c383f975a41e36148d04a7ef",
+   "date": "2026-11-04T12:26:45Z",
+   "msg": "book faq.md: remove misplaced `)` in offline section (#17682)"
+  },
+  {
+   "sha": "2ffd7fbe864ca7bc4b699b94891b3f4bcd19a57d",
+   "date": "2026-11-04T20:42:56Z",
+   "msg": "fixed proc-macro typo in &String -> CrateType impl"
+  },
+  {
+   "sha": "d6b1b43ed13a7e12072b5f1685056719546e127a",
+   "date": "2026-11-04T21:26:50Z",
+   "msg": "fix: proc-macro typo in &String -> CrateType impl (#17687)"
+  },
+  {
+   "sha": "1e57948a256d5e8b95104c636593d433b64a6690",
+   "date": "2026-11-04T22:52:30Z",
+   "msg": "feat(cargo-platform): implement Serialize/Deserialize for CfgExpr"
+  },
+  {
+   "sha": "1c21be72a1e0f19cffbd6845b7a6716874771b90",
+   "date": "2026-11-04T22:52:30Z",
+   "msg": "feat(cargo-platform): implement Serialize/Deserialize for Cfg"
+  },
+  {
+   "sha": "eca765073cb00f6bb5d54acbd73e534aff7c043d",
+   "date": "2026-11-04T23:49:15Z",
+   "msg": "test(cargo-platform): add testing for serde"
+  },
+  {
+   "sha": "6e211656d663b9bef9642f19b2c02bd99fed4e1d",
+   "date": "2026-11-04T23:49:15Z",
+   "msg": "chore: version bump"
+  },
+  {
+   "sha": "9511315a7c2b49da7f49beda9dcdd4ce6117b814",
+   "date": "2026-11-05T00:23:28Z",
+   "msg": "feat(cargo-platform): implement Serialize/Deserialize for Cfg & CfgExpr (#17598)"
+  },
+  {
+   "sha": "aa5e2d22eb32b6b5dc534ca7478c4e793855ae03",
+   "date": "2026-11-05T02:45:43Z",
+   "msg": "bench(schema): Measure parse+deserialization time"
+  },
+  {
+   "sha": "5a8f8937cb8c6da49714b3ad826f0a9a85d3fa95",
+   "date": "2026-11-05T18:21:59Z",
+   "msg": "fix(profile): preserve inherited strip  (#17678)"
+  },
+  {
+   "sha": "e8ee1224204818b38262f7e818a234fc63527525",
+   "date": "2026-11-05T21:44:30Z",
+   "msg": "test: Fix host in ssh::invalid_github_key"
+  },
+  {
+   "sha": "1910bcead8a6f1a3735d07d203c62efd2dfc91a6",
+   "date": "2026-11-05T21:44:30Z",
+   "msg": "chore: Update libssh2-sys to 0.3.4"
+  },
+  {
+   "sha": "111443f3dc4d82a65e2306a93028f122406401c1",
+   "date": "2026-11-05T22:22:33Z",
+   "msg": "chore: Update libssh2-sys to 0.3.4 (#17692)"
+  },
+  {
+   "sha": "9f3d8870a2166314599828dd49f6b2d1fa2d90f2",
+   "date": "2026-11-06T03:23:31Z",
+   "msg": "fix(schemas): Improve error quality by not relying on UntaggedEnumVisitor for maps"
+  },
+  {
+   "sha": "fe45dc9be27129d1df4794ff9007a83914dcae35",
+   "date": "2026-11-06T03:24:27Z",
+   "msg": "fix(schemas): Improve error quality by not having if/else ladders between deserialize cases"
+  },
+  {
+   "sha": "0b9cf5f0601ca425fc1036883fbcea8f650103f9",
+   "date": "2026-11-06T13:03:41Z",
+   "msg": "test(cli): show a repeated flag without a value being ignored"
+  },
+  {
+   "sha": "b34dea25c73a47489b3233c99d5546524edf8cca",
+   "date": "2026-11-06T13:03:41Z",
+   "msg": "test(package): show `-p` without a value being ignored"
+  },
+  {
+   "sha": "5958e01ab761916fe5f2f5dba7db9526a2b0ca92",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "test(report): show `-p` without a value being ignored"
+  },
+  {
+   "sha": "be6b7cc6fc3a6b23bdf1f3c399771ef43e41f09e",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "test(install): show `--bin`/`--example` without a value being ignored"
+  },
+  {
+   "sha": "b3dbef9526784045c69e79fa43035b68ffa987ae",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "fix(cli): warn on a repeated flag without a value"
+  },
+  {
+   "sha": "fdc0477a0a0597ec3992f16e12bea9759f354801",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "fix(package): warn on `-p` without a value"
+  },
+  {
+   "sha": "24798453f151ac7da5bc73261134614a212efc26",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "fix(report): warn on `-p` without a value"
+  },
+  {
+   "sha": "0357a7404cb675167c14aac3bdc06e40f5bcc7e3",
+   "date": "2026-11-06T13:03:42Z",
+   "msg": "fix(install): warn on `--bin`/`--example` without a value"
+  },
+  {
+   "sha": "3898ab2ffd2c1db7ecba6b121b678701bb00dbc8",
+   "date": "2026-11-06T13:57:53Z",
+   "msg": "refactor(schemas): Remove dead code"
+  },
+  {
+   "sha": "e7b8c92198cf083b338986f0ceca983ad4cfbee0",
+   "date": "2026-11-06T17:55:51Z",
+   "msg": "refactor(config): Make Env source indpendent of location"
+  },
+  {
+   "sha": "c3c2a7ff09b05b552b296b0652690124c0b803d6",
+   "date": "2026-11-06T17:56:54Z",
+   "msg": "refactor(config): Pull in Env"
+  },
+  {
+   "sha": "8cbec85f15085263a423212c2bc99e2b683ca02e",
+   "date": "2026-11-06T19:05:09Z",
+   "msg": "refactor(config): Make config lookup methods crate-visible"
+  },
+  {
+   "sha": "3f2ef93305436f79af76df687293348502c3c09f",
+   "date": "2026-11-06T19:05:21Z",
+   "msg": "refactor(config): Move future ConfigReader methods"
+  },
+  {
+   "sha": "c07ac2c4d12237effc4b94f4543769b421790045",
+   "date": "2026-11-06T19:13:29Z",
+   "msg": "fix: warn on a flag without a value (#17685)"
+  },
+  {
+   "sha": "cf258ed12051f8daccd3657275b0b010536717b7",
+   "date": "2026-11-06T19:18:08Z",
+   "msg": "refactor(config): Make `expected` a free function"
+  },
+  {
+   "sha": "b9c423d3332f76d52b7a4152fd76d31bd647fb48",
+   "date": "2026-11-06T19:18:22Z",
+   "msg": "refactor(config): Introduce `ConfigReader` for table lookups"
+  },
+  {
+   "sha": "44ca5c40bea4903f83644db40e23209bdf4ef10b",
+   "date": "2026-11-06T19:18:31Z",
+   "msg": "refactor(config): Deserialize config through `ConfigReader`"
+  },
+  {
+   "sha": "007690422dbd9f46b5777c85c65d7a76270fc425",
+   "date": "2026-11-06T19:40:50Z",
+   "msg": "refactor(config) Make ConfigError independent of context"
+  },
+  {
+   "sha": "2c958d1c546ab93b35effc7ceb9b270820d621b9",
+   "date": "2026-11-07T16:00:27Z",
+   "msg": "test(patch): show unused patches in unsorted order in lockfile"
+  },
+  {
+   "sha": "7fa59bcc7006e16ced85b432230b13bb8530b286",
+   "date": "2026-11-07T16:02:52Z",
+   "msg": "fix(lockfile): sort unused patches in Cargo.lock"
+  },
+  {
+   "sha": "d32eb0bf7a84a6f6174cc536949ff51b1915ca8c",
+   "date": "2026-11-07T17:43:13Z",
+   "msg": "refactor(config): Adjust visibility in prep for move"
+  },
+  {
+   "sha": "c7c115906c6990fa3a916cde77a896e6e6802c59",
+   "date": "2026-11-07T17:46:59Z",
+   "msg": "refactor(config): Move deserialization into the config layer"
+  },
+  {
+   "sha": "9d17b597701c9194dc2fe0156849d13867eb6a13",
+   "date": "2026-11-07T18:12:50Z",
+   "msg": "fix(lockfile): sort unused patches in Cargo.lock (#17698)"
+  },
+  {
+   "sha": "c82e769730a4c8559076964b4ebeed021f4aa96e",
+   "date": "2026-11-07T18:15:11Z",
+   "msg": "fix(schema): Improve deserialization errors and performance (#17697)"
+  },
+  {
+   "sha": "ec788252ae4d2d5ade77b8cf43b403e7ec20c9f8",
+   "date": "2026-11-08T01:36:55Z",
+   "msg": "refactor(benchsuite): Initialize workspace fixtures with LazyLock"
+  },
+  {
+   "sha": "5aef78165aef1978d71b5c3610aa5268872c631e",
+   "date": "2026-11-08T01:37:01Z",
+   "msg": "refactor(benchsuite): Migrate to divan"
+  },
+  {
+   "sha": "49478aa4c8393e62eaac6ef5d33a5963acce2ab3",
+   "date": "2026-11-08T01:45:34Z",
+   "msg": "refactor(benchsuite): Remove redundant scopes"
+  },
+  {
+   "sha": "e3072f7513ee8da4f9ff1bf37868d1e136208e4b",
+   "date": "2026-11-08T01:49:04Z",
+   "msg": "refactor(benchsuite): Remove redundant fixture lookups"
+  },
+  {
+   "sha": "da84608f390315ebdffd7ce129df82e223d1935d",
+   "date": "2026-11-08T01:51:26Z",
+   "msg": "refactor(benchsuite): Extract fixture enumeration"
+  },
+  {
+   "sha": "99d37d2ed6e6a936f8673d14fd090c981745dfdb",
+   "date": "2026-11-08T01:51:26Z",
+   "msg": "perf(benchsuite): Defer fixture setup until a benchmark runs"
+  },
+  {
+   "sha": "dce851b02ef4b497f5d4b91e737d461bfde0ea64",
+   "date": "2026-11-08T01:55:31Z",
+   "msg": "perf(benchsuite): Remove redundant db initialization"
+  },
+  {
+   "sha": "e7c1664346d2288dfd9be78de03e9c5e2e727c7c",
+   "date": "2026-11-08T02:03:50Z",
+   "msg": "bench(schemas): Expand measured cases for potential optimizations to make"
+  },
+  {
+   "sha": "a6069cd5c602a80cbffd9993de5078d987e841a1",
+   "date": "2026-11-08T02:29:41Z",
+   "msg": "perf(parse): Trade remote manifest diagnostic quality for performance"
+  },
+  {
+   "sha": "b794ef29902c812bf1ceb837be5bd36096b02c6c",
+   "date": "2026-11-08T02:33:02Z",
+   "msg": "refactor(benchsuite): Port to divan (#17700)"
+  },
+  {
+   "sha": "81dcdef69c5e11c88bb58a2ab711dd7c2a41f5d0",
+   "date": "2026-11-08T08:01:07Z",
+   "msg": "test(doc): add test for rustdoc fixable warning summary"
+  },
+  {
+   "sha": "208326ebce710e79e0a0aa8dbd923af765ab149c",
+   "date": "2026-11-08T08:01:55Z",
+   "msg": "fix(doc): do not suggest cargo fix for rustdoc warnings"
+  },
+  {
+   "sha": "71180e8f6897b7dc539a542fa7a2ebf85a34f850",
+   "date": "2026-11-08T17:23:40Z",
+   "msg": "Use trusted publishing for the home crate"
+  },
+  {
+   "sha": "25a58ceed46fe4754f3ad712e6c98ff9cd669317",
+   "date": "2026-11-08T19:13:46Z",
+   "msg": "Use trusted publishing for the home crate (#17703)"
+  },
+  {
+   "sha": "3784730361a9a6f339ffa43b6c1a2e87452acad1",
+   "date": "2026-11-09T04:41:02Z",
+   "msg": "refactor(config): Pull deserialiation into the config layer (#17699)"
+  },
+  {
+   "sha": "88c49cfe76798666d8b5fa3742419d6479da80a8",
+   "date": "2026-11-09T17:14:31Z",
+   "msg": "perf(parse): Trade remote manifest diagnostic quality for performance (#17701)"
+  },
+  {
+   "sha": "7548a1caf165d2a8e7cfb2c924a3487657934162",
+   "date": "2026-11-09T17:45:57Z",
+   "msg": "fix(doc): do not suggest cargo fix for rustdoc warnings (#17702)"
+  },
+  {
+   "sha": "fed6792b329675c1a25939288702ada2a397ef71",
+   "date": "2026-11-10T00:28:28Z",
+   "msg": "test: cover stripping with transitive and host debuginfo"
+  },
+  {
+   "sha": "20cc55e4195ce1799793ce98e8ba1039195dfe62",
+   "date": "2026-11-10T00:28:35Z",
+   "msg": "refactor: extract dep debuginfo check"
+  },
+  {
+   "sha": "95664e2fb7fcdcbc9b9d20c6271fe1604e35aac6",
+   "date": "2026-11-10T00:28:35Z",
+   "msg": "fix: dont let host deps prevent implicit debuginfo strip"
+  },
+  {
+   "sha": "498d3bee60207b5e1805a55432fd2daa9cf244c8",
+   "date": "2026-11-10T00:28:35Z",
+   "msg": "fix: dont strip if any transtive dep has debuginfo on"
+  },
+  {
+   "sha": "d3900474d74fa333383f7fe251936f9bbdd28f21",
+   "date": "2026-11-10T00:46:03Z",
+   "msg": "reduce allocation in crate_type.rs"
+  },
+  {
+   "sha": "d3bab3cff18a59d31c9de5f4bf20891a29d4a479",
+   "date": "2026-11-10T01:28:09Z",
+   "msg": "Reduce memory allocation in crate_type.rs (#17706)"
+  },
+  {
+   "sha": "c25885c06de634c13323b035ce67d8320df86e63",
+   "date": "2026-11-10T01:37:08Z",
+   "msg": "fix: dont strip if any transtive dep has debuginfo on  (#17689)"
+  },
+  {
+   "sha": "96e32516c772fcf3d824db790405b5d3a3fadb1e",
+   "date": "2026-11-10T02:15:10Z",
+   "msg": "test: show debuginfo stripping for host deps"
+  },
+  {
+   "sha": "d5bb650e0904e100291f026aa8746cf5c2b10dd0",
+   "date": "2026-11-10T02:15:11Z",
+   "msg": "fix: strip host deps whose debuginfo was weakened already"
+  },
+  {
+   "sha": "a72972bc1b089ddc3698f9788d2c22314d553806",
+   "date": "2026-11-10T02:17:20Z",
+   "msg": "added sbom::with_examples test"
+  },
+  {
+   "sha": "f480dac3bd6a190c7445b45b0c55bde52e1a3f91",
+   "date": "2026-11-10T02:17:20Z",
+   "msg": "added SbomTargetKind"
+  },
+  {
+   "sha": "ba4910b53d036edec596bcb623ac8f586bd6a4c5",
+   "date": "2026-11-10T02:17:20Z",
+   "msg": "added CrateTypeExt"
+  },
+  {
+   "sha": "2c5a11d0601420cc4f516f517605c8b1045c558b",
+   "date": "2026-11-10T03:03:39Z",
+   "msg": "made all sbom types and fields public"
+  },
+  {
+   "sha": "9a4030282732d81a405ea17027fd548bb9605be6",
+   "date": "2026-11-10T03:16:17Z",
+   "msg": "decouple sbom parsing from interning system"
+  },
+  {
+   "sha": "924c3b582a9be2b7a895be54b8a970d2982d658a",
+   "date": "2026-11-10T03:16:20Z",
+   "msg": "move sbom types and crate type to cargo-util-schemas"
+  },
+  {
+   "sha": "48519a4923c67725f29497f203a515b2b2ac1411",
+   "date": "2026-11-10T03:16:22Z",
+   "msg": "added Deserialize to sbom types"
+  },
+  {
+   "sha": "a17f9f8a743a7e66864e4c27fd056bd1123cb6a3",
+   "date": "2026-11-10T03:16:22Z",
+   "msg": "added unstable schema json"
+  },
+  {
+   "sha": "ca9a2bc069b78ad22095dd72d76f103c6596d442",
+   "date": "2026-11-10T05:04:58Z",
+   "msg": "fix: strip host deps whose debuginfo was weakened already (#17691)"
+  },
+  {
+   "sha": "8c67ed8a82427d813737d4138a4a719df3ca85ef",
+   "date": "2026-11-10T05:09:45Z",
+   "msg": "bumped cargo-util-schemas to v0.16.1"
+  },
+  {
+   "sha": "4cd86403f25a8686f46a7f44f66c204767ee5c34",
+   "date": "2026-11-10T05:42:53Z",
+   "msg": "feat(schema): Expose SBOM types (#17683)"
+  },
+  {
+   "sha": "adfc7d068d3f166cdb9a195cd9d7fa0dbefc3e20",
+   "date": "2026-11-10T14:00:13Z",
+   "msg": "refactor(config): Decouple context from config for paths"
+  },
+  {
+   "sha": "204e4afcd0c4f00ad8dbc74b4b6f60762e79938d",
+   "date": "2026-11-10T14:00:13Z",
+   "msg": "refactor(config): Consolidate ConfigRelativePath schema types"
+  },
+  {
+   "sha": "6098f656c9b311a87afaa0e758cde4abfa72ca25",
+   "date": "2026-11-10T14:00:13Z",
+   "msg": "refactor(config): Consilidate StringList schema type"
+  },
+  {
+   "sha": "97d7d8e01ef63739abed486a15c5824c97adecd9",
+   "date": "2026-11-10T14:00:13Z",
+   "msg": "refactor(config): Nove config schemas in with config"
+  },
+  {
+   "sha": "3cd5d1274e4069a1a411805e0741f6b9a6634e48",
+   "date": "2026-11-10T14:00:13Z",
+   "msg": "refactor(config): Move off of CargoResult"
+  },
+  {
+   "sha": "28001a648c0b66e78a664199d06ee667a86b2a5b",
+   "date": "2026-11-10T14:00:58Z",
+   "msg": "refactor(util): Move collection aliases into carg-util"
+  },
+  {
+   "sha": "485df071f037dfc3cd0ac4efd2b1ff2972f8109c",
+   "date": "2026-11-10T14:00:59Z",
+   "msg": "refactor(config): Adjust visibility for crate extraction"
+  },
+  {
+   "sha": "14ceb30b1da1964f6fb0c085b885e74c7d39b1d2",
+   "date": "2026-11-10T14:00:59Z",
+   "msg": "docs(config): Prepare documentation for crate extraction"
+  },
+  {
+   "sha": "c0aa433bd79ee0b0499813058bbb3af845a91048",
+   "date": "2026-11-10T14:01:27Z",
+   "msg": "feat(config): Create a no-op crate"
+  },
+  {
+   "sha": "9e91f1c9db78721af6123d03167aa15e942d3cd8",
+   "date": "2026-11-10T14:01:28Z",
+   "msg": "feat(config): Expose config merging, reading, and schemas in a crate"
+  },
+  {
+   "sha": "517bfa259d7d54eea7f1cd47e09f35d26ca58de3",
+   "date": "2026-11-10T17:57:39Z",
+   "msg": "feat(config): Expose config merging, reading, and schemas in a crate (#17705)"
+  },
+  {
+   "sha": "f0900715d639a8d04222daf1268974cd986c0677",
+   "date": "2026-11-10T20:54:55Z",
+   "msg": "test: Make cross compile test work with annotate-snippets whitespace changes"
+  },
+  {
+   "sha": "08dd6dc5e2c6b6b40f2ef5c499b1c566b4b120b2",
+   "date": "2026-11-10T21:41:54Z",
+   "msg": "test: Make cross compile test work with annotate-snippets whitespace changes (#17707)"
+  },
+  {
+   "sha": "14d354da15dd0e0674cebf0ba07ec31be8fa3313",
+   "date": "2026-11-11T04:23:39Z",
+   "msg": "chore: bump to 0.103.0"
+  },
+  {
+   "sha": "87a2c7524d8b65dcab6277be7c38386ec9ab5c0c",
+   "date": "2026-11-11T04:23:40Z",
+   "msg": "docs(changelog): 1.100.0 update"
+  },
+  {
+   "sha": "ed4816544383ad9f6147a6889039094e410ddfef",
+   "date": "2026-11-11T04:32:24Z",
+   "msg": "feat(config): Add fake Config and Credentials types"
+  },
+  {
+   "sha": "1111cac298fe8d458a1fce76cb1bee9ac0d55232",
+   "date": "2026-11-11T04:33:12Z",
+   "msg": "feat(config): Add a generated schema file"
+  },
+  {
+   "sha": "106402edc4aa29e983e5a975a9d93c65e166b771",
+   "date": "2026-11-11T04:34:45Z",
+   "msg": "docs(changelog): 1.101.0 update"
+  },
+  {
+   "sha": "b53f22b4d7bd2199604b9cd5f1a6e6492c538f76",
+   "date": "2026-11-11T04:34:45Z",
+   "msg": "docs(changelog): 1.102.0 update"
+  },
+  {
+   "sha": "53f9f5cdea610a3bc35649cce8f7776ab6b7c344",
+   "date": "2026-11-11T07:00:14Z",
+   "msg": "Update documentation about adding new publishable crates"
+  },
+  {
+   "sha": "dcd23e3792badd69fef4f7d5a88b23ce9ae090da",
+   "date": "2026-11-11T07:52:10Z",
+   "msg": "Update documentation about adding new publishable crates (#17711)"
+  },
+  {
+   "sha": "ede6cefea9731cb595942338824c2f9a610b8189",
+   "date": "2026-11-11T12:33:16Z",
+   "msg": "chore: bump to 0.103.0; update changelog (#17709)"
+  },
+  {
+   "sha": "dbd66393b4dcb965c029947842a5ccace2bb90af",
+   "date": "2026-11-11T17:29:19Z",
+   "msg": "feat(config): Add a generated schema file (#17708)"
+  },
+  {
+   "sha": "7189c2880832c51a0f0662b716a37af252ddf416",
+   "date": "2026-11-11T19:46:14Z",
+   "msg": "chore: Update annotate-snippets to 0.12.18"
+  },
+  {
+   "sha": "8f71b6c11636d6895a003e605b892831eb26d948",
+   "date": "2026-11-11T21:01:05Z",
+   "msg": "chore: Update annotate-snippets to 0.12.18 (#17712)"
+  },
+  {
+   "sha": "cc597edf73c957a20d78040ed07623ac4c0e0034",
+   "date": "2026-11-11T22:09:48Z",
+   "msg": "feat: OSC 8 link for package name in cargo info"
+  },
+  {
+   "sha": "8d711ba33e733fcfbc995009e3e71729cc5d4f4b",
+   "date": "2026-11-11T22:27:33Z",
+   "msg": "refactor(cli): Remove redundant allocations"
+  },
+  {
+   "sha": "e7155031f4a75f3ccf0f9bd529ad3074a7e0d0f3",
+   "date": "2026-11-11T22:44:15Z",
+   "msg": "feat: OSC 8 link for package name in cargo info (#17710)"
+  },
+  {
+   "sha": "68914bcfab69f40f858d4981930608ab99bc903a",
+   "date": "2026-11-11T22:45:06Z",
+   "msg": "refactor(cli): Minimie the scope of CommandInfo"
+  },
+  {
+   "sha": "d93d224d8fff4a82f628afb76baa2d2c5955ef86",
+   "date": "2026-11-11T22:54:52Z",
+   "msg": "fix(schema)!: Track the original type for StringOrVec"
+  },
+  {
+   "sha": "a5ddd0eb906b5eb93cfb5b79d6854a39df2a6588",
+   "date": "2026-11-11T22:55:34Z",
+   "msg": "chore(schemas): Bump for a breaking change"
+  },
+  {
+   "sha": "75ec14a2ec8aefe5f040ffbd6d8ece5128378751",
+   "date": "2026-11-11T23:17:44Z",
+   "msg": "feat(config): Define an alias for patch dependencies"
+  },
+  {
+   "sha": "0a2d4c697121839929f080e539d3ccac11e4375d",
+   "date": "2026-11-12T04:57:04Z",
+   "msg": "refactor: Misc cleanup while playing with config (#17713)"
+  },
+  {
+   "sha": "09ddd95708d8174771b6e459ac1bf4b8623ccda1",
+   "date": "2026-11-12T15:27:59Z",
+   "msg": "refactor: Extracted the invoked.timestamp file path logic to CompilationFiles"
+  },
+  {
+   "sha": "9dc693282dcd7cba324efc84c4aa0646e9123d9a",
+   "date": "2026-11-12T16:23:33Z",
+   "msg": "fix: Unified invoked.timestamp location for compilation and build script units"
+  },
+  {
+   "sha": "cc00aa41d556e87fd062adf7a8660f1cbc142c42",
+   "date": "2026-11-12T17:50:44Z",
+   "msg": "Unified invoked.timestamp location for compilation and build script units (#17718)"
+  },
+  {
+   "sha": "9790f8f82df531f32dab98b066b758285a395894",
+   "date": "2026-11-12T21:53:01Z",
+   "msg": "chore: libloading is linux only (for now)"
+  },
+  {
+   "sha": "bcd15deb8c38afe9923665d8cf56e788ad737e53",
+   "date": "2026-11-12T21:53:02Z",
+   "msg": "docs(semver): update the relaxed E0588 breakage"
+  },
+  {
+   "sha": "d915ceb3ee41b707b14e02354682e10746d8329b",
+   "date": "2026-11-12T23:03:43Z",
+   "msg": "chore: fix CI errors due to 1.100 (#17719)"
+  },
+  {
+   "sha": "91fbceeea5866d4d756edf935cab594b601df883",
+   "date": "2026-11-13T00:54:39Z",
+   "msg": "chore(deps): update crate-ci/typos action to v1.52.1"
+  },
+  {
+   "sha": "83a3d2d3c1dce241852e60d8378ad3dfaaa5d266",
+   "date": "2026-11-13T00:54:59Z",
+   "msg": "chore(deps): update rust crate opener to 0.9.0"
+  },
+  {
+   "sha": "1bee4d7bf3b3d1c9b8392343e92484ac9937d994",
+   "date": "2026-11-13T00:55:30Z",
+   "msg": "chore(deps): update actions/checkout action to v7"
+  },
+  {
+   "sha": "6bdcac91ae392f2d2068c2b8f5f93971ecaf6b10",
+   "date": "2026-11-13T00:55:38Z",
+   "msg": "chore(deps): update actions/upload-artifact action to v7"
+  },
+  {
+   "sha": "d8c62b7aaa9e43ebee56d1b3f3bf615609512dd8",
+   "date": "2026-11-13T01:15:06Z",
+   "msg": "chore(deps): update msrv to v1.100"
+  },
+  {
+   "sha": "2464740557a01b12b2c1bf931f8c0b3cbe6a9834",
+   "date": "2026-11-13T01:27:08Z",
+   "msg": "chore(deps): update crate-ci/typos action to v1.52.1 (#17720)"
+  },
+  {
+   "sha": "a3ab7dbe6dc937962248989b2a5ebb4f65e7d412",
+   "date": "2026-11-13T01:28:27Z",
+   "msg": "chore(deps): update actions/upload-artifact action to v7 (#17726)"
+  },
+  {
+   "sha": "c6a68fa37ec05be16d7852689bac55e26d1ec7dd",
+   "date": "2026-11-13T01:56:22Z",
+   "msg": "chore(deps): update msrv to v1.100 (#17721)"
+  },
+  {
+   "sha": "5a36d109f6780c35ef93e8f3d538ece2951016c4",
+   "date": "2026-11-13T01:59:29Z",
+   "msg": "feat(config): Expose TomlProfile type"
+  },
+  {
+   "sha": "5b540766199ab3179f2f3c6a10f65ec6016d208f",
+   "date": "2026-11-13T01:59:56Z",
+   "msg": "feat(config): Add to schema fields that are directly deserialized using existing types"
+  },
+  {
+   "sha": "734d1cde47104ec90a42b08e6d8c770552babe70",
+   "date": "2026-11-13T02:00:07Z",
+   "msg": "fix(config): Fix schema for StringList"
+  },
+  {
+   "sha": "14c576b81e822f600c5da1abc6cc8f316744b0e9",
+   "date": "2026-11-13T02:01:35Z",
+   "msg": "fix(config): Fix schema for PathAndArgs"
+  },
+  {
+   "sha": "c93f5f6b8fc67110064cd2ea867531adecb5377f",
+   "date": "2026-11-13T02:01:45Z",
+   "msg": "fix(config): Correct the schema for build.jobs"
+  },
+  {
+   "sha": "30b7248c5ace3e80335edba1d79831b40d766329",
+   "date": "2026-11-13T02:01:45Z",
+   "msg": "fix(config): Correct the casing for extern-map/term-integration"
+  },
+  {
+   "sha": "ad44a5ab0d233f51a9ec70d673ff9aca456b69a2",
+   "date": "2026-11-13T02:01:45Z",
+   "msg": "feat(config): Add a catch-all for [unstable]"
+  },
+  {
+   "sha": "1128ca8d0f5b9bb684101a777defaaa75ed9e2eb",
+   "date": "2026-11-13T02:47:16Z",
+   "msg": "feat(config): Iterate on config.toml's schema (#17714)"
+  },
+  {
+   "sha": "77787d8edb5bafe09959a43da5789f63e2b64f10",
+   "date": "2026-11-13T03:26:39Z",
+   "msg": "chore(deps): update actions/checkout action to v7 (#17725)"
+  },
+  {
+   "sha": "457e11886ec7088236dda4e6e0c2eda966fa3223",
+   "date": "2026-11-13T04:04:27Z",
+   "msg": "chore(deps): update taiki-e/install-action action to v2.90.3"
+  },
+  {
+   "sha": "150a97f33531eff3de14d637ea74efa7389ec361",
+   "date": "2026-11-13T04:30:40Z",
+   "msg": "test: Added test for rebuilding bin docs after only the lib docs are rebuilt"
+  },
+  {
+   "sha": "5c18b2672ae2f81c7ca02542e90fca492b7036a8",
+   "date": "2026-11-13T04:36:40Z",
+   "msg": "chore(deps): update taiki-e/install-action action to v2.90.3 (#17724)"
+  },
+  {
+   "sha": "d18d423a42546365f05e2dff2f1942c7c4e35a4f",
+   "date": "2026-11-13T10:29:43Z",
+   "msg": "reference: remove implied meaning"
+  },
+  {
+   "sha": "80faef77cb268a9c174d970403718dfaefcfbb1b",
+   "date": "2026-11-13T12:24:08Z",
+   "msg": "chore(deps): update rust crate opener to 0.9.0 (#17722)"
+  },
+  {
+   "sha": "6029bd5a5a14d1cb0564ac2d991333fbe215d990",
+   "date": "2026-11-13T14:03:30Z",
+   "msg": "reference: remove implied meaning (#17731)"
+  },
+  {
+   "sha": "bcee0025b304dd27ffea167ab3826da1fb627799",
+   "date": "2026-11-13T14:17:24Z",
+   "msg": "feat: Give each unit its own invocation timestamp"
+  },
+  {
+   "sha": "e4ade4fbfece8dcb56c59c3da8ba4a661c5c7de8",
+   "date": "2026-11-13T14:37:18Z",
+   "msg": "test: Verify freshness after rebuilding docs and rerunning build scripts"
+  },
+  {
+   "sha": "0880a0316dfdad9212855ef3fc2c26075b2c037b",
+   "date": "2026-11-13T14:37:31Z",
+   "msg": "feat: Track dependency freshness using invocation timestamps"
+  },
+  {
+   "sha": "2710fadf20ab9173adb2f79f860143ad8a58b618",
+   "date": "2026-11-13T18:57:47Z",
+   "msg": "fix(trim-paths): sanitize absolute source paths in fingerprint (#17556)"
+  },
+  {
+   "sha": "382ecb8707b82592bb7176ba62b07590c29dee35",
+   "date": "2026-11-13T20:05:37Z",
+   "msg": "Reworked output mtime tracking (#17732)"
+  }
+ ]
+}

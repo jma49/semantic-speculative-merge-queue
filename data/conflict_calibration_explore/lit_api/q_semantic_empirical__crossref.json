@@ -1,0 +1,1235 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 7110359,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       31
+      ]
+     ],
+     "date-time": "2026-07-31T22:39:57Z",
+     "timestamp": 1785537597714,
+     "version": "3.56.0"
+    },
+    "reference-count": 58,
+    "publisher": "IEEE",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1109/saner.2019.8668012",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       19
+      ]
+     ],
+     "date-time": "2019-03-19T01:30:10Z",
+     "timestamp": 1552959010000
+    },
+    "page": "151-162",
+    "source": "Crossref",
+    "is-referenced-by-count": 28,
+    "title": [
+     "Are Refactorings to Blame? An Empirical Study of Refactorings in Merge Conflicts"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Mehran",
+      "family": "Mahmoudi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sarah",
+      "family": "Nadi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Nikolaos",
+      "family": "Tsantalis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.1994.336770"
+     },
+     {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/197320.197403"
+     },
+     {
+      "key": "ref33",
+      "first-page": "352",
+      "article-title": "CVS ii: Parallelizing software development",
+      "volume": "341",
+      "author": "berliner",
+      "year": "1990",
+      "journal-title": "Proceedings of the USENIX Winter 1990 Technical Conference"
+     },
+     {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-39038-8_23"
+     },
+     {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2011.41"
+     },
+     {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1147/sj.282.0294"
+     },
+     {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111071"
+     },
+     {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2005.6"
+     },
+     {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/3-540-60578-9_14"
+     },
+     {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/111062.111082"
+     },
+     {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSME.2017.53"
+     },
+     {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2351676.2351694"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1984642.1984645"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "crossref",
+      "first-page": "45",
+      "DOI": "10.1109/MS.2006.122",
+      "article-title": "Distribution dimensions in software development projects: A taxonomy",
+      "volume": "23",
+      "author": "gumm",
+      "year": "2006",
+      "journal-title": "IEEE Software"
+     },
+     {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2145204.2145396"
+     },
+     {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597073.2597118"
+     },
+     {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2568225.2568260"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2016.01.004"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2786805.2786850"
+     },
+     {
+      "key": "ref26",
+      "author": "field",
+      "year": "2012",
+      "journal-title": "Discovering Statistics Using R"
+     },
+     {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-017-9512-6"
+     },
+     {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2012.6405293"
+     },
+     {
+      "key": "ref51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICPC.2017.38"
+     },
+     {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSM.2010.5609577"
+     },
+     {
+      "key": "ref57",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1882291.1882353"
+     },
+     {
+      "key": "ref56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227192"
+     },
+     {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227191"
+     },
+     {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/11785477_24"
+     },
+     {
+      "key": "ref53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/353171.353183"
+     },
+     {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1985793.1985815"
+     },
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2017.8115665"
+     },
+     {
+      "key": "ref11",
+      "article-title": "Detecting renamings in threeway merging",
+      "volume": "4",
+      "author": "angyal",
+      "year": "2007",
+      "journal-title": "Acta Polytechnica Hungarica"
+     },
+     {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3133883"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3180155.3180206"
+     },
+     {
+      "key": "ref13",
+      "author": "fowler",
+      "year": "1999",
+      "journal-title": "Refactoring Improving the Design of Existing Code"
+     },
+     {
+      "key": "ref14",
+      "article-title": "Streamed lines: Branching patterns for parallel software development",
+      "volume": "98",
+      "author": "appleton",
+      "year": "1998",
+      "journal-title": "Proceedings of PLoP"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2004.1265817"
+     },
+     {
+      "key": "ref16",
+      "author": "demeyer",
+      "year": "2009",
+      "journal-title": "Object-Oriented Reengineering Patterns"
+     },
+     {
+      "key": "ref17",
+      "year": "0"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597073.2597074"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2635868.2635922"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MC.2002.1033025"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2393596.2393659"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2393596.2393648"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2007.71"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2015.05.024"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3196398.3196434"
+     },
+     {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3196398.3196437"
+     },
+     {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10515-017-0227-0"
+     },
+     {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1137983.1138011"
+     },
+     {
+      "key": "ref47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SCAM.2012.20"
+     },
+     {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SANER.2016.46"
+     },
+     {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/201055.201056"
+     },
+     {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-84800-031-5_9"
+     },
+     {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICSE.2012.6227180"
+     }
+    ],
+    "event": {
+     "name": "2019 IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+     "location": "Hangzhou, China",
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        2,
+        24
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2019,
+        2,
+        27
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2019 IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/8663526/8667965/08668012.pdf?arnumber=8668012",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       18
+      ]
+     ],
+     "date-time": "2022-07-18T14:51:34Z",
+     "timestamp": 1658155894000
+    },
+    "score": 27.9903,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/8668012/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    },
+    "references-count": 58,
+    "URL": "https://doi.org/10.1109/saner.2019.8668012",
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T18:10:40Z",
+     "timestamp": 1795630240634,
+     "version": "4.11.3"
+    },
+    "reference-count": 41,
+    "publisher": "Sociedade Brasileira de Computa\u00e7\u00e3o",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "abstract": "<jats:p>AI coding agents such as Claude Code, OpenAI Codex, GitHub Copilot, Cursor, and Devin now open pull requests (PRs) at scale, making merge conflict resolution an increasingly important part of AI-assisted software development. Yet no prior study has examined who resolves these conflicts or how conflict resolution strategies differ across agents and from humans. We present the first study of who resolves these conflicts and how conflict resolution strategies differ across agents and from humans, analyzing 14,960 conflicting internal merge commits from 12,299 AI-authored PRs. Three findings emerge. First, agents rarely resolve the conflicts they produce: humans author 14,386 (96.1%) of conflicting merge commits, and agents\u2019 self resolution rates differ by nearly 60\u00d7 across vendors. Second, agents exhibit no common conflict resolution behaviour. Strategy profiles range from statistically indistinguishable from humans to strongly divergent, while pairwise agent comparisons range from near identical to almost disjoint. Third, two of the five agents derive more than 80% of their observed self resolution profile from a single repository, revealing a single repository concentration that must be accounted for before interpreting per agent behaviour. These findings argue against treating AI coding agents as a homogeneous class and instead motivate vendor specific merge tooling, evaluation, and CI safeguards.</jats:p>",
+    "DOI": "10.5753/sbes.2026.26129",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T17:07:14Z",
+     "timestamp": 1795626434000
+    },
+    "page": "474-484",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "How AI Coding Agents Resolve Merge Conflicts: An Empirical Study"
+    ],
+    "prefix": "10.5753",
+    "author": [
+     {
+      "given": "Heleno de Souza",
+      "family": "Campos Junior",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Leonardo Gresta Paulino",
+      "family": "Murta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "3742",
+    "published-online": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       8
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Paola Accioly, Paulo Borba, and Guilherme Cavalcanti. 2018. Understanding SemiStructuredMerge Conflict Characteristics in Open-Source Java Projects. Empirical Software Engineering 23, 4 (2018), 2051\u20132085. DOI: <a href=\"https://doi.org/10.1007/s10664-017-9586-1\"target=\"_blank\">10.1007/s10664-017-9586-1</a>",
+      "DOI": "10.1007/s10664-017-9586-1"
+     },
+     {
+      "key": "2",
+      "unstructured": "Alan Agresti. 2013. Categorical Data Analysis (3 ed.). Wiley, Hoboken, New Jersey."
+     },
+     {
+      "key": "3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Waad Aldndni, Na Meng, and Francisco Servant. 2023. Automatic Prediction of Developers\u2019 Resolutions for Software Merge Conflicts. Journal of Systems and Software 206 (2023), 111836. DOI: <a href=\"https://doi.org/10.1016/j.jss.2023.111836\"target=\"_blank\">10.1016/j.jss.2023.111836</a>",
+      "DOI": "10.1016/j.jss.2023.111836"
+     },
+     {
+      "key": "4",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Mahmoud Alfadel, Diego Elias Costa, Emad Shihab, and Mouafak Mkhallalati. 2021. On the Use of Dependabot Security Pull Requests. In Proceedings of the 18th International Conference on Mining Software Repositories (MSR \u201921). IEEE, Madrid, Spain, 254\u2013265. DOI: <a href=\"https://doi.org/10.1109/MSR52588.2021.00037\"target=\"_blank\">10.1109/MSR52588.2021.00037</a>",
+      "DOI": "10.1109/MSR52588.2021.00037"
+     },
+     {
+      "key": "5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sven Apel, J\u00f6rg Liebig, Benjamin Brandl, Christian Lengauer, and Christian K\u00e4stner. 2011. Semistructured Merge: Rethinking Merge in Revision Control Systems. In Proceedings of the 19th ACM SIGSOFT Symposium and the 13th European Conference on Foundations of Software Engineering (ESEC/FSE \u201911). ACM, Szeged, Hungary, 190\u2013200. DOI: <a href=\"https://doi.org/10.1145/2025113.2025141\"target=\"_blank\">10.1145/2025113.2025141</a>",
+      "DOI": "10.1145/2025113.2025141"
+     },
+     {
+      "key": "6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Wicher Bergsma. 2013. A bias-correction for Cram\u00e9r\u2019s V and Tschuprow\u2019s T. Journal of the Korean Statistical Society 42, 3 (2013), 323\u2013328. DOI: <a href=\"https://doi.org/10.1016/j.jkss.2012.10.002\"target=\"_blank\">10.1016/j.jkss.2012.10.002</a>",
+      "DOI": "10.1016/j.jkss.2012.10.002"
+     },
+     {
+      "key": "7",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Alexander Boll, Yael van Dok, Manuel Ohrndorf, Alexander Schulthei\u00df, and Timo Kehrer. 2024. Towards Semi-Automated Merge Conflict Resolution: Is It Easier Than We Expected?. In Proceedings of the 28th International Conference on Evaluation and Assessment in Software Engineering (EASE \u201924). ACM, Salerno, Italy, 282\u2013292. DOI: <a href=\"https://doi.org/10.1145/3661167.3661197\"target=\"_blank\">10.1145/3661167.3661197</a>",
+      "DOI": "10.1145/3661167.3661197"
+     },
+     {
+      "key": "8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Caius Brindescu, Iftekhar Ahmed, Rafael Leano, and Anita Sarma. 2020. Planning for Untangling: Predicting the Difficulty of Merge Conflicts. In Proceedings of the 42nd IEEE/ACM International Conference on Software Engineering (ICSE \u201920). ACM, Seoul, South Korea, 801\u2013811. DOI: <a href=\"https://doi.org/10.1145/3377811.3380308\"target=\"_blank\">10.1145/3377811.3380308</a>",
+      "DOI": "10.1145/3377811.3380344"
+     },
+     {
+      "key": "9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. 2011. Proactive Detection of Collaboration Conflicts. In Proceedings of the 19th ACM SIGSOFT Symposium and the 13th European Conference on Foundations of Software Engineering (ESEC/FSE \u201911). ACM, Szeged, Hungary, 168\u2013178. DOI: <a href=\"https://doi.org/10.1145/2025113.2025139\"target=\"_blank\">10.1145/2025113.2025139</a>",
+      "DOI": "10.1145/2025113.2025139"
+     },
+     {
+      "key": "10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Heleno de Souza Campos Junior, Gleiph Ghiotto L. de Menezes, M\u00e1rcio de Oliveira Barros, Andr\u00e9 van der Hoek, and Leonardo Gresta Paulino Murta. 2026. Towards a Feasible Evaluation Function for Search-Based Merge Conflict Resolution. ACM Transactions on Software Engineering and Methodology 35, 5, Article 131 (April 2026), 35 pages. DOI: <a href=\"https://doi.org/10.1145/3748256\"target=\"_blank\">10.1145/3748256</a>",
+      "DOI": "10.1145/3748256"
+     },
+     {
+      "key": "11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Heleno de S. Campos Junior, Gleiph Ghiotto L. de Menezes, M\u00e1rcio de Oliveira Barros, Andr\u00e9 van der Hoek, and Leonardo Gresta Paulino Murta. 2022. Towards Merge Conflict Resolution by Combining Existing Lines of Code. In Proceedings of the 36th Brazilian Symposium on Software Engineering (SBES \u201922). ACM, Maring\u00e1, Brazil, 425\u2013434. DOI: <a href=\"https://doi.org/10.1145/3555228.3555229\"target=\"_blank\">10.1145/3555228.3555229</a>",
+      "DOI": "10.1145/3555228.3555229"
+     },
+     {
+      "key": "12",
+      "unstructured": "Heleno de Souza Campos Junior and Leonardo Gresta Paulino Murta. 2026. Agentic Conflicts: Dataset. DOI: <a href=\"https://doi.org/10.6084/m9.figshare.32159415\"target=\"_blank\">10.6084/m9.figshare.32159415</a>."
+     },
+     {
+      "key": "13",
+      "unstructured": "Heleno de Souza Campos Junior and Leonardo Gresta Paulino Murta. 2026. Agentic Conflicts: Replication Package (v1.0.0). DOI: <a href=\"https://doi.org/10.5281/zenodo.22131603\"target=\"_blank\">10.5281/zenodo.22131603</a>."
+     },
+     {
+      "key": "14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Guilherme Cavalcanti, Paulo Borba, Georg Seibt, and Sven Apel. 2019. The Impact of Structure on Software Merging: Semistructured versus Structured Merge. In Proceedings of the 34th IEEE/ACM International Conference on Automated Software Engineering (ASE \u201919). IEEE, San Diego, CA, USA, 1002\u20131013. DOI: <a href=\"https://doi.org/10.1109/ASE.2019.00097\"target=\"_blank\">10.1109/ASE.2019.00097</a>",
+      "DOI": "10.1109/ASE.2019.00097"
+     },
+     {
+      "key": "15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Norman Cliff. 1993. Dominance statistics: Ordinal analyses to answer ordinal questions. Psychological Bulletin 114, 3 (1993), 494\u2013509. DOI: <a href=\"https://doi.org/10.1037/0033-2909.114.3.494\"target=\"_blank\">10.1037/0033-2909.114.3.494</a>",
+      "DOI": "10.1037/0033-2909.114.3.494"
+     },
+     {
+      "key": "16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "William G. Cochran. 1954. Some Methods for Strengthening the Common \ud835\udf122 Tests. Biometrics 10, 4 (1954), 417\u2013451. DOI: <a href=\"https://doi.org/10.2307/3001616\"target=\"_blank\">10.2307/3001616</a>",
+      "DOI": "10.2307/3001616"
+     },
+     {
+      "key": "17",
+      "unstructured": "Jacob Cohen. 1988. Statistical Power Analysis for the Behavioral Sciences (2 ed.). Lawrence Erlbaum Associates, New Jersey."
+     },
+     {
+      "key": "18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Elizabeth Dinella, Todd Mytkowicz, Alexey Svyatkovskiy, Christian Bird, Mayur Naik, and Shuvendu Lahiri. 2023. DeepMerge: Learning to Merge Programs. IEEE Transactions on Software Engineering 49, 4 (2023), 1599\u20131614. DOI: <a href=\"https://doi.org/10.1109/TSE.2022.3183955\"target=\"_blank\">10.1109/TSE.2022.3183955</a>",
+      "DOI": "10.1109/TSE.2022.3183955"
+     },
+     {
+      "key": "19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Jinhao Dong, Qihao Zhu, Zeyu Sun, Yiling Lou, and Dan Hao. 2023. Merge Conflict Resolution: Classification or Generation?. In Proceedings of the 38th IEEE/ACM International Conference on Automated Software Engineering (ASE \u201923). IEEE, Luxembourg, Luxembourg, 1652\u20131664. DOI: <a href=\"https://doi.org/10.1109/ASE56229.2023.00155\"target=\"_blank\">10.1109/ASE56229.2023.00155</a>",
+      "DOI": "10.1109/ASE56229.2023.00155"
+     },
+     {
+      "key": "20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Olive Jean Dunn. 1964. Multiple Comparisons Using Rank Sums. Technometrics 6, 3 (1964), 241\u2013252. DOI: <a href=\"https://doi.org/10.1080/00401706.1964.10490181\"target=\"_blank\">10.1080/00401706.1964.10490181</a>",
+      "DOI": "10.1080/00401706.1964.10490181"
+     },
+     {
+      "key": "21",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Paulo Elias, Heleno de S. Campos Junior, Eduardo Ogasawara, and Leonardo Gresta Paulino Murta. 2023. Towards Accurate Recommendations of Merge Conflicts Resolution Strategies. Information and Software Technology 164 (2023), 107332. DOI: <a href=\"https://doi.org/10.1016/j.infsof.2023.107332\"target=\"_blank\">10.1016/j.infsof.2023.107332</a>",
+      "DOI": "10.1016/j.infsof.2023.107332"
+     },
+     {
+      "key": "22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gleiph Ghiotto, Leonardo Murta, M\u00e1rcio Barros, and Andr\u00e9 van der Hoek. 2020. On the Nature of Merge Conflicts: A Study of 2,731 Open Source Java Projects Hosted by GitHub. IEEE Transactions on Software Engineering 46, 8 (2020), 892\u2013915. DOI: <a href=\"https://doi.org/10.1109/TSE.2018.2871083\"target=\"_blank\">10.1109/TSE.2018.2871083</a>",
+      "DOI": "10.1109/TSE.2018.2871083"
+     },
+     {
+      "key": "23",
+      "unstructured": "Sture Holm. 1979. A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics 6, 2 (1979), 65\u201370. <a href=\"http://www.jstor.org/stable/4615733\"target=\"_blank\">[link]</a>"
+     },
+     {
+      "key": "24",
+      "unstructured": "Carlos E. Jimenez, John Yang, AlexanderWettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik R. Narasimhan. 2024. SWE-bench: Can Language Models Resolve Real-World GitHub Issues?. In Proceedings of the 12th International Conference on Learning Representations (ICLR 2024). <a href=\"https://openreview.net/forum?idVTF8yNQM66=\"target=\"_blank\">[link]</a>"
+     },
+     {
+      "key": "25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bakhtiar Khan Kasi and Anita Sarma. 2013. Cassandra: Proactive Conflict Minimization Through Optimized Task Scheduling. In Proceedings of the 35th International Conference on Software Engineering (ICSE \u201913). IEEE, San Francisco, CA, USA, 732\u2013741. DOI: <a href=\"https://doi.org/10.1109/ICSE.2013.6606619\"target=\"_blank\">10.1109/ICSE.2013.6606619</a>",
+      "DOI": "10.1109/ICSE.2013.6606619"
+     },
+     {
+      "key": "26",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Olaf Le\u00dfenich, Janet Siegmund, Sven Apel, Christian K\u00e4stner, and Claus Hunsen. 2018. Indicators for Merge Conflicts in the Wild: Survey and Empirical Study. Automated Software Engineering 25, 2 (2018), 279\u2013313. DOI: <a href=\"https://doi.org/10.1007/s10515-0170227-0\"target=\"_blank\">10.1007/s10515-0170227-0</a>",
+      "DOI": "10.1007/s10515-017-0227-0"
+     },
+     {
+      "key": "27",
+      "unstructured": "Hao Li, Haoxiang Zhang, and Ahmed E. Hassan. 2025. The Rise of AI Teammates in Software Engineering (SE 3.0): How Autonomous Coding Agents Are Reshaping Software Engineering. arXiv:2507.15003. arXiv:2507.15003 [cs.SE]"
+     },
+     {
+      "key": "28",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hao Li, Haoxiang Zhang, and Ahmed E. Hassan. 2026. AIDev: Studying AI Coding Agents on GitHub. arXiv:2602.09185. arXiv:2602.09185 [cs.SE]",
+      "DOI": "10.1145/3793302.3797249"
+     },
+     {
+      "key": "29",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tom Mens. 2002. A State-of-the-Art Survey on Software Merging. IEEE Transactions on Software Engineering 28, 5 (2002), 449\u2013462. DOI: <a href=\"https://doi.org/10.1109/TSE.2002.1000449\"target=\"_blank\">10.1109/TSE.2002.1000449</a>",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Nicholas Nelson, Caius Brindescu, Shane McKee, Anita Sarma, and Danny Dig. 2019. The Life-Cycle of Merge Conflicts: Processes, Barriers, and Strategies. Empirical Software Engineering 24, 5 (2019), 2863\u20132906. DOI: <a href=\"https://doi.org/10.1007/s10664-0189674-x\"target=\"_blank\">10.1007/s10664-0189674-x</a>",
+      "DOI": "10.1007/s10664-018-9674-x"
+     },
+     {
+      "key": "31",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Daniel Ogenrwot and John Businge. 2026. AgenticFlict: A Large-Scale Dataset of Merge Conflicts in AI Coding Agent Pull Requests on GitHub. arXiv:2604.03551. arXiv:2604.03551 [cs.SE]",
+      "DOI": "10.1145/3805760.3814923"
+     },
+     {
+      "key": "32",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Moein Owhadi-Kareshk, Sarah Nadi, and Julia Rubin. 2019. Predicting Merge Conflicts in Collaborative Software Development. In Proceedings of the 13th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM \u201919). IEEE, Copenhagen, Denmark, 292\u2013301. DOI: <a href=\"https://doi.org/10.1109/ESEM.2019.8870173\"target=\"_blank\">10.1109/ESEM.2019.8870173</a>",
+      "DOI": "10.1109/ESEM.2019.8870173"
+     },
+     {
+      "key": "33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rangeet Pan, Vu Le, Nachiappan Nagappan, Sumit Gulwani, Shuvendu Lahiri, and Mike Kaufman. 2021. Can Program Synthesis Be Used to Learn Merge Conflict Resolutions? An Empirical Analysis. In Proceedings of the 43rd IEEE/ACM International Conference on Software Engineering (ICSE \u201921). IEEE, Madrid, Spain, 785\u2013796. DOI: <a href=\"https://doi.org/10.1109/ICSE43902.2021.00077\"target=\"_blank\">10.1109/ICSE43902.2021.00077</a>",
+      "DOI": "10.1109/ICSE43902.2021.00077"
+     },
+     {
+      "key": "34",
+      "unstructured": "Sida Peng, Eirini Kalliamvakou, Peter Cihon, and Mert Demirer. 2023. The Impact of AI onDeveloper Productivity: Evidence fromGitHub Copilot. arXiv:2302.06590. arXiv:2302.06590 [cs.SE]"
+     },
+     {
+      "key": "35",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Bowen Shen and Na Meng. 2024. ConflictBench: A Benchmark to Evaluate Software Merge Tools. Journal of Systems and Software 214 (2024), 112084. DOI: <a href=\"https://doi.org/10.1016/j.jss.2024.112084\"target=\"_blank\">10.1016/j.jss.2024.112084</a>",
+      "DOI": "10.1016/j.jss.2024.112084"
+     },
+     {
+      "key": "36",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Chaochao Shen, Wenhua Yang, Minxue Pan, and Yu Zhou. 2023. Git Merge Conflict Resolution Leveraging Strategy Classification and LLM. In Proceedings of the 23rd IEEE International Conference on Software Quality, Reliability, and Security (QRS \u201923). IEEE, ChiangMai, Thailand, 228\u2013237. DOI: <a href=\"https://doi.org/10.1109/QRS60937.2023.00031\"target=\"_blank\">10.1109/QRS60937.2023.00031</a>",
+      "DOI": "10.1109/QRS60937.2023.00031"
+     },
+     {
+      "key": "37",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Alexey Svyatkovskiy, Sarah Fakhoury, Negar Ghorbani, Todd Mytkowicz, Elizabeth Dinella, Christian Bird, Jinu Jang, Neel Sundaresan, and Shuvendu K. Lahiri. 2022. ProgramMerge Conflict Resolution via Neural Transformers. In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE \u201922). ACM, Singapore, Singapore, 822\u2013833. DOI: <a href=\"https://doi.org/10.1145/3540250.3549163\"target=\"_blank\">10.1145/3540250.3549163</a>",
+      "DOI": "10.1145/3540250.3549163"
+     },
+     {
+      "key": "38",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gustavo Vale, Claus Hunsen, Eduardo Figueiredo, and Sven Apel. 2022. Challenges of Resolving Merge Conflicts: A Mining and Survey Study. IEEE Transactions on Software Engineering 48, 12 (2022), 4964\u20134985. DOI: <a href=\"https://doi.org/10.1109/TSE.2021.3130098\"target=\"_blank\">10.1109/TSE.2021.3130098</a>",
+      "DOI": "10.1109/TSE.2021.3130098"
+     },
+     {
+      "key": "39",
+      "unstructured": "Junjie Wang, Hao Huang, Yue Liu, Zixuan Xu, Xuan Hu, Lingming Yang, Zhenchang Xing, Xuming Yang, and Qing Wang. 2024. A Survey on Large Language Model-Based Agents for Software Engineering. arXiv:2409.02977. arXiv:2409.02977 [cs.SE]"
+     },
+     {
+      "key": "40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Edwin Bidwell Wilson. 1927. Probable Inference, the Law of Succession, and Statistical Inference. J. Amer. Statist. Assoc. 22, 158 (1927), 209\u2013212. DOI: <a href=\"https://doi.org/10.1080/01621459.1927.10502953\"target=\"_blank\">10.1080/01621459.1927.10502953</a>",
+      "DOI": "10.1080/01621459.1927.10502953"
+     },
+     {
+      "key": "41",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Claes Wohlin, Per Runeson, Martin H\u00f6st, Magnus C Ohlsson, Bj\u00f6rn Regnell, Anders Wessl\u00e9n, et al. 2012. Experimentation in Software Engineering. Vol. 236. Springer, Berlin, Germany. DOI: <a href=\"https://doi.org/10.1007/978-3-642-29044-2\"target=\"_blank\">10.1007/978-3-642-29044-2</a>",
+      "DOI": "10.1007/978-3-642-29044-2"
+     }
+    ],
+    "event": {
+     "name": "Simp\u00f3sio Brasileiro de Engenharia de Software",
+     "location": "Brasil",
+     "acronym": "SBES 2026",
+     "number": "40"
+    },
+    "container-title": [
+     "Anais do XL Simp\u00f3sio Brasileiro de Engenharia de Software (SBES 2026)"
+    ],
+    "link": [
+     {
+      "URL": "https://sol.sbc.org.br/index.php/sbes/article/download/47182/46938",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://sol.sbc.org.br/index.php/sbes/article/download/47182/46938",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T17:16:17Z",
+     "timestamp": 1795626977000
+    },
+    "score": 27.86489,
+    "resource": {
+     "primary": {
+      "URL": "https://sol.sbc.org.br/index.php/sbes/article/view/47182"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       8
+      ]
+     ]
+    },
+    "references-count": 41,
+    "URL": "https://doi.org/10.5753/sbes.2026.26129",
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       8
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T04:10:23Z",
+     "timestamp": 1750219823724,
+     "version": "3.41.0"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 23,
+    "publisher": "ACM",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         9,
+         25
+        ]
+       ],
+       "date-time": "2023-09-25T00:00:00Z",
+       "timestamp": 1695600000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       25
+      ]
+     ]
+    },
+    "DOI": "10.1145/3613372.3613402",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       25
+      ]
+     ],
+     "date-time": "2023-09-25T22:19:27Z",
+     "timestamp": 1695680367000
+    },
+    "page": "89-98",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "An empirical study of the relationship between refactorings and merge conflicts in Javascript code"
+    ],
+    "prefix": "10.1145",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0004-6057-6308",
+      "authenticated-orcid": false,
+      "given": "Jos\u00e9 Glauber",
+      "family": "Oliveira",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Federal University of Campina Grande, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-9450-831X",
+      "authenticated-orcid": false,
+      "given": "Melina",
+      "family": "Mongiovi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Federal University of Campina Grande, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7833-9069",
+      "authenticated-orcid": false,
+      "given": "Sabrina",
+      "family": "Souto",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State University of Para\u00edba, Brazil"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       25
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-017-9586-1"
+     },
+     {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ESEM.2017.12"
+     },
+     {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Aryclenio\u00a0Xavier Barros and Eiji Adachi. 2021. Bad Smells in Javascript-A Mapping Study. In Anais do IX Workshop de Visualiza\u00e7\u00e3o Evolu\u00e7\u00e3o e Manuten\u00e7\u00e3o de Software. SBC 1\u20135.",
+      "DOI": "10.5753/vem.2021.17208"
+     },
+     {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09735-4"
+     },
+     {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-021-10023-3"
+     },
+     {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ACCESS.2017.2682323"
+     },
+     {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SBES.2012.16"
+     },
+     {
+      "key": "e_1_3_2_1_8_1",
+      "volume-title": "11th European Conference",
+      "author": "Fowler Martin",
+      "year": "1997",
+      "unstructured": "Martin Fowler. 1997. Refactoring: Improving the design of existing code. In 11th European Conference. Jyv\u00e4skyl\u00e4, Finland."
+     },
+     {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/11531142_4"
+     },
+     {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SCAM.2006.16"
+     },
+     {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2018.2871083"
+     },
+     {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11219-019-09442-9"
+     },
+     {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/823454.823901"
+     },
+     {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SANER.2019.8668012"
+     },
+     {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2002.1000449"
+     },
+     {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s40411-018-0046-4"
+     },
+     {
+      "key": "e_1_3_2_1_17_1",
+      "volume-title": "Do code refactorings influence the merge effort?arXiv preprint arXiv:2305.06129",
+      "author": "Oliveira Andre",
+      "year": "2023",
+      "unstructured": "Andre Oliveira, Vania Neves, Alexandre Plastino, Ana\u00a0Carla Bibiano, Alessandro Garcia, and Leonardo Murta. 2023. Do code refactorings influence the merge effort?arXiv preprint arXiv:2305.06129 (2023)."
+     },
+     {
+      "volume-title": "Refactoring object-oriented frameworks",
+      "author": "Opdyke F",
+      "key": "e_1_3_2_1_18_1",
+      "unstructured": "William\u00a0F Opdyke. 1992. Refactoring object-oriented frameworks. University of Illinois at Urbana-Champaign."
+     },
+     {
+      "volume-title": "GitHub essentials. Vol.\u00a02",
+      "author": "Pipinellis Achilleas",
+      "key": "e_1_3_2_1_19_1",
+      "unstructured": "Achilleas Pipinellis. 2015. GitHub essentials. Vol.\u00a02. Packt Publishing."
+     },
+     {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1869459.1869485"
+     },
+     {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2020.2968072"
+     },
+     {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ASE.2019.00098"
+     },
+     {
+      "key": "e_1_3_2_1_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-019-09774-x"
+     }
+    ],
+    "event": {
+     "name": "SBES 2023: XXXVII Brazilian Symposium on Software Engineering",
+     "acronym": "SBES 2023",
+     "location": "Campo Grande Brazil"
+    },
+    "container-title": [
+     "Proceedings of the XXXVII Brazilian Symposium on Software Engineering"
+    ],
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/3613372.3613402",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3613372.3613402",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       17
+      ]
+     ],
+     "date-time": "2025-06-17T16:46:20Z",
+     "timestamp": 1750178780000
+    },
+    "score": 27.38844,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3613372.3613402"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       25
+      ]
+     ]
+    },
+    "references-count": 23,
+    "alternative-id": [
+     "10.1145/3613372.3613402",
+     "10.1145/3613372"
+    ],
+    "URL": "https://doi.org/10.1145/3613372.3613402",
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       25
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2023-09-25",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ },
+ "_query_url": "https://api.crossref.org/works?query.bibliographic=semantic%20merge%20conflicts%20empirical%20study&rows=3"
+}

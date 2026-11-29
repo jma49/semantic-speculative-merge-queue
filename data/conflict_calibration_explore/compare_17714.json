@@ -1,0 +1,93 @@
+{
+ "pr": 17714,
+ "pr_head": "2088785356ce0b3c0a1c39a390da4c323768a458",
+ "queue_parent": "cc00aa41d556e87fd062adf7a8660f1cbc142c42",
+ "merge_base": "8f71b6c11636d6895a003e605b892831eb26d948",
+ "merge_base_date": "2026-11-11T21:01:05Z",
+ "ahead_by": 10,
+ "files": [
+  "Cargo.lock",
+  "Cargo.toml",
+  "crates/cargo-util-schemas/Cargo.toml",
+  "crates/cargo-util-schemas/manifest.schema.json",
+  "crates/cargo-util-schemas/src/manifest/mod.rs",
+  "crates/cargo-util/Cargo.toml",
+  "crates/cargo-util/src/paths.rs",
+  "src/bin/cargo/cli.rs",
+  "src/bin/cargo/main.rs",
+  "src/compiler/build_runner/compilation_files.rs",
+  "src/compiler/custom_build.rs",
+  "src/compiler/fingerprint/mod.rs",
+  "src/compiler/layout.rs",
+  "src/compiler/mod.rs",
+  "src/ops/registry/cargo_info/view.rs",
+  "src/util/command_prelude.rs",
+  "src/workspace/parser/mod.rs",
+  "src/workspace/parser/targets.rs",
+  "tests/testsuite/artifact_dep.rs",
+  "tests/testsuite/build_dir.rs",
+  "tests/testsuite/build_dir_fine_grain_locking.rs",
+  "tests/testsuite/build_dir_legacy.rs",
+  "tests/testsuite/cargo_info/specify_version_within_ws_and_match_with_lockfile/stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/direct1-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/direct2-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/transitive1-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/transitive2-stdout.term.svg",
+  "tests/testsuite/cargo_info/transitive_dependency_within_ws/ws-stdout.term.svg",
+  "tests/testsuite/cargo_info/within_ws/stdout.term.svg",
+  "tests/testsuite/cargo_info/within_ws_without_lockfile/stdout.term.svg",
+  "tests/testsuite/cargo_info/without_requiring_registry_auth/stdout.term.svg"
+ ],
+ "commits": [
+  {
+   "sha": "cc597edf73c957a20d78040ed07623ac4c0e0034",
+   "date": "2026-11-11T22:09:48Z",
+   "msg": "feat: OSC 8 link for package name in cargo info"
+  },
+  {
+   "sha": "8d711ba33e733fcfbc995009e3e71729cc5d4f4b",
+   "date": "2026-11-11T22:27:33Z",
+   "msg": "refactor(cli): Remove redundant allocations"
+  },
+  {
+   "sha": "e7155031f4a75f3ccf0f9bd529ad3074a7e0d0f3",
+   "date": "2026-11-11T22:44:15Z",
+   "msg": "feat: OSC 8 link for package name in cargo info (#17710)"
+  },
+  {
+   "sha": "68914bcfab69f40f858d4981930608ab99bc903a",
+   "date": "2026-11-11T22:45:06Z",
+   "msg": "refactor(cli): Minimie the scope of CommandInfo"
+  },
+  {
+   "sha": "d93d224d8fff4a82f628afb76baa2d2c5955ef86",
+   "date": "2026-11-11T22:54:52Z",
+   "msg": "fix(schema)!: Track the original type for StringOrVec"
+  },
+  {
+   "sha": "a5ddd0eb906b5eb93cfb5b79d6854a39df2a6588",
+   "date": "2026-11-11T22:55:34Z",
+   "msg": "chore(schemas): Bump for a breaking change"
+  },
+  {
+   "sha": "0a2d4c697121839929f080e539d3ccac11e4375d",
+   "date": "2026-11-12T04:57:04Z",
+   "msg": "refactor: Misc cleanup while playing with config (#17713)"
+  },
+  {
+   "sha": "09ddd95708d8174771b6e459ac1bf4b8623ccda1",
+   "date": "2026-11-12T15:27:59Z",
+   "msg": "refactor: Extracted the invoked.timestamp file path logic to CompilationFiles"
+  },
+  {
+   "sha": "9dc693282dcd7cba324efc84c4aa0646e9123d9a",
+   "date": "2026-11-12T16:23:33Z",
+   "msg": "fix: Unified invoked.timestamp location for compilation and build script units"
+  },
+  {
+   "sha": "cc00aa41d556e87fd062adf7a8660f1cbc142c42",
+   "date": "2026-11-12T17:50:44Z",
+   "msg": "Unified invoked.timestamp location for compilation and build script units (#17718)"
+  }
+ ]
+}

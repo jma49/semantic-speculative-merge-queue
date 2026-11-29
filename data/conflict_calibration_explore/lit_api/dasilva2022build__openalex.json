@@ -1,0 +1,3487 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 320188,
+  "db_response_time_ms": 227,
+  "page": 1,
+  "per_page": 3,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (Build conflicts in the wild) in the title, abstract, or full text",
+   "x_new_oql": "get works with (Build conflicts in the wild) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "Build conflicts in the wild",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:Build conflicts in the wild&per_page=3",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4221045018",
+   "doi": "https://doi.org/10.1002/smr.2441",
+   "title": "Build conflicts in the wild",
+   "display_name": "Build conflicts in the wild",
+   "alternate_titles": [],
+   "relevance_score": 194.6916,
+   "publication_year": 2022,
+   "publication_date": "2022-03-07",
+   "ids": {
+    "openalex": "https://openalex.org/W4221045018",
+    "doi": "https://doi.org/10.1002/smr.2441"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1002/smr.2441",
+    "doi": "https://doi.org/10.1002/smr.2441",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/smr.2441",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172359",
+     "display_name": "Journal of Software Evolution and Process",
+     "issn_l": "2047-7473",
+     "issn": [
+      "2047-7473",
+      "2047-7481"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "ccf-b",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Software: Evolution and Process",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4221045018"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5001086221",
+      "display_name": "L\u00e9uson Da Silva",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9086-9038",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9086-9038"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "L\u00e9uson Da Silva",
+     "raw_affiliation_strings": [
+      "Informatics Center, Federal University of Pernambuco, Recife, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-9086-9038",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Informatics Center, Federal University of Pernambuco, Recife, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5073460644",
+      "display_name": "Paulo Henrique Monteiro Borba",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0381-2843",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0381-2843"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Paulo Borba",
+     "raw_affiliation_strings": [
+      "Informatics Center, Federal University of Pernambuco, Recife, Brazil"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0381-2843",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Informatics Center, Federal University of Pernambuco, Recife, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5085194613",
+      "display_name": "Arthur Cez\u00e1rio Pires",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25112270",
+       "display_name": "Universidade Federal de Pernambuco",
+       "ror": "https://ror.org/047908t24",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Arthur Pires",
+     "raw_affiliation_strings": [
+      "Informatics Center, Federal University of Pernambuco, Recife, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Informatics Center, Federal University of Pernambuco, Recife, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I25112270"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5001086221"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I25112270"
+   ],
+   "apc_list": {
+    "value": 3950,
+    "currency": "USD",
+    "value_usd": 3950
+   },
+   "apc_paid": null,
+   "fwci": 1.6854,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 22,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.84617417,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 86,
+    "max": 99
+   },
+   "biblio": {
+    "volume": "34",
+    "issue": "4",
+    "first_page": "e2441",
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.9901999831199646,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.9901999831199646,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.00930000003427267,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11675",
+     "display_name": "Open Source Software Innovations",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1706",
+      "display_name": "Computer Science Applications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.7350000143051147
+    },
+    {
+     "id": "https://openalex.org/keywords/software-integration",
+     "display_name": "software integration",
+     "score": 0.628000020980835
+    },
+    {
+     "id": "https://openalex.org/keywords/open-source-java-projects",
+     "display_name": "open-source Java projects",
+     "score": 0.6899999976158142
+    },
+    {
+     "id": "https://openalex.org/keywords/variable-renaming",
+     "display_name": "variable renaming",
+     "score": 0.5609999895095825
+    },
+    {
+     "id": "https://openalex.org/keywords/travis-ci",
+     "display_name": "Travis CI",
+     "score": 0.49900001287460327
+    },
+    {
+     "id": "https://openalex.org/keywords/conflict-detection",
+     "display_name": "conflict detection",
+     "score": 0.4729999899864197
+    },
+    {
+     "id": "https://openalex.org/keywords/program-repair",
+     "display_name": "program repair",
+     "score": 0.6439999938011169
+    },
+    {
+     "id": "https://openalex.org/keywords/collaborative-software-development",
+     "display_name": "collaborative software development",
+     "score": 0.43299999833106995
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C197129107",
+     "wikidata": "https://www.wikidata.org/wiki/Q1921621",
+     "display_name": "Merge (version control)",
+     "level": 2,
+     "score": 0.8409780263900757
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7199810147285461
+    },
+    {
+     "id": "https://openalex.org/C548217200",
+     "wikidata": "https://www.wikidata.org/wiki/Q251",
+     "display_name": "Java",
+     "level": 2,
+     "score": 0.6384738683700562
+    },
+    {
+     "id": "https://openalex.org/C21711469",
+     "wikidata": "https://www.wikidata.org/wiki/Q1194317",
+     "display_name": "Conflict resolution",
+     "level": 2,
+     "score": 0.5980923771858215
+    },
+    {
+     "id": "https://openalex.org/C186644900",
+     "wikidata": "https://www.wikidata.org/wiki/Q194152",
+     "display_name": "Parsing",
+     "level": 2,
+     "score": 0.5796067714691162
+    },
+    {
+     "id": "https://openalex.org/C115903868",
+     "wikidata": "https://www.wikidata.org/wiki/Q80993",
+     "display_name": "Software engineering",
+     "level": 1,
+     "score": 0.5100317597389221
+    },
+    {
+     "id": "https://openalex.org/C2777904410",
+     "wikidata": "https://www.wikidata.org/wiki/Q7397",
+     "display_name": "Software",
+     "level": 2,
+     "score": 0.47511300444602966
+    },
+    {
+     "id": "https://openalex.org/C2522767166",
+     "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+     "display_name": "Data science",
+     "level": 1,
+     "score": 0.4228718876838684
+    },
+    {
+     "id": "https://openalex.org/C136764020",
+     "wikidata": "https://www.wikidata.org/wiki/Q466",
+     "display_name": "World Wide Web",
+     "level": 1,
+     "score": 0.3981753885746002
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.2287825047969818
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.18351343274116516
+    },
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.1128307580947876
+    },
+    {
+     "id": "https://openalex.org/C199539241",
+     "wikidata": "https://www.wikidata.org/wiki/Q7748",
+     "display_name": "Law",
+     "level": 1,
+     "score": 0.08244842290878296
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1002/smr.2441",
+     "doi": "https://doi.org/10.1002/smr.2441",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1002/smr.2441",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210172359",
+      "display_name": "Journal of Software Evolution and Process",
+      "issn_l": "2047-7473",
+      "issn": [
+       "2047-7473",
+       "2047-7481"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Software: Evolution and Process",
+     "raw_type": "journal-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [
+    {
+     "id": "https://openalex.org/G1196001168",
+     "display_name": null,
+     "funder_award_id": "APQ\u20100399\u20101.03/17",
+     "funder_id": "https://openalex.org/F4320323678",
+     "funder_display_name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco"
+    },
+    {
+     "id": "https://openalex.org/G324202424",
+     "display_name": null,
+     "funder_award_id": "465614/2014- 0",
+     "funder_id": "https://openalex.org/F4320322025",
+     "funder_display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico"
+    },
+    {
+     "id": "https://openalex.org/G5788523590",
+     "display_name": null,
+     "funder_award_id": "IBPG\u20100692\u20101.03/17",
+     "funder_id": "https://openalex.org/F4320323678",
+     "funder_display_name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco"
+    },
+    {
+     "id": "https://openalex.org/G707513427",
+     "display_name": null,
+     "funder_award_id": "88887.136410/2017\u201000",
+     "funder_id": "https://openalex.org/F4320321091",
+     "funder_display_name": "Coordena\u00e7\u00e3o de Aperfei\u00e7oamento de Pessoal de N\u00edvel Superior"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320321091",
+     "display_name": "Coordena\u00e7\u00e3o de Aperfei\u00e7oamento de Pessoal de N\u00edvel Superior",
+     "ror": "https://ror.org/00x0ma614"
+    },
+    {
+     "id": "https://openalex.org/F4320322025",
+     "display_name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+     "ror": "https://ror.org/03swz6y49"
+    },
+    {
+     "id": "https://openalex.org/F4320323678",
+     "display_name": "Funda\u00e7\u00e3o de Amparo \u00e0 Ci\u00eancia e Tecnologia do Estado de Pernambuco",
+     "ror": "https://ror.org/02te5rf52"
+    },
+    {
+     "id": "https://openalex.org/F4320324265",
+     "display_name": "Instituto Nacional de Ci\u00eancia e Tecnologia para Engenharia de Software",
+     "ror": "https://ror.org/00c70d758"
+    }
+   ],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 51,
+   "referenced_works": [
+    "https://openalex.org/W1423289960",
+    "https://openalex.org/W1592081868",
+    "https://openalex.org/W1913262293",
+    "https://openalex.org/W1965854491",
+    "https://openalex.org/W1979866694",
+    "https://openalex.org/W1991292921",
+    "https://openalex.org/W1995969252",
+    "https://openalex.org/W1996993752",
+    "https://openalex.org/W2007267771",
+    "https://openalex.org/W2037205567",
+    "https://openalex.org/W2040915209",
+    "https://openalex.org/W2048499643",
+    "https://openalex.org/W2049134176",
+    "https://openalex.org/W2065489029",
+    "https://openalex.org/W2069380438",
+    "https://openalex.org/W2116821290",
+    "https://openalex.org/W2125981604",
+    "https://openalex.org/W2154007683",
+    "https://openalex.org/W2155951198",
+    "https://openalex.org/W2161538570",
+    "https://openalex.org/W2167626029",
+    "https://openalex.org/W2169719505",
+    "https://openalex.org/W2297048691",
+    "https://openalex.org/W2339061030",
+    "https://openalex.org/W2347053969",
+    "https://openalex.org/W2408634597",
+    "https://openalex.org/W2469513535",
+    "https://openalex.org/W2559885217",
+    "https://openalex.org/W2703757306",
+    "https://openalex.org/W2732522303",
+    "https://openalex.org/W2741220297",
+    "https://openalex.org/W2755680275",
+    "https://openalex.org/W2761459579",
+    "https://openalex.org/W2767766464",
+    "https://openalex.org/W2767854151",
+    "https://openalex.org/W2768067395",
+    "https://openalex.org/W2776762819",
+    "https://openalex.org/W2922265848",
+    "https://openalex.org/W2943037519",
+    "https://openalex.org/W2954401434",
+    "https://openalex.org/W2973296283",
+    "https://openalex.org/W2979691253",
+    "https://openalex.org/W3000085978",
+    "https://openalex.org/W3000437183",
+    "https://openalex.org/W3000554390",
+    "https://openalex.org/W3004570974",
+    "https://openalex.org/W3097717691",
+    "https://openalex.org/W3132826558",
+    "https://openalex.org/W4233654496",
+    "https://openalex.org/W4233909901",
+    "https://openalex.org/W4254795600"
+   ],
+   "related_works": [
+    "https://openalex.org/W2954813749",
+    "https://openalex.org/W7124390236",
+    "https://openalex.org/W4283831104",
+    "https://openalex.org/W4313563779",
+    "https://openalex.org/W2890081359",
+    "https://openalex.org/W2888746717",
+    "https://openalex.org/W4417266221",
+    "https://openalex.org/W3132164479",
+    "https://openalex.org/W4312312843",
+    "https://openalex.org/W2776762819"
+   ],
+   "abstract_inverted_index": {
+    "When": [
+     0
+    ],
+    "collaborating,": [
+     1
+    ],
+    "developers": [
+     2,
+     164
+    ],
+    "often": [
+     3,
+     128,
+     139
+    ],
+    "create": [
+     4
+    ],
+    "and": [
+     5,
+     52,
+     54,
+     80,
+     95,
+     100
+    ],
+    "change": [
+     6
+    ],
+    "software": [
+     7
+    ],
+    "artifacts": [
+     8
+    ],
+    "without": [
+     9
+    ],
+    "being": [
+     10
+    ],
+    "fully": [
+     11
+    ],
+    "aware": [
+     12
+    ],
+    "of": [
+     13,
+     148,
+     157,
+     168,
+     179,
+     192,
+     195
+    ],
+    "team": [
+     14
+    ],
+    "members'": [
+     15
+    ],
+    "work.": [
+     16
+    ],
+    "While": [
+     17
+    ],
+    "such": [
+     18,
+     65
+    ],
+    "independence": [
+     19
+    ],
+    "is": [
+     20
+    ],
+    "essential": [
+     21
+    ],
+    "for": [
+     22
+    ],
+    "increasing": [
+     23
+    ],
+    "development": [
+     24
+    ],
+    "productivity,": [
+     25
+    ],
+    "it": [
+     26
+    ],
+    "might": [
+     27
+    ],
+    "also": [
+     28
+    ],
+    "result": [
+     29
+    ],
+    "in": [
+     30,
+     58
+    ],
+    "conflicts": [
+     31,
+     40,
+     99,
+     106
+    ],
+    "when": [
+     32,
+     44
+    ],
+    "integrating": [
+     33
+    ],
+    "developers'": [
+     34
+    ],
+    "contributions.": [
+     35
+    ],
+    "To": [
+     36,
+     63
+    ],
+    "better": [
+     37
+    ],
+    "understand": [
+     38
+    ],
+    "the": [
+     39,
+     83,
+     90,
+     132,
+     149,
+     166
+    ],
+    "revealed": [
+     41
+    ],
+    "by": [
+     42,
+     109,
+     115,
+     120,
+     125,
+     130,
+     146
+    ],
+    "failures": [
+     43
+    ],
+    "building": [
+     45
+    ],
+    "integrated": [
+     46
+    ],
+    "code,": [
+     47
+    ],
+    "we": [
+     48,
+     68,
+     186
+    ],
+    "investigate": [
+     49
+    ],
+    "their": [
+     50,
+     76,
+     101
+    ],
+    "frequency": [
+     51
+    ],
+    "structure": [
+     53
+    ],
+    "adopted": [
+     55
+    ],
+    "resolution": [
+     56,
+     102,
+     180
+    ],
+    "patterns": [
+     57,
+     181
+    ],
+    "451": [
+     59
+    ],
+    "open\u2010source": [
+     60
+    ],
+    "Java": [
+     61
+    ],
+    "projects.": [
+     62
+    ],
+    "detect": [
+     64
+    ],
+    "build": [
+     66,
+     78,
+     84,
+     98,
+     105
+    ],
+    "conflicts,": [
+     67
+    ],
+    "select": [
+     69
+    ],
+    "merge": [
+     70,
+     150
+    ],
+    "scenarios": [
+     71
+    ],
+    "from": [
+     72,
+     176
+    ],
+    "git": [
+     73
+    ],
+    "repositories,": [
+     74
+    ],
+    "parse": [
+     75
+    ],
+    "Travis": [
+     77
+    ],
+    "logs,": [
+     79
+    ],
+    "check": [
+     81
+    ],
+    "whether": [
+     82
+    ],
+    "error": [
+     85
+    ],
+    "messages": [
+     86
+    ],
+    "are": [
+     87,
+     107,
+     127,
+     138,
+     144
+    ],
+    "related": [
+     88
+    ],
+    "to": [
+     89,
+     182
+    ],
+    "merged": [
+     91
+    ],
+    "changes.": [
+     92
+    ],
+    "We": [
+     93
+    ],
+    "find": [
+     94
+    ],
+    "classify": [
+     96
+    ],
+    "239": [
+     97
+    ],
+    "patterns.": [
+     103
+    ],
+    "Most": [
+     104,
+     141
+    ],
+    "caused": [
+     108,
+     124
+    ],
+    "missing": [
+     110,
+     133
+    ],
+    "declarations": [
+     111,
+     137
+    ],
+    "removed": [
+     112,
+     136
+    ],
+    "or": [
+     113
+    ],
+    "renamed": [
+     114
+    ],
+    "one": [
+     116,
+     147
+    ],
+    "developer": [
+     117
+    ],
+    "but": [
+     118
+    ],
+    "referenced": [
+     119
+    ],
+    "another": [
+     121
+    ],
+    "developer.": [
+     122
+    ],
+    "Conflicts": [
+     123
+    ],
+    "renaming": [
+     126
+    ],
+    "resolved": [
+     129
+    ],
+    "updating": [
+     131
+    ],
+    "reference,": [
+     134
+    ],
+    "whereas": [
+     135
+    ],
+    "reintroduced.": [
+     140
+    ],
+    "fix": [
+     142,
+     184
+    ],
+    "commits": [
+     143
+    ],
+    "authored": [
+     145
+    ],
+    "scenario": [
+     151
+    ],
+    "contributors.": [
+     152
+    ],
+    "Based": [
+     153
+    ],
+    "on": [
+     154
+    ],
+    "our": [
+     155,
+     177
+    ],
+    "catalogue": [
+     156,
+     178
+    ],
+    "conflict": [
+     158,
+     169
+    ],
+    "causes,": [
+     159
+    ],
+    "awareness": [
+     160
+    ],
+    "tools": [
+     161,
+     173
+    ],
+    "could": [
+     162,
+     174
+    ],
+    "alert": [
+     163
+    ],
+    "about": [
+     165
+    ],
+    "risk": [
+     167
+    ],
+    "situations.": [
+     170
+    ],
+    "Program": [
+     171
+    ],
+    "repair": [
+     172
+    ],
+    "benefit": [
+     175
+    ],
+    "automatically": [
+     183
+    ],
+    "conflicts;": [
+     185
+    ],
+    "illustrate": [
+     187
+    ],
+    "that": [
+     188,
+     198
+    ],
+    "with": [
+     189
+    ],
+    "a": [
+     190,
+     196
+    ],
+    "proof": [
+     191
+    ],
+    "concept": [
+     193
+    ],
+    "implementation": [
+     194
+    ],
+    "tool": [
+     197
+    ],
+    "fixes": [
+     199
+    ],
+    "conflicts.": [
+     200
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4221045018",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 8
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 6
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-23T12:01:36.302904",
+   "created_date": "2022-04-03T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2951204232",
+   "doi": null,
+   "title": "Build and test conflicts in the wild",
+   "display_name": "Build and test conflicts in the wild",
+   "alternate_titles": [],
+   "relevance_score": 78.41495,
+   "publication_year": 2018,
+   "publication_date": "2018-02-19",
+   "ids": {
+    "openalex": "https://openalex.org/W2951204232",
+    "mag": "2951204232"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:americanae.aecid.es:2272129",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/29991",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400786",
+     "display_name": "Americanae (AECID Library)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "reponame:Reposit\u00f3rio Institucional da UFPE",
+    "raw_type": "info:eu-repo/semantics/masterThesis"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2951204232"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "dissertation",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://repositorio.ufpe.br/handle/123456789/29991",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5077405405",
+      "display_name": "L\u00e9uson M\u00e1rio Pedro da Silva",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "L\u00e9uson M\u00e1rio Pedro da Silva",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5077405405"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10260",
+    "display_name": "Software Engineering Research",
+    "score": 0.8604000210762024,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10260",
+     "display_name": "Software Engineering Research",
+     "score": 0.8604000210762024,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10430",
+     "display_name": "Software Engineering Techniques and Practices",
+     "score": 0.13760000467300415,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11675",
+     "display_name": "Open Source Software Innovations",
+     "score": 0.0005000000237487257,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1706",
+      "display_name": "Computer Science Applications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/merge-conflicts",
+     "display_name": "merge conflicts",
+     "score": 0.9959999918937683
+    },
+    {
+     "id": "https://openalex.org/keywords/collaborative-software-development",
+     "display_name": "collaborative software development",
+     "score": 0.7749999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/continuous-integration",
+     "display_name": "continuous integration",
+     "score": 0.7179999947547913
+    },
+    {
+     "id": "https://openalex.org/keywords/travis-ci",
+     "display_name": "Travis CI",
+     "score": 0.7099999785423279
+    },
+    {
+     "id": "https://openalex.org/keywords/maven",
+     "display_name": "MAVEN",
+     "score": 0.984000027179718
+    },
+    {
+     "id": "https://openalex.org/keywords/test-failure-analysis",
+     "display_name": "test failure analysis",
+     "score": 0.5849999785423279
+    },
+    {
+     "id": "https://openalex.org/keywords/java-projects",
+     "display_name": "Java projects",
+     "score": 0.5559999942779541
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C2777267654",
+     "wikidata": "https://www.wikidata.org/wiki/Q3519023",
+     "display_name": "Test (biology)",
+     "level": 2,
+     "score": 0.5213969349861145
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.28858399391174316
+    },
+    {
+     "id": "https://openalex.org/C18903297",
+     "wikidata": "https://www.wikidata.org/wiki/Q7150",
+     "display_name": "Ecology",
+     "level": 1,
+     "score": 0.08502197265625
+    }
+   ],
+   "mesh": [],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "pmh:oai:americanae.aecid.es:2272129",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/29991",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400786",
+      "display_name": "Americanae (AECID Library)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "reponame:Reposit\u00f3rio Institucional da UFPE",
+     "raw_type": "info:eu-repo/semantics/masterThesis"
+    },
+    {
+     "id": "pmh:oai:repositorio.ufpe.br:123456789/29991",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/29991",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402641",
+      "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4383465926",
+      "host_organization_name": "LA Referencia",
+      "host_organization_lineage": [
+       "https://openalex.org/I4383465926"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "instacron:UFPE",
+     "raw_type": "info:eu-repo/semantics/masterThesis"
+    },
+    {
+     "id": "mag:2951204232",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://repositorio.ufpe.br/bitstream/123456789/29991/1/DISSERTA%c3%87%c3%83O%20L%c3%a9uson%20M%c3%a1rio%20Pedro%20da%20Silva.pdf",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:americanae.aecid.es:2272129",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://repositorio.ufpe.br/handle/123456789/29991",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400786",
+     "display_name": "Americanae (AECID Library)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "reponame:Reposit\u00f3rio Institucional da UFPE",
+    "raw_type": "info:eu-repo/semantics/masterThesis"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W6996285658",
+    "https://openalex.org/W2801506385",
+    "https://openalex.org/W7096122319",
+    "https://openalex.org/W2897815665",
+    "https://openalex.org/W3109019802",
+    "https://openalex.org/W4206638503",
+    "https://openalex.org/W2796133733",
+    "https://openalex.org/W7095226572",
+    "https://openalex.org/W4240619426"
+   ],
+   "abstract_inverted_index": {
+    "Collaborative": [
+     0
+    ],
+    "software": [
+     1,
+     58,
+     387
+    ],
+    "development": [
+     2,
+     19,
+     33,
+     388
+    ],
+    "allows": [
+     3
+    ],
+    "developers": [
+     4,
+     26,
+     410
+    ],
+    "to": [
+     5,
+     8,
+     135,
+     180,
+     202,
+     212,
+     273,
+     295,
+     319,
+     332,
+     383,
+     390,
+     404,
+     409,
+     413
+    ],
+    "simultaneously": [
+     6
+    ],
+    "contribute": [
+     7
+    ],
+    "the": [
+     9,
+     48,
+     82,
+     125,
+     148,
+     168,
+     171,
+     177,
+     214,
+     217,
+     243,
+     271,
+     281,
+     304,
+     320,
+     353,
+     415,
+     422,
+     431
+    ],
+    "same": [
+     10
+    ],
+    "project": [
+     11,
+     335
+    ],
+    "performing": [
+     12
+    ],
+    "different": [
+     13,
+     32,
+     38,
+     66
+    ],
+    "activities.": [
+     14
+    ],
+    "Although": [
+     15,
+     216
+    ],
+    "this": [
+     16,
+     78
+    ],
+    "might": [
+     17
+    ],
+    "increase": [
+     18
+    ],
+    "productivity,": [
+     20
+    ],
+    "it": [
+     21
+    ],
+    "also": [
+     22,
+     175,
+     190,
+     236,
+     299,
+     314,
+     342
+    ],
+    "brings": [
+     23
+    ],
+    "conflicts": [
+     24,
+     75,
+     196,
+     221,
+     234,
+     254,
+     268,
+     284,
+     327,
+     359
+    ],
+    "among": [
+     25
+    ],
+    "contributions.": [
+     27,
+     184
+    ],
+    "Conflicts": [
+     28
+    ],
+    "may": [
+     29
+    ],
+    "arise": [
+     30
+    ],
+    "in": [
+     31,
+     77,
+     280,
+     430
+    ],
+    "phases:": [
+     34
+    ],
+    "during": [
+     35,
+     147,
+     303,
+     368
+    ],
+    "merging,": [
+     36
+    ],
+    "when": [
+     37,
+     46,
+     55,
+     411
+    ],
+    "contributions": [
+     39,
+     67,
+     424
+    ],
+    "are": [
+     40,
+     285,
+     292,
+     341
+    ],
+    "integrated": [
+     41
+    ],
+    "(merge": [
+     42
+    ],
+    "conflicts);": [
+     43,
+     53
+    ],
+    "after": [
+     44,
+     242,
+     310
+    ],
+    "integration,": [
+     45
+    ],
+    "building": [
+     47
+    ],
+    "integration": [
+     49,
+     109,
+     244
+    ],
+    "results": [
+     50,
+     205
+    ],
+    "fail": [
+     51
+    ],
+    "(build": [
+     52
+    ],
+    "or": [
+     54,
+     151,
+     301,
+     392
+    ],
+    "testing,": [
+     56
+    ],
+    "unexpected": [
+     57
+    ],
+    "behavior": [
+     59
+    ],
+    "happens": [
+     60
+    ],
+    "(test": [
+     61
+    ],
+    "conflicts).": [
+     62
+    ],
+    "To": [
+     63,
+     115
+    ],
+    "understand": [
+     64,
+     414
+    ],
+    "how": [
+     65
+    ],
+    "from": [
+     68,
+     100,
+     121,
+     186
+    ],
+    "merge": [
+     69,
+     98,
+     137,
+     195,
+     305,
+     365
+    ],
+    "scenarios": [
+     70,
+     99,
+     192
+    ],
+    "influence": [
+     71
+    ],
+    "build": [
+     72,
+     113,
+     130,
+     142,
+     149,
+     160,
+     164,
+     220,
+     233,
+     253,
+     267,
+     324,
+     346,
+     356,
+     371
+    ],
+    "and": [
+     73,
+     85,
+     110,
+     127,
+     209,
+     325,
+     347,
+     357
+    ],
+    "test": [
+     74,
+     152,
+     289,
+     316,
+     326,
+     348,
+     358,
+     397,
+     416,
+     432
+    ],
+    "occurrence,": [
+     76
+    ],
+    "thesis": [
+     79
+    ],
+    "we": [
+     80,
+     118,
+     174,
+     189,
+     229,
+     373,
+     420
+    ],
+    "investigate": [
+     81
+    ],
+    "frequency,": [
+     83
+    ],
+    "causes": [
+     84,
+     169,
+     251,
+     378
+    ],
+    "adopted": [
+     86,
+     321
+    ],
+    "resolution": [
+     87,
+     322
+    ],
+    "patterns": [
+     88
+    ],
+    "for": [
+     89,
+     107,
+     166,
+     344
+    ],
+    "these": [
+     90
+    ],
+    "conflicts.": [
+     91,
+     215,
+     317,
+     349
+    ],
+    "We": [
+     92
+    ],
+    "perform": [
+     93
+    ],
+    "an": [
+     94,
+     333,
+     406
+    ],
+    "empirical": [
+     95
+    ],
+    "study": [
+     96
+    ],
+    "evaluating": [
+     97
+    ],
+    "Java": [
+     101
+    ],
+    "projects": [
+     102,
+     126
+    ],
+    "that": [
+     103,
+     139,
+     193,
+     232,
+     269,
+     291,
+     379
+    ],
+    "use": [
+     104,
+     274
+    ],
+    "Travis": [
+     105
+    ],
+    "CI": [
+     106
+    ],
+    "continuous": [
+     108
+    ],
+    "Maven": [
+     111
+    ],
+    "as": [
+     112
+    ],
+    "manager.": [
+     114
+    ],
+    "identify": [
+     116
+    ],
+    "conflicts,": [
+     117,
+     372,
+     398
+    ],
+    "access": [
+     119
+    ],
+    "information": [
+     120
+    ],
+    "git": [
+     122
+    ],
+    "repositories": [
+     123
+    ],
+    "of": [
+     124,
+     219,
+     252,
+     265,
+     355,
+     364,
+     377
+    ],
+    "their": [
+     128,
+     155
+    ],
+    "associated": [
+     129
+    ],
+    "process.": [
+     131,
+     161
+    ],
+    "Filters": [
+     132
+    ],
+    "were": [
+     133,
+     328
+    ],
+    "applied": [
+     134,
+     382
+    ],
+    "select": [
+     136
+    ],
+    "commits": [
+     138,
+     157,
+     339
+    ],
+    "present": [
+     140
+    ],
+    "unsuccessful": [
+     141
+    ],
+    "processes": [
+     143
+    ],
+    "(caused": [
+     144
+    ],
+    "by": [
+     145,
+     198,
+     223,
+     239,
+     245,
+     287
+    ],
+    "problems": [
+     146,
+     259
+    ],
+    "creation": [
+     150
+    ],
+    "execution),": [
+     153
+    ],
+    "while": [
+     154
+    ],
+    "parent": [
+     156,
+     338
+    ],
+    "have": [
+     158,
+     230
+    ],
+    "successful": [
+     159
+    ],
+    "Besides": [
+     162
+    ],
+    "parsing": [
+     163
+    ],
+    "logs": [
+     165
+    ],
+    "identifying": [
+     167
+    ],
+    "behind": [
+     170
+    ],
+    "broken": [
+     172
+    ],
+    "builds,": [
+     173
+    ],
+    "parse": [
+     176
+    ],
+    "source": [
+     178
+    ],
+    "code": [
+     179
+    ],
+    "establish": [
+     181
+    ],
+    "interference": [
+     182
+    ],
+    "between": [
+     183
+    ],
+    "Different": [
+     185
+    ],
+    "previous": [
+     187
+    ],
+    "studies,": [
+     188
+    ],
+    "evaluate": [
+     191
+    ],
+    "caused": [
+     194,
+     222,
+     238,
+     286
+    ],
+    "fixed": [
+     197,
+     329
+    ],
+    "integrators,": [
+     199
+    ],
+    "leading": [
+     200
+    ],
+    "us": [
+     201
+    ],
+    "classify": [
+     203
+    ],
+    "our": [
+     204,
+     399
+    ],
+    "based": [
+     206
+    ],
+    "on": [
+     207,
+     256,
+     386
+    ],
+    "contributor": [
+     208,
+     224
+    ],
+    "integrator": [
+     210
+    ],
+    "changes": [
+     211,
+     225,
+     240
+    ],
+    "fix": [
+     213
+    ],
+    "number": [
+     218
+    ],
+    "is": [
+     226
+    ],
+    "high": [
+     227
+    ],
+    "(66,4%),": [
+     228
+    ],
+    "evidence": [
+     231,
+     354
+    ],
+    "can": [
+     235,
+     313,
+     380,
+     401
+    ],
+    "be": [
+     237,
+     381,
+     402
+    ],
+    "performed": [
+     241,
+     309
+    ],
+    "integrators": [
+     246
+    ],
+    "(33,6%).": [
+     247
+    ],
+    "The": [
+     248
+    ],
+    "most": [
+     249
+    ],
+    "recurrent": [
+     250
+    ],
+    "concentrate": [
+     255
+    ],
+    "static": [
+     257
+    ],
+    "semantic": [
+     258
+    ],
+    "(80%),": [
+     260
+    ],
+    "especially": [
+     261
+    ],
+    "Unavailable": [
+     262
+    ],
+    "Symbol": [
+     263
+    ],
+    "(52,8%": [
+     264
+    ],
+    "all": [
+     266
+    ],
+    "represents": [
+     270
+    ],
+    "attempt": [
+     272
+    ],
+    "a": [
+     275,
+     375
+    ],
+    "symbol": [
+     276
+    ],
+    "no": [
+     277
+    ],
+    "longer": [
+     278
+    ],
+    "available": [
+     279
+    ],
+    "project).": [
+     282
+    ],
+    "Test": [
+     283
+    ],
+    "failed": [
+     288
+    ],
+    "cases,": [
+     290
+    ],
+    "not": [
+     293
+    ],
+    "restricted": [
+     294
+    ],
+    "old": [
+     296,
+     334
+    ],
+    "tests": [
+     297,
+     311
+    ],
+    "but": [
+     298
+    ],
+    "new": [
+     300
+    ],
+    "updated": [
+     302
+    ],
+    "scenario.": [
+     306
+    ],
+    "Additional": [
+     307
+    ],
+    "analysis": [
+     308
+    ],
+    "execution": [
+     312
+    ],
+    "cause": [
+     315
+    ],
+    "Related": [
+     318
+    ],
+    "patterns,": [
+     323
+    ],
+    "without": [
+     330
+    ],
+    "returning": [
+     331
+    ],
+    "version.": [
+     336
+    ],
+    "Typically,": [
+     337
+    ],
+    "authors": [
+     340
+    ],
+    "responsible": [
+     343
+    ],
+    "fixing": [
+     345
+    ],
+    "Our": [
+     350
+    ],
+    "findings": [
+     351
+    ],
+    "bring": [
+     352
+    ],
+    "showing": [
+     360
+    ],
+    "they": [
+     361
+    ],
+    "occur": [
+     362
+    ],
+    "independent": [
+     363
+    ],
+    "conflict": [
+     366
+    ],
+    "occurrence": [
+     367
+    ],
+    "integration.": [
+     369
+    ],
+    "For": [
+     370,
+     396
+    ],
+    "define": [
+     374
+    ],
+    "catalog": [
+     376
+    ],
+    "assistive": [
+     384,
+     407
+    ],
+    "tools": [
+     385
+    ],
+    "aiming": [
+     389
+    ],
+    "avoid": [
+     391
+    ],
+    "treat": [
+     393
+    ],
+    "such": [
+     394
+    ],
+    "problems.": [
+     395
+    ],
+    "scripts": [
+     400
+    ],
+    "used": [
+     403
+    ],
+    "develop": [
+     405
+    ],
+    "tool": [
+     408
+    ],
+    "trying": [
+     412
+    ],
+    "case": [
+     417
+    ],
+    "failure": [
+     418
+    ],
+    "since": [
+     419
+    ],
+    "filter": [
+     421
+    ],
+    "parent\u2019s": [
+     423
+    ],
+    "informing": [
+     425
+    ],
+    "only": [
+     426
+    ],
+    "those": [
+     427
+    ],
+    "parts": [
+     428
+    ],
+    "involved": [
+     429
+    ],
+    "failure.": [
+     433
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2951204232",
+   "counts_by_year": [],
+   "updated_date": "2026-11-14T11:04:58.165337",
+   "created_date": "2019-06-27T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2011052619",
+   "doi": "https://doi.org/10.3106/041.036.0206",
+   "title": "Methods for Constructing a Wild Boar Relative-Density Map to Resolve Human-Wild Boar Conflicts",
+   "display_name": "Methods for Constructing a Wild Boar Relative-Density Map to Resolve Human-Wild Boar Conflicts",
+   "alternate_titles": [],
+   "relevance_score": 27.930168,
+   "publication_year": 2011,
+   "publication_date": "2011-06-01",
+   "ids": {
+    "openalex": "https://openalex.org/W2011052619",
+    "doi": "https://doi.org/10.3106/041.036.0206",
+    "mag": "2011052619"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.3106/041.036.0206",
+    "doi": "https://doi.org/10.3106/041.036.0206",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.3106/041.036.0206",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S153676216",
+     "display_name": "Mammal Study",
+     "issn_l": "1343-4152",
+     "issn": [
+      "1343-4152",
+      "1348-6160"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+     ],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mammal Study",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2011052619"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5006181629",
+      "display_name": "Takeshi Honda",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-3465-1907",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3465-1907"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Takeshi Honda",
+     "raw_affiliation_strings": [
+      "Yamanashi Prefecture Agricultural Research Center, 1100 Shimoimai Kai, Yamanashi, 400-0105, Japan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Yamanashi Prefecture Agricultural Research Center, 1100 Shimoimai Kai, Yamanashi, 400-0105, Japan",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5019701232",
+      "display_name": "Norihiro Kawauchi",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Norihiro Kawauchi",
+     "raw_affiliation_strings": [
+      "Yamanashi Prefecture Agricultural Research Center, 1100 Shimoimai Kai, Yamanashi, 400-0105, Japan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Yamanashi Prefecture Agricultural Research Center, 1100 Shimoimai Kai, Yamanashi, 400-0105, Japan",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5006181629"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.8648,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 23,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.69879801,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 86,
+    "max": 97
+   },
+   "biblio": {
+    "volume": "36",
+    "issue": "2",
+    "first_page": "79",
+    "last_page": "85"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10199",
+    "display_name": "Wildlife Ecology and Conservation",
+    "score": 0.9990000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2303",
+     "display_name": "Ecology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/23",
+     "display_name": "Environmental Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10199",
+     "display_name": "Wildlife Ecology and Conservation",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11913",
+     "display_name": "Animal Ecology and Behavior Studies",
+     "score": 0.0005000000237487257,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13388",
+     "display_name": "Rangeland and Wildlife Management",
+     "score": 0.00019999999494757503,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/wild-boar",
+     "display_name": "wild boar",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/crop-damage",
+     "display_name": "crop damage",
+     "score": 0.8999999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/selective-culling",
+     "display_name": "selective culling",
+     "score": 0.7829999923706055
+    },
+    {
+     "id": "https://openalex.org/keywords/catch-per-unit-effort",
+     "display_name": "catch per unit effort",
+     "score": 0.8569999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/wildlife-management",
+     "display_name": "wildlife management",
+     "score": 0.4699999988079071
+    },
+    {
+     "id": "https://openalex.org/keywords/topography",
+     "display_name": "topography",
+     "score": 0.5120000243186951
+    },
+    {
+     "id": "https://openalex.org/keywords/fencing",
+     "display_name": "fencing",
+     "score": 0.6269999742507935
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C2776222705",
+     "wikidata": "https://www.wikidata.org/wiki/Q58697",
+     "display_name": "Wild boar",
+     "level": 2,
+     "score": 0.9774857759475708
+    },
+    {
+     "id": "https://openalex.org/C52991690",
+     "wikidata": "https://www.wikidata.org/wiki/Q1740042",
+     "display_name": "Culling",
+     "level": 3,
+     "score": 0.7264612317085266
+    },
+    {
+     "id": "https://openalex.org/C29376679",
+     "wikidata": "https://www.wikidata.org/wiki/Q241741",
+     "display_name": "Wildlife",
+     "level": 2,
+     "score": 0.7101693749427795
+    },
+    {
+     "id": "https://openalex.org/C2777359717",
+     "wikidata": "https://www.wikidata.org/wiki/Q4836177",
+     "display_name": "BOAR",
+     "level": 3,
+     "score": 0.5042332410812378
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.45518890023231506
+    },
+    {
+     "id": "https://openalex.org/C2778134537",
+     "wikidata": "https://www.wikidata.org/wiki/Q787",
+     "display_name": "Domestic pig",
+     "level": 2,
+     "score": 0.4302728772163391
+    },
+    {
+     "id": "https://openalex.org/C205649164",
+     "wikidata": "https://www.wikidata.org/wiki/Q1071",
+     "display_name": "Geography",
+     "level": 0,
+     "score": 0.30121588706970215
+    },
+    {
+     "id": "https://openalex.org/C18903297",
+     "wikidata": "https://www.wikidata.org/wiki/Q7150",
+     "display_name": "Ecology",
+     "level": 1,
+     "score": 0.2907259464263916
+    },
+    {
+     "id": "https://openalex.org/C194775826",
+     "wikidata": "https://www.wikidata.org/wiki/Q209542",
+     "display_name": "Herd",
+     "level": 2,
+     "score": 0.20654937624931335
+    },
+    {
+     "id": "https://openalex.org/C97137747",
+     "wikidata": "https://www.wikidata.org/wiki/Q38112",
+     "display_name": "Forestry",
+     "level": 1,
+     "score": 0.12195530533790588
+    },
+    {
+     "id": "https://openalex.org/C59822182",
+     "wikidata": "https://www.wikidata.org/wiki/Q441",
+     "display_name": "Botany",
+     "level": 1,
+     "score": 0.07833042740821838
+    },
+    {
+     "id": "https://openalex.org/C2781087480",
+     "wikidata": "https://www.wikidata.org/wiki/Q17145",
+     "display_name": "Sperm",
+     "level": 2,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.3106/041.036.0206",
+     "doi": "https://doi.org/10.3106/041.036.0206",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.3106/041.036.0206",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S153676216",
+      "display_name": "Mammal Study",
+      "issn_l": "1343-4152",
+      "issn": [
+       "1343-4152",
+       "1348-6160"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-3"
+      ],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mammal Study",
+     "raw_type": "journal-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [
+    {
+     "display_name": "Life on land",
+     "score": 1.0,
+     "id": "https://metadata.un.org/sdg/15"
+    },
+    {
+     "display_name": "Zero hunger",
+     "score": 0.5666999816894531,
+     "id": "https://metadata.un.org/sdg/2"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 19,
+   "referenced_works": [
+    "https://openalex.org/W1517555081",
+    "https://openalex.org/W1969865412",
+    "https://openalex.org/W1972376960",
+    "https://openalex.org/W1993419038",
+    "https://openalex.org/W1995534727",
+    "https://openalex.org/W2066978020",
+    "https://openalex.org/W2068760101",
+    "https://openalex.org/W2074339455",
+    "https://openalex.org/W2081728681",
+    "https://openalex.org/W2107248943",
+    "https://openalex.org/W2114220616",
+    "https://openalex.org/W2114516092",
+    "https://openalex.org/W2132233185",
+    "https://openalex.org/W2150444452",
+    "https://openalex.org/W2171119073",
+    "https://openalex.org/W2174118878",
+    "https://openalex.org/W2266691296",
+    "https://openalex.org/W2316367606",
+    "https://openalex.org/W4253820701"
+   ],
+   "related_works": [
+    "https://openalex.org/W7081945764",
+    "https://openalex.org/W1600019713",
+    "https://openalex.org/W2035466992",
+    "https://openalex.org/W3007536158",
+    "https://openalex.org/W4367678324",
+    "https://openalex.org/W1853120571",
+    "https://openalex.org/W4399238126",
+    "https://openalex.org/W2559220807",
+    "https://openalex.org/W2060938419",
+    "https://openalex.org/W4400308210"
+   ],
+   "abstract_inverted_index": {
+    "Lethal": [
+     0
+    ],
+    "controls": [
+     1
+    ],
+    "have": [
+     2
+    ],
+    "been": [
+     3
+    ],
+    "used": [
+     4
+    ],
+    "to": [
+     5,
+     213
+    ],
+    "control": [
+     6,
+     191
+    ],
+    "human-wild": [
+     7
+    ],
+    "boar": [
+     8,
+     157
+    ],
+    "conflicts.": [
+     9
+    ],
+    "However,": [
+     10
+    ],
+    "these": [
+     11
+    ],
+    "methods": [
+     12,
+     200
+    ],
+    "do": [
+     13
+    ],
+    "not": [
+     14,
+     154
+    ],
+    "work": [
+     15
+    ],
+    "satisfactorily,": [
+     16
+    ],
+    "as": [
+     17,
+     202
+    ],
+    "their": [
+     18
+    ],
+    "effectiveness": [
+     19
+    ],
+    "is": [
+     20,
+     32,
+     64,
+     180
+    ],
+    "variable.": [
+     21
+    ],
+    "Previous": [
+     22
+    ],
+    "study": [
+     23
+    ],
+    "has": [
+     24
+    ],
+    "revealed": [
+     25
+    ],
+    "that": [
+     26,
+     113
+    ],
+    "a": [
+     27,
+     68,
+     126,
+     189
+    ],
+    "reason": [
+     28
+    ],
+    "for": [
+     29,
+     123,
+     148
+    ],
+    "this": [
+     30,
+     146
+    ],
+    "variation": [
+     31
+    ],
+    "inter-individual": [
+     33
+    ],
+    "differences": [
+     34
+    ],
+    "in": [
+     35,
+     174,
+     216
+    ],
+    "damage-causing": [
+     36,
+     61,
+     73,
+     221
+    ],
+    "behavior": [
+     37
+    ],
+    "(i.e.,": [
+     38
+    ],
+    "damagecausing": [
+     39
+    ],
+    "vs.": [
+     40
+    ],
+    "non-damage-causing": [
+     41
+    ],
+    "wild": [
+     42,
+     62,
+     74,
+     98,
+     115,
+     156,
+     222
+    ],
+    "boars).": [
+     43
+    ],
+    "To": [
+     44,
+     66
+    ],
+    "reduce": [
+     45
+    ],
+    "crop": [
+     46
+    ],
+    "damage": [
+     47,
+     173
+    ],
+    "effectively,": [
+     48
+    ],
+    "selective": [
+     49
+    ],
+    "culling": [
+     50
+    ],
+    "should": [
+     51,
+     168,
+     224
+    ],
+    "be": [
+     52,
+     132,
+     205,
+     225
+    ],
+    "conducted,": [
+     53
+    ],
+    "but": [
+     54,
+     159,
+     193
+    ],
+    "information": [
+     55
+    ],
+    "on": [
+     56
+    ],
+    "the": [
+     57,
+     78,
+     120,
+     181
+    ],
+    "density": [
+     58,
+     179,
+     208
+    ],
+    "distribution": [
+     59
+    ],
+    "of": [
+     60,
+     72,
+     105,
+     220
+    ],
+    "boars": [
+     63,
+     223
+    ],
+    "lacking.": [
+     65
+    ],
+    "build": [
+     67
+    ],
+    "practical": [
+     69
+    ],
+    "density-distribution": [
+     70
+    ],
+    "map": [
+     71,
+     209
+    ],
+    "boars,": [
+     75
+    ],
+    "we": [
+     76
+    ],
+    "examined": [
+     77
+    ],
+    "relationship": [
+     79
+    ],
+    "between": [
+     80
+    ],
+    "crop-damage": [
+     81
+    ],
+    "data": [
+     82,
+     117,
+     130
+    ],
+    "and": [
+     83,
+     90,
+     102,
+     107
+    ],
+    "2": [
+     84
+    ],
+    "1": [
+     85
+    ],
+    "quasi-density": [
+     86
+    ],
+    "maps": [
+     87,
+     92
+    ],
+    "(B-cpue,": [
+     88
+    ],
+    "B-dm,": [
+     89,
+     108
+    ],
+    "PC": [
+     91
+    ],
+    "constructed": [
+     93
+    ],
+    "using": [
+     94
+    ],
+    "CPUE": [
+     95
+    ],
+    "(catch-per-unit-effort)": [
+     96
+    ],
+    "data,": [
+     97,
+     101
+    ],
+    "boar-distribution": [
+     99,
+     116
+    ],
+    "binary": [
+     100,
+     114
+    ],
+    "principal": [
+     103
+    ],
+    "components": [
+     104
+    ],
+    "B-cpue": [
+     106
+    ],
+    "respectively).": [
+     109
+    ],
+    "Regression": [
+     110
+    ],
+    "analyses": [
+     111
+    ],
+    "indicated": [
+     112
+    ],
+    "(B-dm)": [
+     118
+    ],
+    "had": [
+     119
+    ],
+    "best": [
+     121
+    ],
+    "potential": [
+     122
+    ],
+    "development": [
+     124
+    ],
+    "into": [
+     125
+    ],
+    "relative-density": [
+     127
+    ],
+    "map.": [
+     128
+    ],
+    "Binary": [
+     129
+    ],
+    "can": [
+     131,
+     144,
+     187
+    ],
+    "easily": [
+     133
+    ],
+    "collected": [
+     134
+    ],
+    "with": [
+     135
+    ],
+    "little": [
+     136
+    ],
+    "time,": [
+     137
+    ],
+    "cost,": [
+     138
+    ],
+    "or": [
+     139
+    ],
+    "effort;": [
+     140
+    ],
+    "thus,": [
+     141
+    ],
+    "wildlife": [
+     142,
+     166,
+     185,
+     211
+    ],
+    "managers": [
+     143,
+     167,
+     186,
+     212
+    ],
+    "use": [
+     145,
+     188
+    ],
+    "method": [
+     147
+    ],
+    "effective": [
+     149
+    ],
+    "management.": [
+     150
+    ],
+    "Damage-causing": [
+     151
+    ],
+    "factors": [
+     152,
+     162,
+     171,
+     196
+    ],
+    "include": [
+     153
+    ],
+    "only": [
+     155
+    ],
+    "density,": [
+     158
+    ],
+    "also": [
+     160
+    ],
+    "environmental": [
+     161
+    ],
+    "(e.g.,": [
+     163
+    ],
+    "topography).": [
+     164
+    ],
+    "Therefore,": [
+     165
+    ],
+    "recognize": [
+     169
+    ],
+    "which": [
+     170,
+     217
+    ],
+    "induce": [
+     172
+    ],
+    "each": [
+     175
+    ],
+    "region.": [
+     176
+    ],
+    "If": [
+     177
+    ],
+    "high": [
+     178
+    ],
+    "main": [
+     182
+    ],
+    "damage-inducing": [
+     183,
+     195
+    ],
+    "factor,": [
+     184
+    ],
+    "lethal": [
+     190
+    ],
+    "method,": [
+     192
+    ],
+    "if": [
+     194
+    ],
+    "are": [
+     197
+    ],
+    "environmental,": [
+     198
+    ],
+    "nonlethal": [
+     199
+    ],
+    "such": [
+     201
+    ],
+    "fencing": [
+     203
+    ],
+    "might": [
+     204
+    ],
+    "employed.": [
+     206
+    ],
+    "Our": [
+     207
+    ],
+    "enables": [
+     210
+    ],
+    "select": [
+     214
+    ],
+    "areas": [
+     215
+    ],
+    "intensive": [
+     218
+    ],
+    "culls": [
+     219
+    ],
+    "conducted.": [
+     226
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2011052619",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2018,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2015,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2014,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2013,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2012,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-11-28T09:27:14.034486",
+   "created_date": "2016-06-24T00:00:00"
+  }
+ ],
+ "group_by": [],
+ "_query_url": "https://api.openalex.org/works?search=Build%20conflicts%20in%20the%20wild&per-page=3"
+}
