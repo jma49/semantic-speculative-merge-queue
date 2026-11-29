@@ -42,7 +42,7 @@ def render():
         f"The authors used AI assistants based on {names} models in {len(entries)} logged steps: "
         "literature search, simulator, harness and analysis code, experiment execution, display "
         "generation scripts, manuscript drafting and editing, and simulated pre-submission reviews. Every reported number, table and figure is produced by "
-        "deterministic scripts from sealed runs, and every bibliography entry with a DOI was checked "
+        "deterministic scripts from archived experiment runs, and every bibliography entry with a DOI was checked "
         "against Crossref. The authors reviewed all outputs and take full responsibility for the paper.\n")
 
 
