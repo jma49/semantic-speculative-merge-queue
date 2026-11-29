@@ -1,0 +1,167 @@
+{
+  "bugs_exposed": [
+    "Bug-1",
+    "Bug-3",
+    "Bug-5",
+    "Bug-6",
+    "Bug-7",
+    "Bug-9",
+    "Bug-10",
+    "Bug-14",
+    "Bug-16",
+    "Bug-17",
+    "Bug-18",
+    "Bug-19",
+    "Bug-20",
+    "Bug-23",
+    "Bug-24",
+    "Bug-26"
+  ],
+  "bugs_total": 27,
+  "node_version": "v26.13.1",
+  "regimes": {
+    "same_function": {
+      "absent_ast": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 13,
+        "top1_fault": 13,
+        "top1_fault_when_tied": 13,
+        "top_tied": 26
+      },
+      "absent_ast_vs_file": {
+        "ast_only": 0,
+        "file_only": 0,
+        "sign_test_p": 1.0
+      },
+      "absent_file": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 13,
+        "top1_fault": 13,
+        "top1_fault_when_tied": 13,
+        "top_tied": 26
+      },
+      "bugs": 13,
+      "cases": 26,
+      "full_ast": {
+        "bugs_correct_under_both_polarities": 1,
+        "complement_pass": 14,
+        "top1_fault": 14,
+        "top1_fault_when_tied": 12,
+        "top_tied": 24
+      },
+      "full_ast_vs_file": {
+        "ast_only": 1,
+        "file_only": 0,
+        "sign_test_p": 1.0
+      },
+      "full_file": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 13,
+        "top1_fault": 13,
+        "top1_fault_when_tied": 13,
+        "top_tied": 26
+      },
+      "skipped_bugs": {
+        "Bug-1": "neutral edit overlaps the fault edit at both body ends",
+        "Bug-24": "neutral edit overlaps the fault edit at both body ends",
+        "Bug-7": "neutral edit overlaps the fault edit at both body ends"
+      }
+    },
+    "sibling": {
+      "absent_ast": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 16,
+        "top1_fault": 16,
+        "top1_fault_when_tied": 16,
+        "top_tied": 32
+      },
+      "absent_ast_vs_file": {
+        "ast_only": 0,
+        "file_only": 0,
+        "sign_test_p": 1.0
+      },
+      "absent_file": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 16,
+        "top1_fault": 16,
+        "top1_fault_when_tied": 16,
+        "top_tied": 32
+      },
+      "bugs": 16,
+      "cases": 32,
+      "full_ast": {
+        "bugs_correct_under_both_polarities": 8,
+        "complement_pass": 23,
+        "top1_fault": 23,
+        "top1_fault_when_tied": 7,
+        "top_tied": 14
+      },
+      "full_ast_vs_file": {
+        "ast_only": 8,
+        "file_only": 1,
+        "sign_test_p": 0.0390625
+      },
+      "full_file": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 16,
+        "top1_fault": 16,
+        "top1_fault_when_tied": 16,
+        "top_tied": 32
+      },
+      "skipped_bugs": {}
+    },
+    "two_faults": {
+      "absent_ast": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 0,
+        "top1_fault": 12,
+        "top1_fault_when_tied": 12,
+        "top_tied": 24
+      },
+      "absent_ast_vs_file": {
+        "ast_only": 0,
+        "file_only": 0,
+        "sign_test_p": 1.0
+      },
+      "absent_file": {
+        "bugs_correct_under_both_polarities": 0,
+        "complement_pass": 0,
+        "top1_fault": 12,
+        "top1_fault_when_tied": 12,
+        "top_tied": 24
+      },
+      "bugs": 12,
+      "cases": 24,
+      "full_ast": {
+        "bugs_correct_under_both_polarities": 9,
+        "complement_pass": 0,
+        "top1_fault": 20,
+        "top1_fault_when_tied": 4,
+        "top_tied": 6
+      },
+      "full_ast_vs_file": {
+        "ast_only": 7,
+        "file_only": 1,
+        "sign_test_p": 0.0703125
+      },
+      "full_file": {
+        "bugs_correct_under_both_polarities": 2,
+        "complement_pass": 0,
+        "top1_fault": 14,
+        "top1_fault_when_tied": 10,
+        "top_tied": 20
+      },
+      "skipped_bugs": {
+        "Bug-19": "no second express fault applies to and fails on this base",
+        "Bug-23": "no second express fault applies to and fails on this base",
+        "Bug-6": "no second express fault applies to and fails on this base",
+        "Bug-9": "no second express fault applies to and fails on this base"
+      }
+    }
+  },
+  "status_counts": {
+    "exposed": 16,
+    "fault changes no uniquely named function": 2,
+    "fault not exposed by the green suite on this Node version": 9
+  }
+}

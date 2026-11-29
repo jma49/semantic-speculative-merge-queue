@@ -1,0 +1,6104 @@
+{
+  "bugs": [
+    {
+      "base_sha": "8e0080e1ffd47af2120fded33d36b055b244996b",
+      "bug": "Bug-1",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "gettype",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "gettype",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "gettype",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "z",
+                "a"
+              ],
+              "scores": [
+                24.3,
+                5.6,
+                3.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.8,
+                2.6,
+                2.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-7",
+            "file": "lib/response.js",
+            "function": "onfile"
+          }
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "gettype",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                24.3,
+                5.6,
+                3.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.8,
+                2.6,
+                2.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-7",
+            "file": "lib/response.js",
+            "function": "onfile"
+          }
+        }
+      ],
+      "distinct_executed_trees": 7,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/index.js",
+      "fault_function": "appendMethods",
+      "skipped": {
+        "same_function": "neutral edit overlaps the fault edit at both body ends"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 26,
+      "tests_green": 604,
+      "tests_total": 630
+    },
+    {
+      "base_sha": "56c6a46852a8a08c71409b616a48f2d21e694574",
+      "bug": "Bug-2",
+      "cases": [],
+      "fault_failing_green_tests": 2,
+      "skipped": {},
+      "status": "fault changes no uniquely named function",
+      "tests_failing_on_base": 15,
+      "tests_green": 526,
+      "tests_total": 541
+    },
+    {
+      "base_sha": "d13dc9ea3948db998e1736b011c7b31af81ff1e5",
+      "bug": "Bug-3",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "attachment",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "attachment",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "format",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "format",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "attachment",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.375,
+                2.75,
+                2.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                2.75,
+                2.75,
+                2.5
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "attachment",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.375,
+                2.75,
+                2.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                2.75,
+                2.75,
+                2.5
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/response.js",
+      "fault_function": "format",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 15,
+      "tests_green": 675,
+      "tests_total": 690
+    },
+    {
+      "base_sha": "fc35c874ee43c5016334c49a3cb07faf0a7b6ec9",
+      "bug": "Bug-4",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 148,
+      "tests_green": 350,
+      "tests_total": 498
+    },
+    {
+      "base_sha": "23b858835036e728006a69b5895775d5f1f8b459",
+      "bug": "Bug-5",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "wetag",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                19.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "wetag",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                19.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "isAbsolute",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                19.0,
+                19.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "isAbsolute",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                19.0,
+                19.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "wetag",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                19.5,
+                4.5,
+                3.642857
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                4.5,
+                4.5,
+                1.5
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "wetag",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "a",
+                "m"
+              ],
+              "scores": [
+                19.5,
+                4.5,
+                3.642857
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                4.5,
+                4.5,
+                1.5
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/utils.js",
+      "fault_function": "isAbsolute",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 10,
+      "tests_green": 693,
+      "tests_total": 703
+    },
+    {
+      "base_sha": "0c60e56aaef4e63dfe3de4c8ae4e4883df159836",
+      "bug": "Bug-6",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "defaultConfiguration",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "defaultConfiguration",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "init",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "init",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.666667,
+                1.666667
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        }
+      ],
+      "distinct_executed_trees": 5,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/application.js",
+      "fault_function": "init",
+      "skipped": {
+        "two_faults": "no second express fault applies to and fails on this base"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 130,
+      "tests_green": 273,
+      "tests_total": 403
+    },
+    {
+      "base_sha": "4c9c7207ab19c55a179f83bd11a439dd9fc2f7e4",
+      "bug": "Bug-7",
+      "cases": [
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "onfinish",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                16.4,
+                14.4
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.4,
+                4.4
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "onfinish",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                16.4,
+                14.4
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.4,
+                4.4
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "onfinish",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                26.25,
+                24.25,
+                21.2
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                7.75,
+                7.75,
+                4.7
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "onfinish",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "a",
+                "m"
+              ],
+              "scores": [
+                26.25,
+                24.25,
+                21.2
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                7.75,
+                7.75,
+                4.7
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-8",
+            "file": "lib/application.js",
+            "function": "use"
+          }
+        }
+      ],
+      "distinct_executed_trees": 7,
+      "fault_failing_green_tests": 2,
+      "fault_file": "lib/response.js",
+      "fault_function": "onfile",
+      "skipped": {
+        "same_function": "neutral edit overlaps the fault edit at both body ends"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 26,
+      "tests_green": 603,
+      "tests_total": 629
+    },
+    {
+      "base_sha": "6accdcd818a868aa122c914ea5844780bbba0e8c",
+      "bug": "Bug-8",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 175,
+      "tests_green": 431,
+      "tests_total": 606
+    },
+    {
+      "base_sha": "cdee8753e813096b871de62368359fc150768257",
+      "bug": "Bug-9",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.5,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                8.5,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "use",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.5,
+                8.5
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "use",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.5,
+                8.5
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        }
+      ],
+      "distinct_executed_trees": 5,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/application.js",
+      "fault_function": "use",
+      "skipped": {
+        "two_faults": "no second express fault applies to and fails on this base"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 157,
+      "tests_green": 401,
+      "tests_total": 558
+    },
+    {
+      "base_sha": "5b1bcf12005d62d2f8f39bb109fde9435b70d2e0",
+      "bug": "Bug-10",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "process_params",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.75,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "process_params",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                5.75,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.75,
+                5.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.75,
+                5.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.0,
+                2.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "paramCallback",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                6.5,
+                4.892857,
+                4.178571
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                2.75,
+                2.75,
+                2.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-18",
+            "file": "lib/router/index.js",
+            "function": "process_params"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "paramCallback",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "m",
+                "a"
+              ],
+              "scores": [
+                6.5,
+                4.892857,
+                4.178571
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                2.75,
+                2.75,
+                2.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-18",
+            "file": "lib/router/index.js",
+            "function": "process_params"
+          }
+        }
+      ],
+      "distinct_executed_trees": 10,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/index.js",
+      "fault_function": "trim_prefix",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 3,
+      "tests_green": 721,
+      "tests_total": 724
+    },
+    {
+      "base_sha": "ded41892c0f02ece1fe05ff4a0f3483e158fe7ff",
+      "bug": "Bug-11",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 141,
+      "tests_green": 345,
+      "tests_total": 486
+    },
+    {
+      "base_sha": "bf63fb5f78c3076dad32c8021e7531739574e172",
+      "bug": "Bug-12",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 14,
+      "tests_green": 679,
+      "tests_total": 693
+    },
+    {
+      "base_sha": "a7ea1de3f23b8c836527d484202dcb08610f6360",
+      "bug": "Bug-13",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 144,
+      "tests_green": 362,
+      "tests_total": 506
+    },
+    {
+      "base_sha": "d056c78a9a90a05f115ccd149e815bc2a8b26513",
+      "bug": "Bug-14",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                13.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                13.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "match",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "match",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "m",
+                "a"
+              ],
+              "scores": [
+                13.75,
+                3.113636,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-16",
+            "file": "lib/response.js",
+            "function": "text"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                13.75,
+                3.113636,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-16",
+            "file": "lib/response.js",
+            "function": "text"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/layer.js",
+      "fault_function": "match",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 177,
+      "tests_green": 441,
+      "tests_total": 618
+    },
+    {
+      "base_sha": "734654453405c9bfaf1a5a7f4ebfa643ca771864",
+      "bug": "Bug-15",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 216,
+      "tests_green": 185,
+      "tests_total": 401
+    },
+    {
+      "base_sha": "4ee817e93a9f1bd36f60b24abdfbc25cb6e06f00",
+      "bug": "Bug-16",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "html",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.113636,
+                3.113636
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "html",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.113636,
+                3.113636
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "text",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.113636,
+                3.113636
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "text",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.113636,
+                3.113636
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "html",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                6.113636,
+                6.113636,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                4.75,
+                4.75,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-19",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "html",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                6.113636,
+                6.113636,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                4.75,
+                4.75,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-19",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/response.js",
+      "fault_function": "text",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 173,
+      "tests_green": 437,
+      "tests_total": 610
+    },
+    {
+      "base_sha": "4d5fb589e6925d56db45d56db8fad3a823e82db9",
+      "bug": "Bug-17",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "lookup",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "lookup",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "View",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "View",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "lookup",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.642857,
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.5,
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-18",
+            "file": "lib/router/index.js",
+            "function": "process_params"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "lookup",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.642857,
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "a",
+                "z"
+              ],
+              "scores": [
+                2.5,
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-18",
+            "file": "lib/router/index.js",
+            "function": "process_params"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/view.js",
+      "fault_function": "View",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 0,
+      "tests_green": 731,
+      "tests_total": 731
+    },
+    {
+      "base_sha": "173896a6ae45ff2490ec66612943f17836e50a67",
+      "bug": "Bug-18",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.475,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.6,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                3.475,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.6,
+                1.6
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "process_params",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.475,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.6,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "process_params",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                3.475,
+                1.6
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.6,
+                1.6
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                3.475,
+                1.6,
+                1.4
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                1.6,
+                1.6,
+                1.4
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-19",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "trim_prefix",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "a",
+                "m"
+              ],
+              "scores": [
+                3.475,
+                1.6,
+                1.4
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                1.6,
+                1.6,
+                1.4
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-19",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        }
+      ],
+      "distinct_executed_trees": 9,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/index.js",
+      "fault_function": "process_params",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 14,
+      "tests_green": 675,
+      "tests_total": 689
+    },
+    {
+      "base_sha": "184e19d459b3d83d16e6fc989b39fc49f229e497",
+      "bug": "Bug-19",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "match",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "match",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        }
+      ],
+      "distinct_executed_trees": 6,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/layer.js",
+      "fault_function": "match",
+      "skipped": {
+        "two_faults": "no second express fault applies to and fails on this base"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 173,
+      "tests_green": 436,
+      "tests_total": 609
+    },
+    {
+      "base_sha": "bf4ae18389008372286f49e2a9f33d01b98d769f",
+      "bug": "Bug-20",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "append",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "append",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "header",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "header",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.75,
+                1.75
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "append",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                3.5,
+                3.5,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                3.5,
+                3.5,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-2",
+            "file": "lib/request.js",
+            "function": "protocol"
+          }
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "append",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                3.5,
+                3.5,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                3.5,
+                3.5,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-2",
+            "file": "lib/request.js",
+            "function": "protocol"
+          }
+        }
+      ],
+      "distinct_executed_trees": 10,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/response.js",
+      "fault_function": "header",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 4,
+      "tests_green": 726,
+      "tests_total": 730
+    },
+    {
+      "base_sha": "7e43ee83aa5ced15465755bfe403909763ccf24f",
+      "bug": "Bug-21",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 144,
+      "tests_green": 363,
+      "tests_total": 507
+    },
+    {
+      "base_sha": "96df24bed97ecd5761ed5d2eef39d8aa2f245171",
+      "bug": "Bug-22",
+      "cases": [],
+      "fault_failing_green_tests": 2,
+      "skipped": {},
+      "status": "fault changes no uniquely named function",
+      "tests_failing_on_base": 115,
+      "tests_green": 308,
+      "tests_total": 423
+    },
+    {
+      "base_sha": "98e354b60d15d2503ab69e1356c29b2513fdeeed",
+      "bug": "Bug-23",
+      "cases": [
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                22.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                22.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "use",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                22.0,
+                22.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 3,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "use",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                22.0,
+                22.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                4.0,
+                4.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        }
+      ],
+      "distinct_executed_trees": 5,
+      "fault_failing_green_tests": 3,
+      "fault_file": "lib/application.js",
+      "fault_function": "use",
+      "skipped": {
+        "two_faults": "no second express fault applies to and fails on this base"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 172,
+      "tests_green": 433,
+      "tests_total": 605
+    },
+    {
+      "base_sha": "aa333cf18f3f56d960758cad54b30088d1bf02cd",
+      "bug": "Bug-24",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "wrap",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                8.7,
+                3.2
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.2,
+                3.2
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "wrap",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                8.7,
+                3.2
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                3.2,
+                3.2
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "wrap",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                25.05,
+                25.05,
+                7.55
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                7.55,
+                7.55,
+                7.55
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-26",
+            "file": "lib/router/index.js",
+            "function": "handle"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "wrap",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "m",
+                "z",
+                "a"
+              ],
+              "scores": [
+                25.05,
+                25.05,
+                7.55
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                7.55,
+                7.55,
+                7.55
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-26",
+            "file": "lib/router/index.js",
+            "function": "handle"
+          }
+        }
+      ],
+      "distinct_executed_trees": 7,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/index.js",
+      "fault_function": "sendOptionsResponse",
+      "skipped": {
+        "same_function": "neutral edit overlaps the fault edit at both body ends"
+      },
+      "status": "exposed",
+      "tests_failing_on_base": 26,
+      "tests_green": 605,
+      "tests_total": 631
+    },
+    {
+      "base_sha": "012daf65c89018894f326c7256b3e658de3ab043",
+      "bug": "Bug-25",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 118,
+      "tests_green": 308,
+      "tests_total": 426
+    },
+    {
+      "base_sha": "62fcdd47dc64098343a204172642aec113eaf324",
+      "bug": "Bug-26",
+      "cases": [
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "sibling",
+          "neutral_function": "router",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                20.95,
+                5.95
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.95,
+                5.95
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "sibling",
+          "neutral_function": "router",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "z",
+                "a"
+              ],
+              "scores": [
+                20.95,
+                5.95
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.95,
+                5.95
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "a"
+          ],
+          "kind": "same_function",
+          "neutral_function": "handle",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                20.95,
+                20.95
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": true,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.95,
+                5.95
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 1,
+          "fault_ids": [
+            "z"
+          ],
+          "kind": "same_function",
+          "neutral_function": "handle",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                20.95,
+                20.95
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z"
+              ],
+              "scores": [
+                5.95,
+                5.95
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": null
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "a",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "router",
+          "neutral_id": "z",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                33.8,
+                10.3,
+                6.9
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                10.3,
+                10.3,
+                6.9
+              ],
+              "top1_fault": true,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": false,
+          "second_fault": {
+            "bug": "Bug-14",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        },
+        {
+          "failing_green_tests": 2,
+          "fault_ids": [
+            "z",
+            "m"
+          ],
+          "kind": "two_faults",
+          "neutral_function": "router",
+          "neutral_id": "a",
+          "neutral_placement": "body_start",
+          "outcomes": {
+            "absent_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "absent_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "m",
+                "z"
+              ],
+              "scores": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            },
+            "full_ast": {
+              "complement_pass": false,
+              "ranking": [
+                "z",
+                "a",
+                "m"
+              ],
+              "scores": [
+                33.8,
+                10.3,
+                6.9
+              ],
+              "top1_fault": true,
+              "top_tied": false
+            },
+            "full_file": {
+              "complement_pass": false,
+              "ranking": [
+                "a",
+                "z",
+                "m"
+              ],
+              "scores": [
+                10.3,
+                10.3,
+                6.9
+              ],
+              "top1_fault": false,
+              "top_tied": true
+            }
+          },
+          "reverse_ids": true,
+          "second_fault": {
+            "bug": "Bug-14",
+            "file": "lib/router/layer.js",
+            "function": "match"
+          }
+        }
+      ],
+      "distinct_executed_trees": 10,
+      "fault_failing_green_tests": 1,
+      "fault_file": "lib/router/index.js",
+      "fault_function": "handle",
+      "skipped": {},
+      "status": "exposed",
+      "tests_failing_on_base": 177,
+      "tests_green": 442,
+      "tests_total": 619
+    },
+    {
+      "base_sha": "639bbd8abcc6e00d630f746c60a66a9806b3f052",
+      "bug": "Bug-27",
+      "cases": [],
+      "fault_failing_green_tests": 0,
+      "skipped": {},
+      "status": "fault not exposed by the green suite on this Node version",
+      "tests_failing_on_base": 138,
+      "tests_green": 299,
+      "tests_total": 437
+    }
+  ],
+  "node_version": "v26.13.1"
+}
