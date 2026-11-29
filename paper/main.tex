@@ -2,7 +2,7 @@
 \IEEEoverridecommandlockouts
 
 \usepackage{cite}
-\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{amsmath,amssymb,amsfonts}
 \usepackage{algorithm}
 \usepackage{algorithmic}
 \usepackage{graphicx}
@@ -15,9 +15,9 @@
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
 \usepgfplotslibrary{groupplots}
-\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric,calc}
+\usetikzlibrary{arrows.meta,positioning,calc}
 
-% Colorblind-safe Okabe-Ito-inspired palette for publication-grade vector figures
+% Okabe-Ito colorblind-safe palette; every series also has its own marker shape.
 \definecolor{ssmqBlue}{HTML}{0072B2}
 \definecolor{ssmqOrange}{HTML}{E69F00}
 \definecolor{ssmqTeal}{HTML}{009E73}
@@ -25,26 +25,25 @@
 \definecolor{ssmqRed}{HTML}{D55E00}
 \definecolor{ssmqGray}{HTML}{6C757D}
 
-\newtheorem{proposition}{Proposition}
-
 \input{generated/v7}
-\input{generated/v8}
+\input{generated/v10}
 
+\hypersetup{pdftitle={When Does Separating Likely-Interfering Changes Help a Merge Queue?}, pdfauthor={Anonymous}, pdfsubject={}, pdfkeywords={}, pdfcreator={}, pdfproducer={}}
 
 \begin{document}
 
-\title{Semantic Speculative Merge Queues: When to Separate Changes and When to Retest}
+\title{When Does Separating Likely-Interfering Changes Help a Merge Queue? A Load-Aware Simulation Study with Native Queue Observations}
 
 \author{\IEEEauthorblockN{Anonymous Author(s)}}
 
 \maketitle
 
 \begin{abstract}
-Two pull requests (PRs) can each pass CI on the same base yet fail once both land. A merge queue can separate changes deemed likely to interfere, but under strict exact-tree commit verification a passing run becomes stale whenever another worker advances the branch. We study this trade-off using \TraceCount{} public merged PR traces, an \ObsDays{}-day observational audit of native GitHub Merge Queues (\ObsDistinctPrs{} distinct enqueued PRs and \ObsAdmissions{} queue admissions across TypeScript and Cargo, plus \ObsTsWfSelected{} selected TypeScript \texttt{merge\_group} workflow runs with \ObsTsWfP{}~min median duration), paired exact-tree simulations, and executable Git and QuixBugs experiments. In the observational audit, all \ObsTsWfDiscordant{}/\ObsTsWfSelected{} TypeScript and \ObsCargoDiscordant{}/\ObsCargoDiscordant{} Cargo \texttt{merge\_group} runs exhibit discordant fetch-time versus queue-tested heads, precluding PR-causal regression attribution from public API logs. In our unstacked exact-tree simulator ($W{=}8$, decoupled generic priors), unfiltered co-change cones collapse root width to \NomSsmqWidth{} and slow nominal survivor P95 by \NomVsNoCone{}~min while raising clean false rejections (FRR) from \NomNoConeFrr{}\% to \NomSsmqFrr{}\%. Our primary new controlled contrast tests whether filtering mega-PRs ($>20$ files) and directory cliques resolves this penalty: \texttt{SSMQ-FilteredCone} cuts predictor density from \UnfDensity{}\% to \FcDensity{}\% and recovers \FcNomGainVsUnf{}~min relative to unfiltered cones, yet still yields no reliable net advantage over \texttt{SSMQ-NoCone}---nominal P95 shifts by \FcNomDeltaP{}~min (95\% CI [\FcNomDeltaPLo{}, \FcNomDeltaPHi{}], sign $p{=}\FcNomSignP{}$) alongside a \FcNomDeltaFrr{}~pp FRR increase ([\FcNomDeltaFrrLo{}, \FcNomDeltaFrrHi{}]), while saturated (\FcSatDeltaP{}~min), directory-proxy (\FcDirDeltaP{}~min, $p{=}\FcDirSignP{}$), and uniform-null (\FcNullDeltaP{}~min) regimes show null or slower latency. Grounded exact-tree adaptations of five literature and system policies expose a parallel within-family penalty for \texttt{Beheshtian-BatchStop4} over bisection (\BsNomDeltaP{}~min, FRR \BsNomDeltaFrr{}~pp) and clarify why cross-architecture gaps cannot be read as causal rankings when membership partitioning changes transient pair fault exposure. In counterbalanced Git replays, traceback-guided AST ranking saves 8 tests over matched file ranking under FIFO packing (\GitFifoAstTests{} vs.\ \GitFifoFileTests{}) but converges under file-disjoint packing (\GitDisjAstTests{} vs.\ \GitDisjFileTests{}).
+A merge queue tests pull requests (PRs) together before they land. It can try to keep PRs that are likely to interfere out of the same batch, using co-change history as the predictor. We ask when that separation pays off. We replay \TraceCount{} merged PRs from Kubernetes, TypeScript and Next.js in a discrete-event simulator in which a CI verdict depends only on the full tree under test, sweep the offered load from each trace's own merge rate up to 90 PRs per hour, and compare unstacked, serial and stacked queue policies. We also audit \QDays{} days of native GitHub merge-queue activity in TypeScript and Cargo and run executable Git experiments on culprit ranking. At the traces' observed merge rates (\TraceRateMin--\TraceRateMax{} PRs/h) every policy keeps up, and cone separation moves survivor P95 latency by at most \TraceSynMaxAbs{}~min. Differences appear only beyond capacity. There, in an unstacked queue that rechecks stale passes, filtered cones raise P95 (\FcFifoNomP{}~min at 30 PRs/h) and reject more clean PRs; in a queue with stacked batch stages they lower P95 (\BatchConeNomP{}~min) and CI minutes per merge (\BatchConeNomCi{}), and a longer co-change history enlarges that gain at a cost of one to two accepted PRs. Observed queue CI runs have median durations of \QTsP{} and \QCargoP{}~min, longer than the simulator's default. In the Git experiments, function-level ranking improves on a file ranker only for edits that share a file, where the file ranker ties.
 \end{abstract}
 
 \begin{IEEEkeywords}
-Continuous Integration, Merge Queues, Speculative Execution, Change Impact Analysis, Flaky Tests, Fault Localization
+Continuous integration, merge queues, batch testing, change impact analysis, co-change mining, simulation
 \end{IEEEkeywords}
 
 \input{sections/01_introduction.tex}
