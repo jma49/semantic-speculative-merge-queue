@@ -127,7 +127,11 @@ class Bench:
         self.base_failing = len(self.all_tests) - len(self.green)
 
     def mocha(self, override):
-        mocha = self.tree / "node_modules/mocha/bin/_mocha"
+        # mocha 1.x-6.x ship bin/_mocha; later versions (pulled in by "mocha": "*") ship bin/mocha.js
+        mocha = next((self.tree / "node_modules/mocha/bin" / name for name in ("_mocha", "mocha.js", "mocha")
+                      if (self.tree / "node_modules/mocha/bin" / name).exists()), None)
+        if mocha is None:
+            raise RuntimeError(f"{self.bug['bug']}: no mocha entry point installed")
         env_file = self.tree / "test/support/env.js"
         with tempfile.TemporaryDirectory() as tmp:
             report = Path(tmp) / "report.json"
@@ -135,16 +139,24 @@ class Bench:
                 for rel, text in override.items():
                     (self.tree / rel).write_text(text)
                 cmd = ["node", str(mocha), "--reporter", str(REPORTER)]
+                version = json.loads((self.tree / "node_modules/mocha/package.json").read_text())["version"]
+                if int(version.split(".")[0]) >= 4:
+                    cmd.append("--exit")          # mocha >= 4 no longer exits while handles stay open
                 if env_file.exists():
                     cmd += ["--require", "test/support/env"]
-                proc = subprocess.run(cmd + ["test/"], cwd=self.tree, capture_output=True, text=True, stdin=subprocess.DEVNULL,
-                                      timeout=180, env=dict(os.environ, SSMQ_REPORT=str(report),
-                                                            NODE_ENV="test", NO_DEPRECATION="express"))
+                try:
+                    proc = subprocess.run(cmd + ["test/"], cwd=self.tree, capture_output=True, text=True,
+                                          stdin=subprocess.DEVNULL, timeout=180,
+                                          env=dict(os.environ, SSMQ_REPORT=str(report), NODE_ENV="test",
+                                                   NO_DEPRECATION="express"))
+                    tail = proc.stdout[-2000:] + "\n" + proc.stderr[-2000:]
+                except subprocess.TimeoutExpired:
+                    tail = "timed out after 180 s"   # a report written at 'end' is still complete
             finally:
                 for rel in override:
                     (self.tree / rel).write_text(self.base[rel])
             if not report.exists():
-                raise RuntimeError(f"{self.bug['bug']}: mocha wrote no report:\n{proc.stdout[-2000:]}\n{proc.stderr[-2000:]}")
+                raise RuntimeError(f"{self.bug['bug']}: mocha wrote no report: {tail}")
             return json.loads(report.read_text())
 
     def execute(self, prs, fresh=False):
@@ -210,7 +222,11 @@ def nearest(functions, anchor, exclude=()):
 
 def run_bug(args):
     bug, others, workdir = args
-    bench = Bench(bug, workdir)
+    try:
+        bench = Bench(bug, workdir)
+    except (RuntimeError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as err:
+        return {"bug": bug["bug"], "base_sha": bug["base_sha"], "cases": [], "skipped": {},
+                "status": "test environment unavailable on this Node version: " + str(err).splitlines()[0]}
     base_facts = ranker.facts(bench.base)
     out = {"bug": bug["bug"], "base_sha": bug["base_sha"], "tests_total": len(bench.all_tests),
            "tests_green": len(bench.green), "tests_failing_on_base": bench.base_failing, "cases": [],

@@ -11,7 +11,11 @@ try {
   Base = null;
 }
 module.exports = function SsmqReporter(runner) {
-  if (Base) Base.call(this, runner);
+  // Old mocha (function-style Base) needs Base for a clean exit; newer mocha does not, and its
+  // Base cannot be called this way.
+  if (typeof Base === 'function') {
+    try { Base.call(this, runner); } catch (err) { /* class-style Base in newer mocha */ }
+  }
   var results = [];
   runner.on('pass', function (test) {
     results.push({full_title: test.fullTitle(), state: 'passed'});
