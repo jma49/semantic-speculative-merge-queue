@@ -1,0 +1,161 @@
+{
+ "Homebrew/brew": {
+  "admissions": 894,
+  "default_branch": "main",
+  "eligible_prs_enumerated": 931,
+  "failed_checks_removals": 46,
+  "failed_checks_removals_other_bases": 0,
+  "inflight_pairs": 665,
+  "merge_group_run_attempts": 4594,
+  "merge_group_runs": 4592,
+  "merge_groups": 919,
+  "queued_prs": 826,
+  "removals": {
+   "checks_timed_out": 2,
+   "failed_checks": 46,
+   "manual": 12,
+   "merge_conflict": 10,
+   "merged": 824
+  },
+  "removals_other_bases": {
+   "merged": 26
+  },
+  "removals_total": 894,
+  "t_ci_fallback_admissions": 7,
+  "untested_pairs": 3106
+ },
+ "duckdb/duckdb": {
+  "admissions": 1208,
+  "default_branch": "main",
+  "eligible_prs_enumerated": 3614,
+  "failed_checks_removals": 37,
+  "failed_checks_removals_other_bases": 43,
+  "inflight_pairs": 2,
+  "merge_group_run_attempts": 2178,
+  "merge_group_runs": 2178,
+  "merge_groups": 2178,
+  "queued_prs": 1135,
+  "removals": {
+   "already_merged": 3,
+   "checks_timed_out": 4,
+   "failed_checks": 37,
+   "invalid_merge_commit": 4,
+   "manual": 24,
+   "merge_conflict": 18,
+   "merged": 1116,
+   "queue_cleared": 1
+  },
+  "removals_other_bases": {
+   "already_merged": 1,
+   "branch_protection_failure": 7,
+   "checks_timed_out": 17,
+   "failed_checks": 43,
+   "invalid_merge_commit": 2,
+   "manual": 23,
+   "merge_conflict": 19,
+   "merged": 883
+  },
+  "removals_total": 1207,
+  "t_ci_fallback_admissions": 10,
+  "untested_pairs": 21032
+ },
+ "huggingface/transformers": {
+  "admissions": 1153,
+  "default_branch": "main",
+  "eligible_prs_enumerated": 3823,
+  "failed_checks_removals": 180,
+  "failed_checks_removals_other_bases": 0,
+  "inflight_pairs": 500,
+  "merge_group_run_attempts": 2713,
+  "merge_group_runs": 2704,
+  "merge_groups": 1352,
+  "queued_prs": 932,
+  "removals": {
+   "checks_timed_out": 32,
+   "failed_checks": 180,
+   "invalid_merge_commit": 2,
+   "manual": 46,
+   "merge_conflict": 3,
+   "merged": 886,
+   "stack_invalidated": 4,
+   "stack_parent_unmerged": 1
+  },
+  "removals_other_bases": {
+   "merged": 7,
+   "stack_invalidated": 3
+  },
+  "removals_total": 1154,
+  "t_ci_fallback_admissions": 8,
+  "untested_pairs": 19697
+ },
+ "microsoft/TypeScript": {
+  "admissions": 490,
+  "default_branch": "main",
+  "eligible_prs_enumerated": 1038,
+  "failed_checks_removals": 18,
+  "failed_checks_removals_other_bases": 0,
+  "inflight_pairs": 246,
+  "merge_group_run_attempts": 517,
+  "merge_group_runs": 517,
+  "merge_groups": 517,
+  "queued_prs": 466,
+  "removals": {
+   "failed_checks": 18,
+   "manual": 6,
+   "merge_conflict": 1,
+   "merged": 466
+  },
+  "removals_other_bases": {
+   "merged": 11
+  },
+  "removals_total": 491,
+  "t_ci_fallback_admissions": 0,
+  "untested_pairs": 6428
+ },
+ "nexu-io/open-design": {
+  "admissions": 504,
+  "default_branch": "main",
+  "eligible_prs_enumerated": 1995,
+  "failed_checks_removals": 84,
+  "failed_checks_removals_other_bases": 0,
+  "inflight_pairs": 5,
+  "merge_group_run_attempts": 503,
+  "merge_group_runs": 499,
+  "merge_groups": 478,
+  "queued_prs": 399,
+  "removals": {
+   "checks_timed_out": 5,
+   "failed_checks": 84,
+   "manual": 34,
+   "merge_conflict": 8,
+   "merged": 374
+  },
+  "removals_other_bases": {},
+  "removals_total": 505,
+  "t_ci_fallback_admissions": 0,
+  "untested_pairs": 10186
+ },
+ "rust-lang/cargo": {
+  "admissions": 249,
+  "default_branch": "master",
+  "eligible_prs_enumerated": 363,
+  "failed_checks_removals": 33,
+  "failed_checks_removals_other_bases": 0,
+  "inflight_pairs": 39,
+  "merge_group_run_attempts": 486,
+  "merge_group_runs": 482,
+  "merge_groups": 251,
+  "queued_prs": 210,
+  "removals": {
+   "checks_timed_out": 3,
+   "failed_checks": 33,
+   "manual": 1,
+   "merge_conflict": 2,
+   "merged": 210
+  },
+  "removals_other_bases": {},
+  "removals_total": 249,
+  "t_ci_fallback_admissions": 4,
+  "untested_pairs": 463
+ }
+}
