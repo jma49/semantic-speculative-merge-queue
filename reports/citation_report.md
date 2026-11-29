@@ -1,9 +1,9 @@
-# Citation Verification Report (v4)
+# Citation Verification Report
 
-- **Total BibTeX Entries**: 33
-- **API-Verified Entries**: 33/33
+- **Total BibTeX Entries**: 55
+- **API-Verified Entries**: 55/55
 - **Unverified Entries**: 0
-- **Preprint Count / Ratio**: 0/33 (0.0%) — Threshold: <= 25%
+- **Preprint Count / Ratio**: 6/55 (10.9%) — Threshold: <= 25%
 - **Gate Verdict**: PASS
 
 | Key | Type | Status | Preprint | DOI / URL |
@@ -41,3 +41,25 @@
 | `najafi2019bisecting` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1145/3338906.3338944 |
 | `jones2005empirical` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1145/1101908.1101949 |
 | `abreu2009practical` | `article` | `VERIFIED_CROSSREF` | No | 10.1016/j.jss.2009.06.035 |
+| `olmedo2022improving` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.5220/0010992100003176 |
+| `jungwirth2026predictive` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/icst69053.2026.00087 |
+| `dasilva2024semantic` | `article` | `VERIFIED_CROSSREF` | No | 10.1016/j.jss.2024.112070 |
+| `lin2017quixbugs` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1145/3135932.3135941 |
+| `beheshtian2022software` | `article` | `VERIFIED_CROSSREF` | No | 10.1109/TSE.2021.3070269 |
+| `kamath2025lightweight` | `article` | `VERIFIED_CROSSREF` | No | 10.1007/s10664-024-10555-4 |
+| `fallahzadeh2025contrasting` | `article` | `VERIFIED_CROSSREF` | No | 10.1007/s10664-024-10589-8 |
+| `kowalczyk2020modeling` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1145/3377813.3381370 |
+| `alshammari2021flakeflagger` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/ICSE43902.2021.00140 |
+| `henderson2024saferevert` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/ICST60714.2024.00043 |
+| `an2023fonte` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/ICSE48619.2023.00059 |
+| `chen2025sembic` | `article` | `VERIFIED_CROSSREF` | No | 10.1145/3715781 |
+| `machalica2020probabilistic` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://engineering.fb.com/2020/12/10/developer-tools/probabilistic-flakiness/ |
+| `zuul2026gating` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://zuul-ci.org/docs/zuul/latest/gating.html |
+| `github2026mergequeue` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue |
+| `borsng2023` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://bors.tech/ |
+| `rustbors2026` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://github.com/rust-lang/bors |
+| `aviator2026targets` | `misc` | `VERIFIED_URL_ONLY` | Yes | https://docs.aviator.co/mergequeue/concepts/affected-targets |
+| `zimmermann2005mining` | `article` | `VERIFIED_CROSSREF` | No | 10.1109/tse.2005.72 |
+| `gall1998detection` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/icsm.1998.738508 |
+| `brun2011proactive` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1145/2025113.2025139 |
+| `kasi2013cassandra` | `inproceedings` | `VERIFIED_CROSSREF` | No | 10.1109/icse.2013.6606619 |
